@@ -2,6 +2,24 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-11-28
+
+1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
+   - Se for de asfalto: "Temperatura de compactação é janela curta. Se a massa esfria antes do rolo passar, não adianta pesar mais: o vazio fica e a água entra."
+   - Se for de outra obra: "Boa. Controle de espessura com a pista ainda aberta evita descobrir camada fina só quando o defeito aparece."
+2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
+   - Se for de rua/asfalto: "Drenagem superficial mal dimensionada derruba qualquer pavimento. Água parada na base amolece o solo e o buraco vem logo na primeira chuva forte."
+   - Se for de outra obra: "Concordo. Rede de água e esgoto cadastrada direito antes de abrir vala evita acidente e retrabalho."
+3. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
+   - Se for de estrutura/concreto: "Concreto lançado de muito alto segrega, a brita separa da argamassa. Usar funil ou calha deixa a peça mais homogênea."
+   - Se for de outra obra: "Verdade. Conferir a locação com trena e esquadro antes de levantar parede poupa muito dinheiro depois."
+4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
+   - Se for de infiltração/trinca: "Trinca a 45 graus perto de canto de janela costuma ser concentração de tensão. Vergas e contravergas bem feitas evitam isso."
+   - Se for de outra obra: "Boa. Registrar fotos da patologia com data antes de reparar ajuda a entender se ela está evoluindo."
+5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
+   - Se for de reforma/acabamento: "Impermeabilização com teste de lâmina d'água por 72 horas antes do piso é o seguro mais barato da reforma."
+   - Se for de outra obra: "Concordo. Quebrar o serviço em etapas com prazo e valor combinados deixa o cliente mais tranquilo e a obra mais organizada."
+
 ## 2026-11-25
 
 1. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
