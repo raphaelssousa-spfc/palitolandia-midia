@@ -17,6 +17,7 @@
 - pavimentação · PAVIMENTAÇÃO #10 · Por que a ponte faz tec-tec? (formato "Por que [coisa da rua]": junta de dilatação = fenda de metal entre ponte e estrada (dente de pente); concreto estica no sol e encolhe no frio (~10⁻⁵/°C); ponte de 100 m muda uns 3 cm; sem junta a ponte empurra a pista, asfalto estufa e racha; com junta abre no frio e fecha no calor; tec-tec é bom sinal; junta quebrada/entupida trava a ponte e trinca)
 
 - pavimentação · PAVIMENTAÇÃO #11 · Por que a lombada tem esse formato? (formato "Por que [coisa da rua]": degrau = pancada no carro e na coluna; lombada = rampa suave, roda sobe devagar; medida do Contran (Res. 600/2016): tipo A ~3,70 m p/ 30 km/h, tipo B ~1,5 m p/ 20 km/h; placa + pintura amarela; alta e curta sem projeto raspa o carro = fora da norma)
+- pavimentação · PAVIMENTAÇÃO #12 · Por que cavam tão fundo só pra fazer uma rua? (formato "Por que [coisa da rua]": escavadeira cavando; asfalto é casquinha de uns 5 cm; direto na terra o caminhão afunda; tira terra fofa e rolo compacta o fundo (subleito); sub-base e base de brita socada uns 15–20 cm cada; imprimação; asfalto quente com vibroacabadora; peso espalha igual pirâmide; sem base afunda rapidinho; A/B: base ou na terra)
 - DO ZERO (3D, "Se você...") · #01 · Como um buraco no quintal vira um subsolo? (agendado 12/11 07:10)
 - DO ZERO (3D, "Se você...") · #02 · pavimentação · Por que a estrada de concreto faz tum-tum? (rodovia de concreto: sub-base, junta serrada, barra de transferência, barra de ligação, selante, texturização; agendado 14/11 12:40)
 - DO ZERO (3D, "Se você...") · #03 · grande obra · Como se constrói uma ponte estaiada? (tábua quebra, estacas e pilares, barco não passa, mastro, estai, aduela, piada da torre tombando, balanço sucessivo, mastro da ponte Octávio Frias 138 m > prédio de 40 andares, pista pendurada; agendado 17/11 12:40)
@@ -43,7 +44,7 @@
 - Depois, espaçadas com outros temas: Parte 3/4 e Parte 4/4 (10 erros cada, sem repetir erro das partes anteriores)
 ## Pavimentação
 - ~~Por que a estrada é mais alta no meio? (abaulamento)~~ (usado: PAVIMENTAÇÃO #03)
-- O que tem embaixo do asfalto? (camadas)
+- ~~O que tem embaixo do asfalto? (camadas)~~ (usado: PAVIMENTAÇÃO #12)
 - ~~Asfalto x concreto: por que algumas rodovias usam concreto?~~ (usado em parte: DO ZERO #02)
 - Bloquete, paralelepípedo ou asfalto: qual é melhor pra sua rua?
 - ~~Por que asfalto novo é preto e o velho fica cinza?~~ (usado: PAVIMENTAÇÃO #04)

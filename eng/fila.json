@@ -3,7 +3,15 @@
  "conta_windsor": "17841404396456793",
  "horarios": [
   "13:10",
-  "19:10"
+  "19:10",
+  {
+   "id": "pavimentacao-12-camadas",
+   "status": "pendente",
+   "video": "videos/pavimentacao-12-camadas.mp4",
+   "capa": "videos/pavimentacao-12-camadas-capa.jpg",
+   "legenda": "Por que cavam tão fundo só pra fazer uma rua? 🚧\nO asfalto é a menor parte da história.\nNa sua rua fizeram base ou jogaram asfalto na terra? 👇\n\n#engenhariacivil #pavimentacao #asfalto #obra #estrada #rua #construcao #infraestrutura #engenharia",
+   "comentario": "Na sua rua: fizeram base ou jogaram asfalto direto na terra? Responde BASE ou TERRA 👇"
+  }
  ],
  "fuso": "America/Fortaleza",
  "itens": [
