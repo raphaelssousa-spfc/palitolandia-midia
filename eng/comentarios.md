@@ -2,6 +2,23 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-11-29
+
+1. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
+   - Se for de rodovia/asfalto: "Ensaio de campo logo depois da compactação mostra na hora se o grau de compactação bateu. Descobrir só no laudo final é tarde demais pra refazer."
+   - Se for de outra obra: "Boa. Em obra grande, foto e registro diário de cada frente de serviço salvam muita discussão quando alguém questiona o prazo."
+2. [@fundacoessemcomplicacoes](https://www.instagram.com/fundacoessemcomplicacoes/) – fundações e solo explicados
+   - Se for de solo/estrada: "Solo expansivo também derruba estrada: incha com a chuva e encolhe na seca, e o pavimento por cima trinca. Muitas vezes vale trocar os primeiros centímetros por material melhor."
+   - Se for de outra obra: "Concordo. Fundação não aparece depois da obra pronta, por isso é onde menos se pode economizar."
+3. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
+   - Se for de asfalto: "Trilha de roda quase sempre é falha de dosagem ou de base, não só do tráfego. Olhar a estrutura toda, não só a capa, é o que resolve de vez."
+   - Se for de outra obra: "Boa. Em recapeamento, medir o greide antes e depois ajuda a garantir que a água realmente escoa pra sarjeta."
+4. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
+   - Se for de estrutura/concreto: "Slump test na chegada do caminhão é rápido e barato. Concreto com água a mais na obra perde resistência mesmo parecendo bonito."
+   - Se for de outra obra: "Verdade. Material conferido no recebimento evita descobrir a falha só depois de aplicado."
+5. [@matheusleoni_eng](https://www.instagram.com/matheusleoni_eng/) – dicas de obra e carreira
+   - "Boa. Engenheiro que explica o porquê da decisão pro cliente, em palavras simples, ganha confiança e indicação sem precisar de propaganda."
+
 ## 2026-11-28
 
 1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
