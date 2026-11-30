@@ -2,6 +2,23 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-11-30
+
+1. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
+   - Se for de rua/asfalto: "Meio-fio e sarjeta assentados no nível certo guiam a água até a boca de lobo. Com 1% de erro a água empoça e o asfalto da borda é o primeiro a quebrar."
+   - Se for de outra obra: "Boa. Teste de estanqueidade na rede de esgoto antes de fechar a vala evita escavar tudo de novo por causa de um vazamento."
+2. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
+   - Se for de rodovia/asfalto: "Acostamento mal executado também arruína a pista: se a água entra por ali, a base amolece e a borda do pavimento cede."
+   - Se for de outra obra: "Concordo. Em obra grande, checklist de liberação de cada etapa antes de seguir pra próxima evita retrabalho caro."
+3. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
+   - Se for de estrutura/concreto: "Desforma só depois do tempo mínimo de cura. Tirar escora cedo demais deixa a laje com flecha que depois não volta."
+   - Se for de outra obra: "Verdade. Conferir as medidas do projeto na obra antes de comprar material evita sobra e falta."
+4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
+   - Se for de infiltração/trinca: "Antes de pintar por cima de mancha de umidade, vale achar a origem: vazamento, capilaridade ou falha de rufo. Senão a mancha volta."
+   - Se for de outra obra: "Boa. Vistoria periódica de fachada e cobertura custa pouco perto de uma recuperação estrutural."
+5. [@engcivilcamilasoares](https://www.instagram.com/engcivilcamilasoares/) – engenharia civil no dia a dia
+   - "Concordo. Quem acompanha a obra de perto aprende que o desenho resolve só metade: a outra metade é conversar com o mestre de obras e entender a execução."
+
 ## 2026-11-29
 
 1. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
@@ -221,19 +238,3 @@ Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias 
    - Se for de outra obra: "Manutenção preventiva parece gasto, mas é a coisa mais barata que existe numa edificação."
 5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
    - "Ótima dica. Contrapiso e base bem feitos são como base de estrada: se estiverem ruins, o acabamento de cima trinca de qualquer jeito."
-
-## 2026-11-14
-
-1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
-   - Se for de asfalto: "Ponto que pouca gente lembra: sem drenagem boa, nem o melhor CBUQ aguenta. A água na base acaba com o pavimento antes do tráfego."
-   - Se for de outra obra: "Bom conteúdo. Na pavimentação vale a mesma regra: o que ninguém vê (base e sub-base) é o que segura tudo."
-2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
-   - Se for de rua/asfalto: "E quando abrem a vala pra rede e fecham sem compactar em camadas, o afundamento aparece em poucos meses. Recomposição mal feita é o maior inimigo do asfalto urbano."
-   - Se for de outra obra: "Infra bem planejada é a que ninguém percebe. Só lembram dela quando falha."
-3. [@0bras](https://www.instagram.com/0bras/) – obras grandes e curiosidades
-   - "Por trás de uma obra dessas tem muito ensaio de solo que ninguém vê. Sem sondagem e controle tecnológico, nada disso ficaria de pé."
-4. [@fundacoessemcomplicacoes](https://www.instagram.com/fundacoessemcomplicacoes/) – fundações explicadas
-   - "Ótima explicação. O mesmo raciocínio vale pra estrada: sem conhecer o solo, o pavimento trinca e afunda do mesmo jeito que uma fundação mal feita."
-5. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
-   - Se for de patologia/rachadura: "Muita fissura nasce da cura mal feita. Molhar o concreto nos primeiros dias custa quase nada e evita muita dor de cabeça."
-   - Se for de outra obra: "Concordo. Planejar antes de começar sai sempre mais barato que corrigir depois."
