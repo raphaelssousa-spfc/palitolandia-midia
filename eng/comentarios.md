@@ -2,6 +2,23 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-12-01
+
+1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
+   - Se for de asfalto: "Chuva logo depois da aplicação da massa não é só atraso: água na base e na pintura de ligação enfraquece a aderência, e o defeito aparece meses depois."
+   - Se for de outra obra: "Boa. Em pavimento, o que não se vê, como base e drenagem, é o que decide se a obra vai durar 5 ou 15 anos."
+2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
+   - Se for de rua/asfalto: "Faixa de pedestre e esquina são onde o asfalto sofre mais, por causa de freada e arrancada. Vale pensar em massa mais resistente nesses pontos."
+   - Se for de outra obra: "Concordo. Obra de rede enterrada bem sinalizada e com fiscalização diária reduz muito o risco de acidente na vala."
+3. [@fundacoessemcomplicacoes](https://www.instagram.com/fundacoessemcomplicacoes/) – fundações e solo explicados
+   - Se for de solo/estrada: "Compactar o solo na umidade ótima faz diferença: seco demais ou encharcado demais, o rolo passa e o solo não adensa. É o ensaio Proctor que mostra esse ponto."
+   - Se for de outra obra: "Boa. Estaca bem executada começa com o controle de profundidade e do solo encontrado, comparando sempre com a sondagem."
+4. [@matheusleoni_eng](https://www.instagram.com/matheusleoni_eng/) – dicas de obra e carreira
+   - "Concordo. Engenheiro jovem que vai pra obra e pergunta o porquê de cada serviço aprende em um ano o que muita gente leva cinco."
+5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
+   - Se for de reforma/acabamento: "Rejunte e cerâmica assentados sem conferir o caimento do piso do banheiro dão poça d'água. O caimento certo para o ralo se resolve no contrapiso."
+   - Se for de outra obra: "Verdade. Em reforma, vistoriar instalação elétrica e hidráulica antes de cobrir evita surpresa cara depois."
+
 ## 2026-11-30
 
 1. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
@@ -222,19 +239,3 @@ Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias 
 5. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
    - Se for de acabamento/reforma: "Concordo. Pressa na etapa de base e preparo aparece depois no acabamento, igual no asfalto."
    - Se for de outra obra: "Boa explicação. Compatibilizar projetos antes da obra evita muito custo de demolir e refazer."
-
-## 2026-11-15
-
-1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico (2º dia seguido: pular amanhã)
-   - Se for de asfalto: "Boa! Temperatura na hora de compactar faz toda diferença. Massa que chega fria na pista não atinge a densidade e o buraco aparece cedo."
-   - Se for de outra obra: "Concordo. Em qualquer obra, controle tecnológico é o que separa serviço bem feito de retrabalho."
-2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento (2º dia seguido: pular amanhã)
-   - Se for de rua/asfalto: "Boca de lobo entupida também destrói asfalto. A água empoça, entra nas trincas e solta a capa rapidinho."
-   - Se for de outra obra: "Cidade boa é a que pensa primeiro no que vai embaixo do chão: drenagem, esgoto e água. O resto vem depois."
-3. [@matheusleoni_eng](https://www.instagram.com/matheusleoni_eng/) – dicas de obra e carreira
-   - "Bom ponto. Uma coisa que aprendi no campo: anotar tudo no diário de obra salva o engenheiro em muita discussão depois."
-4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
-   - Se for de infiltração/rachadura: "Excelente. E muita gente só pinta por cima da mancha. Sem achar a origem da água, o problema volta em poucos meses."
-   - Se for de outra obra: "Manutenção preventiva parece gasto, mas é a coisa mais barata que existe numa edificação."
-5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
-   - "Ótima dica. Contrapiso e base bem feitos são como base de estrada: se estiverem ruins, o acabamento de cima trinca de qualquer jeito."
