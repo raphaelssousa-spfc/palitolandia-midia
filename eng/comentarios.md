@@ -2,6 +2,24 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-12-02
+
+1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
+   - Se for de asfalto: "Caminhão de massa sem lona perde calor e cria crosta fria por cima. Se essa parte vai pra pista, vira ponto fraco que desagrega cedo."
+   - Se for de outra obra: "Boa. Antes de escolher a restauração, medir a deflexão com viga Benkelman ou FWD ajuda a ver se o problema é só na capa ou na estrutura."
+2. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
+   - Se for de rodovia/asfalto: "A imprimação sobre a base precisa curar antes de receber a capa. Com pressa, o solvente fica preso e a camada de cima sofre."
+   - Se for de outra obra: "Boa. Em ponte, aterro de encontro mal compactado vira aquele degrau que a gente sente de carro. Compactar em camadas e usar laje de transição ajuda muito."
+3. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
+   - Se for de estrutura/concreto: "Na junta de concretagem, tirar a nata solta, limpar e umedecer antes do concreto novo melhora muito a ligação entre as duas partes."
+   - Se for de outra obra: "Boa. Chapisco precisa curar antes de receber o reboco. Pular essa espera é um caminho comum pro revestimento soltar."
+4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
+   - Se for de ferro exposto/concreto estufado: "Só passar massa por cima não resolve. Tem que abrir, limpar e tratar o ferro, recompor com argamassa de reparo e cortar a entrada de água."
+   - Se for de outra obra: "Concordo. Revestimento de fachada com som cavo no teste de percussão já indica descolamento, mesmo sem nada ter caído ainda."
+5. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
+   - Se for de laje/estrutura: "Escora apoiada em solo fofo ou calço solto cede na concretagem. Vale conferir o apoio embaixo antes do caminhão chegar."
+   - Se for de outra obra: "Verdade. Porcelanato grande pede dupla colagem, argamassa na peça e no contrapiso. Sem isso fica vazio embaixo e a peça pode soltar."
+
 ## 2026-12-01
 
 1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
@@ -189,53 +207,3 @@ Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias 
 5. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
    - Se for de acabamento/reforma: "Vale checar o prumo e o nível antes de assentar. Erro de base se espalha por todo o acabamento."
    - Se for de outra obra: "Ótimo ponto. Cronograma realista com folga pra chuva evita muita correria e erro de execução."
-
-## 2026-11-18
-
-1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
-   - Se for de asfalto: "Outro ponto que pesa: a junta entre faixas. Se ela não é bem compactada, vira o primeiro lugar por onde a água entra e o buraco nasce."
-   - Se for de outra obra: "Concordo. Antes de pensar no acabamento, vale conferir se a base está na umidade e na compactação certas."
-2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
-   - Se for de rua/asfalto: "Rua que alaga todo ano quase sempre tem galeria subdimensionada ou assoreada. Recapear sem resolver a drenagem é jogar dinheiro fora."
-   - Se for de outra obra: "Boa. Obra de saneamento é a que mais salva vida e menos aparece, e o projeto bem feito faz toda a diferença."
-3. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
-   - Se for de rodovia/ponte: "Nessas obras o cronograma depende muito do clima. Terraplenagem e pavimentação na chuva perdem qualidade, então planejar a época certa já é meio caminho."
-   - Se for de outra obra: "Impressionante a escala. Por trás disso tem uma equipe enorme de topografia e controle de qualidade que quase nunca aparece."
-4. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
-   - Se for de estrutura/concreto: "Cobrimento da armadura também é essencial. Ferro encostado na forma enferruja e solta o concreto anos depois."
-   - Se for de outra obra: "Muito bom. Registrar com foto cada etapa antes de fechar parede ou laje ajuda demais em qualquer problema futuro."
-5. [@engcivilcamilasoares](https://www.instagram.com/engcivilcamilasoares/) – engenharia civil no dia a dia
-   - "Verdade. No campo, conversar com o time antes de executar evita muito erro que só se vê quando já está pronto."
-
-## 2026-11-17
-
-1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
-   - Se for de asfalto: "Vale lembrar da pintura de ligação entre camadas. Sem ela o revestimento desliza da base e abre trinca em meia lua, mesmo com massa boa."
-   - Se for de outra obra: "Boa. Em pavimento ou em prédio, ensaio no começo custa pouco e evita refazer tudo no fim."
-2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
-   - Se for de rua/asfalto: "Sarjeta e meio-fio bem nivelados mandam a água embora. Se a água fica parada na borda, o asfalto desagrega ali primeiro."
-   - Se for de outra obra: "Rede enterrada é investimento invisível. Quando funciona ninguém lembra, quando falha a cidade inteira sente."
-3. [@matheusleoni_eng](https://www.instagram.com/matheusleoni_eng/) – dicas de obra e carreira
-   - "Verdade. Engenheiro que vai ao campo cedo aprende em semanas o que o livro leva anos pra mostrar. Conversar com o mestre de obras ajuda demais."
-4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
-   - Se for de fissura/trinca: "Dá pra medir a evolução colando um fissurômetro. Se a trinca se mexe, o problema é estrutural ou de fundação, não só de acabamento."
-   - Se for de outra obra: "Laudo antes da reforma poupa muita dor de cabeça. Tratar o sintoma sem achar a causa é gastar duas vezes."
-5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
-   - "Bom lembrete. Cuidar do que vai por baixo, como impermeabilização e instalações, antes do revestimento é o que define se a reforma dura."
-
-## 2026-11-16
-
-1. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
-   - Se for de rodovia/ponte: "Obra grande assim depende de terraplenagem e base bem executadas. Se a base falha, o acabamento mais caro do mundo não salva."
-   - Se for de outra obra: "Impressiona o que se vê, mas o mérito é do que ficou enterrado: sondagem, fundação e controle de qualidade."
-2. [@fundacoessemcomplicacoes](https://www.instagram.com/fundacoessemcomplicacoes/) – fundações e solo explicados
-   - Se for de solo/fundação: "Solo mole é o vilão de qualquer obra. Na estrada a gente troca ou estabiliza o material antes de pavimentar, por isso é bom conhecer o terreno."
-   - Se for de outra obra: "Claro e direto. Entender o solo antes de projetar economiza muito dinheiro lá na frente."
-3. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
-   - Se for de concreto: "Slump e cura também decidem a durabilidade. Concreto bom mal curado vira concreto fraco."
-   - Se for de outra obra: "Boa lembrança. Fiscalizar a execução vale tanto quanto fazer um bom projeto."
-4. [@engcivilcamilasoares](https://www.instagram.com/engcivilcamilasoares/) – engenharia civil no dia a dia
-   - "Muito bom. Quem está no canteiro sabe: o detalhe que parece pequeno costuma ser o que gera mais retrabalho."
-5. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
-   - Se for de acabamento/reforma: "Concordo. Pressa na etapa de base e preparo aparece depois no acabamento, igual no asfalto."
-   - Se for de outra obra: "Boa explicação. Compatibilizar projetos antes da obra evita muito custo de demolir e refazer."
