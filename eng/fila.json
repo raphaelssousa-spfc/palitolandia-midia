@@ -3,15 +3,7 @@
   "conta_windsor": "17841404396456793",
   "horarios": [
     "13:10",
-    "19:10",
-    {
-      "id": "pavimentacao-14-sonorizador",
-      "status": "pendente",
-      "video": "videos/pavimentacao-14-sonorizador.mp4",
-      "capa": "videos/pavimentacao-14-sonorizador-capa.jpg",
-      "legenda": "Por que a pista faz TRRRR antes do pedágio? 🚗💨\nNão é defeito. É de propósito.\nJá levou susto com esse barulho: sim ou não? 👇\n\n#engenhariacivil #pavimentacao #estrada #rodovia #asfalto #transito #pedagio #seguranca #engenharia",
-      "comentario": "Já levou susto com esse TRRRR na estrada? Responde SIM ou NÃO 👇"
-    }
+    "19:10"
   ],
   "fuso": "America/Fortaleza",
   "itens": [
@@ -270,6 +262,17 @@
       "postado_em": "2026-12-01T19:43:40-03:00",
       "media_id": "17950826100365409",
       "tiktok_post_id": "6b0f4d8dc64318af524671ee"
+    },
+    {
+      "id": "pavimentacao-14-sonorizador",
+      "status": "postado",
+      "video": "videos/pavimentacao-14-sonorizador.mp4",
+      "capa": "videos/pavimentacao-14-sonorizador-capa.jpg",
+      "legenda": "Por que a pista faz TRRRR antes do pedágio? 🚗💨\nNão é defeito. É de propósito.\nJá levou susto com esse barulho: sim ou não? 👇\n\n#engenhariacivil #pavimentacao #estrada #rodovia #asfalto #transito #pedagio #seguranca #engenharia",
+      "comentario": "Já levou susto com esse TRRRR na estrada? Responde SIM ou NÃO 👇",
+      "postado_em": "2026-12-03T19:42:00-03:00",
+      "media_id": "18086136836708592",
+      "tiktok_post_id": "6b11f05f937dd5358c1d0660"
     }
   ],
   "frequencia": "todos os dias, 2 postagens"
