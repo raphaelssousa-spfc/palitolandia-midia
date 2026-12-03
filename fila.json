@@ -172,14 +172,16 @@
   },
   {
    "id": "muralha-espaco",
-   "status": "pendente",
+   "status": "postado",
    "video": "videos/muralha-espaco.mp4",
    "capa": "videos/muralha-espaco-capa.jpg",
    "legenda": "Verdade ou mito? #2 🧱🚀\nLá de cima, dá pra ver ou não? 👀\nVerdade ou mito? Responde antes de ver o final 👇\nSegue @palitolandia.ia\n#verdadeoumito #curiosidades #vocesabia #china #espaco",
    "comentario": "Muralha da China vista do espaço: verdade ou mito? Vota aqui antes do final 👇",
    "episodio": 2,
    "serie": "B",
-   "formato": "serie B (18/11)"
+   "formato": "serie B (18/11)",
+   "postado_em": "2026-12-03 19:11 (America/Fortaleza)",
+   "media_id": "18133776238836020"
   }
  ]
 }
