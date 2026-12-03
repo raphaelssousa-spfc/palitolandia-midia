@@ -2,6 +2,24 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-12-03
+
+1. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
+   - Se for de rua/asfalto: "Antes de recapear rua, vale conferir rede de água e esgoto embaixo. Consertar vazamento depois significa cortar asfalto novo."
+   - Se for de outra obra: "Boa. Vala funda precisa de escoramento, mesmo em serviço rápido. Solo que parece firme pode desabar sem aviso."
+2. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
+   - Se for de rodovia/asfalto: "Em corte e aterro, proteger o talude com drenagem e vegetação é parte da estrada. Sem isso a chuva leva o solo e pode fechar a pista."
+   - Se for de outra obra: "Boa. Em concreto de grande volume, o calor da hidratação precisa de controle, senão a peça pode fissurar mesmo com traço bom."
+3. [@fundacoessemcomplicacoes](https://www.instagram.com/fundacoessemcomplicacoes/) – fundações e solo explicados
+   - Se for de solo/estrada: "Borrachudo na compactação, aquele solo que afunda e volta, geralmente é umidade em excesso. Passar mais rolo não resolve: tem que aerar ou trocar o material."
+   - Se for de outra obra: "Concordo. Antes de concretar a sapata, fundo limpo, firme e com lastro de concreto magro evita contaminar o concreto e proteger mal o ferro."
+4. [@engcivilcamilasoares](https://www.instagram.com/engcivilcamilasoares/) – engenharia civil no dia a dia
+   - Se for de obra/execução: "Boa. Conferir ferragem e passagem de tubulação antes de concretar, com foto, leva pouco tempo e evita furar viga depois."
+   - Se for de outro assunto: "Verdade. Engenheiro que sabe dizer 'vou conferir antes de responder' passa mais confiança do que quem chuta na obra."
+5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
+   - Se for de reforma estrutural: "Antes de derrubar parede, confirmar se ela não está segurando nada. Em casa antiga, parede de vedação às vezes virou estrutural sem ninguém saber."
+   - Se for de outra obra: "Boa. Tirar foto das paredes com a tubulação aberta, com trena aparecendo, evita furar cano na hora de pendurar armário."
+
 ## 2026-12-02
 
 1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
@@ -190,20 +208,3 @@ Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias 
 5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
    - Se for de reforma/acabamento: "Vale olhar o caimento do piso antes do porcelanato. Se a água não escoa pro ralo, o problema aparece só depois de pronto."
    - Se for de outra obra: "Boa. Em reforma, abrir e conferir hidráulica e elétrica antigas antes de revestir poupa muita dor de cabeça."
-
-## 2026-11-19
-
-1. [@0bras](https://www.instagram.com/0bras/) – obras grandes e infraestrutura
-   - Se for de rodovia/ponte: "Quem já acompanhou obra de estrada sabe: o que decide a vida útil é a drenagem. Água parada na base derruba o pavimento bem antes do previsto."
-   - Se for de outra obra: "Obra assim só sai bem com planejamento de logística. Material chegando na hora certa pesa tanto quanto a técnica."
-2. [@fundacoessemcomplicacoes](https://www.instagram.com/fundacoessemcomplicacoes/) – fundações e solo explicados
-   - Se for de solo/fundação: "Na pavimentação a gente usa o CBR pra saber se o solo aguenta o tráfego. Mesma lógica: conhecer o terreno antes evita recalque e retrabalho."
-   - Se for de outra obra: "Boa. Sondagem custa pouco perto do prejuízo de descobrir o solo no meio da obra."
-3. [@matheusleoni_eng](https://www.instagram.com/matheusleoni_eng/) – dicas de obra e carreira
-   - "Concordo. Aprender a ler projeto e ir conferir no campo se foi feito igual é o que forma engenheiro de verdade."
-4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
-   - Se for de infiltração/trinca: "Trinca em mapa costuma indicar retração ou cura mal feita; trinca em diagonal já sugere recalque. Ler o desenho da fissura ajuda a achar a causa."
-   - Se for de outra obra: "Boa. Inspeção periódica é o que evita transformar um reparo pequeno numa obra grande."
-5. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
-   - Se for de acabamento/reforma: "Vale checar o prumo e o nível antes de assentar. Erro de base se espalha por todo o acabamento."
-   - Se for de outra obra: "Ótimo ponto. Cronograma realista com folga pra chuva evita muita correria e erro de execução."
