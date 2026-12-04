@@ -10,7 +10,10 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
   última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
 - Logo + @mentefortefe embaixo, na zona segura (o fazer.py já faz).
-- Efeitos (pedido do dono 03/12): palavra forte dá um "pulo" na própria legenda e ganha traço dourado; barra dourada de progresso no topo. SEM emoji e NADA por cima das fotos (o fazer.py já faz; não acrescente outros efeitos).
+- Legenda no estilo "I mistura" (escolhido pelo dono 03/12): em cada frase, UMA palavra forte aparece gigante em letra de livro itálica dourada,
+  o resto da frase pequeno em branco em cima e embaixo, tudo no terço de cima. Barra dourada de progresso no topo.
+  SEM emoji e NADA por cima do meio das fotos (o fazer.py já faz; não acrescente outros efeitos).
+  No video.json, "efeitos": uma entrada por frase com {"palavra": "<a palavra forte da frase>"} (escolha a que mais pesa: "Deus", "noites", "chorou"...).
 - Tamanho: 6 frases de conteúdo + 2 de CTA, uns 18–25 s. Frases curtas, português simples, nada de clichê de coach.
 - "Deus" com D maiúsculo. Versículo: cite o livro e o número, texto curto (no máximo uma frase), tradução Almeida.
 - Fundo: FOTOS do Pexels (licença grátis, sem crédito obrigatório). Uma foto por trecho; o fazer.py dá movimento lento.
@@ -24,7 +27,8 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 1. Tema: o 1º de `estado.json` → `fila_temas` (se acabar, invente um novo no mesmo estilo: dor do dia a dia + virada de fé/força).
 2. Roteiro: escreva `video.json` (modelo: `videos/07-ninguem-viu/video.json`):
    `num` (próximo número), `titulo`, `frases` (8, cada uma termina com ponto), `dourado` (palavras-chave minúsculas que ficam douradas),
-   `clipes` (5 fotos; cada uma cobre as frases listadas; todas as frases antes do CTA precisam de foto), `cta`: 2.
+   `clipes` (5 fotos; cada uma cobre as frases listadas; todas as frases antes do CTA precisam de foto), `cta`: 2,
+   `efeitos` (uma {"palavra": ...} por frase, a palavra forte que fica gigante).
 3. Fotos: ache IDs no Pexels com WebSearch (`site:pexels.com/photo <termo em inglês>`) ou pelo navegador embutido do PC
    (`fetch('/search/<termo>/?orientation=portrait')` numa aba do pexels.com e pegue `/photo/...-<ID>/`).
    Baixe pelo servidor: `curl -o clipes/N_nome.jpg "https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2000"`.

@@ -11,13 +11,78 @@
   "Comenta amém e manda pra quem precisa ouvir isso.",
   "E segue o Mente Forte."
  ],
- "dourado": ["ninguém","aguentou","noites","dormir","chorou","levantou","deus","viu","esquece","hora","chegar","amém"],
- "clipes": [
-  {"arquivo": "1_sozinho.jpg", "frases": [0]},
-  {"arquivo": "2_noite.jpg", "frases": [1]},
-  {"arquivo": "3_chuva.jpg", "frases": [2]},
-  {"arquivo": "4_luz.jpg", "frases": [3, 4]},
-  {"arquivo": "5_vitoria.jpg", "frases": [5]}
+ "dourado": [
+  "ninguém",
+  "aguentou",
+  "noites",
+  "dormir",
+  "chorou",
+  "levantou",
+  "deus",
+  "viu",
+  "esquece",
+  "hora",
+  "chegar",
+  "amém"
  ],
- "cta": 2
+ "clipes": [
+  {
+   "arquivo": "1_sozinho.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_noite.jpg",
+   "frases": [
+    1
+   ]
+  },
+  {
+   "arquivo": "3_chuva.jpg",
+   "frases": [
+    2
+   ]
+  },
+  {
+   "arquivo": "4_luz.jpg",
+   "frases": [
+    3,
+    4
+   ]
+  },
+  {
+   "arquivo": "5_vitoria.jpg",
+   "frases": [
+    5
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "aguentou"
+  },
+  {
+   "palavra": "noites"
+  },
+  {
+   "palavra": "chorou"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "esquece"
+  },
+  {
+   "palavra": "hora"
+  },
+  {
+   "palavra": "amém"
+  },
+  {
+   "palavra": "forte"
+  }
+ ]
 }

@@ -155,6 +155,79 @@ def montar(d, cfg, P, so=None):
     BG = BGReader(f"{d}/work/bg.mp4")
     backease = lambda x: 1 + 2.70158 * (x - 1) ** 3 + 1.70158 * (x - 1) ** 2 if x < 1 else 1.0
 
+    # ---- estilo "I mistura" (escolhido pelo dono 03/12): palavra forte gigante em letra de livro dourada,
+    #      o resto da frase pequeno em cima e embaixo. Nada no meio da foto.
+    MONT = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
+    SERIF_I = "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-BoldItalic.ttf"
+    _fm, _fs = {}, {}
+    def fmont(sz):
+        if sz not in _fm:
+            try: _fm[sz] = ImageFont.truetype(MONT, sz); _fm[sz].set_variation_by_axes([700])
+            except Exception: _fm[sz] = font(sz)
+        return _fm[sz]
+    def fserif(sz):
+        if sz not in _fs:
+            try: _fs[sz] = ImageFont.truetype(SERIF_I, sz)
+            except Exception: _fs[sz] = font(sz)
+        return _fs[sz]
+    clean = lambda w: re.sub(r"[^\wáéíóúâêôãõçà]", "", w.lower())
+    efe = cfg.get("efeitos", [])
+    def key_index(k, p):
+        e = efe[k] if k < len(efe) and isinstance(efe[k], dict) else {}
+        if e.get("palavra"):
+            for j, (w, _) in enumerate(p["w"]):
+                if clean(w) == clean(e["palavra"]): return j
+        ks = [j for j, (w, _) in enumerate(p["w"]) if clean(w) in KEY and clean(w) not in ("mente", "forte")]
+        return ks[-1] if ks else None
+    def wrap(words, f, maxw=W - 160):
+        out, cur = [], []
+        for w in words:
+            if cur and f.getlength(" ".join(cur + [w])) > maxw: out.append(cur); cur = [w]
+            else: cur.append(w)
+        return out + ([cur] if cur else [])
+    def estilo_mistura(dr, k, p, t):
+        words = p["w"]; ki = key_index(k, p); fsm = fmont(64); lhs = 84
+        if ki is None:
+            rows = [("s", ln) for ln in wrap(list(range(len(words))) and [w for w, _ in words], fmont(76))]
+            fsm = fmont(76); lhs = 98; bef, aft, key = [w for w, _ in words], [], None
+        bef = [w for w, _ in words[:ki]] if ki is not None else [w for w, _ in words]
+        aft = [w for w, _ in words[ki + 1:]] if ki is not None else []
+        kw = words[ki][0] if ki is not None else None
+        # pontuação colada na palavra forte vai para o texto pequeno
+        tail = ""
+        if kw:
+            m = re.match(r"^(.*?)([,.;:!?…]+)$", kw)
+            if m: kw, tail = m.group(1), m.group(2)
+        if tail: aft = [tail] + aft if not aft else aft
+        lb, la = wrap(bef, fsm), wrap(aft, fsm)
+        ksz = 200
+        while kw and fserif(ksz).getlength(kw) > W - 120 and ksz > 90: ksz -= 10
+        kh = int(ksz * 1.05) if kw else 0
+        total = len(lb) * lhs + kh + len(la) * lhs
+        y = max(190, int(H * .30) - total // 2)
+        n = 0
+        def put(ln, y):
+            nonlocal n
+            x = (W - fsm.getlength(" ".join(ln))) / 2
+            for w in ln:
+                tt = words[n][1] if n < len(words) else p["s"]; vis = ease((t - tt + .05) / .15)
+                if w == tail and ki is not None: tt = words[ki][1]; vis = ease((t - tt + .05) / .15)
+                else: n += 1
+                if vis > 0:
+                    c = tuple(int(v * vis + 6 * (1 - vis)) for v in WHITE); yy = y + int(14 * (1 - vis))
+                    dr.text((x + 3, yy + 4), w, font=fsm, fill=(0, 0, 0)); dr.text((x, yy), w, font=fsm, fill=c)
+                x += fsm.getlength(w + " ")
+        for ln in lb: put(ln, y); y += lhs
+        if kw:
+            tt = words[ki][1]; x = (t - tt + .05) / .35
+            if x > 0:
+                sc = max(.05, backease(min(1, x))); fk = fserif(max(10, int(ksz * sc)))
+                a = min(1, x * 2); c = tuple(int(v * a + 6 * (1 - a)) for v in GOLD)
+                dr.text((W / 2 + 5, y + kh // 2 + 7), kw, font=fk, fill=(0, 0, 0), anchor="mm")
+                dr.text((W / 2, y + kh // 2), kw, font=fk, fill=c, anchor="mm")
+            n = ki + 1; y += kh
+        for ln in la: put(ln, y); y += lhs
+
     def frame(i):
         t = i / FPS; s = 1 + .10 * i / NF; bw, bh = int(W * s), int(H * s)
         img = dark.resize((bw, bh), Image.BILINEAR).crop(((bw - W) // 2, (bh - H) // 2, (bw - W) // 2 + W, (bh - H) // 2 + H))
@@ -180,28 +253,20 @@ def montar(d, cfg, P, so=None):
             nxt = ph[k + 1]["s"] if k + 1 < len(ph) else 99
             if p["s"] - .1 <= t < nxt - .1: cur = (k, p)
         if cur:
-            k, p = cur; ws = [w for w, _ in p["w"]]
-            sz = 118 if k == 0 else (84 if len(p["text"]) > 30 else 104)
-            lines = layout(ws, sz); f = font(sz); lh = int(sz * 1.25)
-            y0 = int(H * .56) if k == last else int(H * .30) - len(lines) * lh // 2
-            n = 0
-            for li, ln in enumerate(lines):
+            k, p = cur
+            if k != last:
+                estilo_mistura(dr, k, p, t)
+            else:
+              ws = [w for w, _ in p["w"]]; sz = 84
+              lines = layout(ws, sz); f = font(sz); lh = int(sz * 1.25); y0 = int(H * .56); n = 0
+              for li, ln in enumerate(lines):
                 x = (W - f.getlength(" ".join(ln))) / 2
                 for w in ln:
                     vis = ease((t - p["w"][n][1] + .05) / .15); n += 1
                     if vis > 0:
-                        iskey = re.sub(r"[^\wáéíóúâêôãõçà]", "", w.lower()) in KEY
-                        col = GOLD if iskey else WHITE
+                        col = GOLD if re.sub(r"[^\wáéíóúâêôãõçà]", "", w.lower()) in KEY else WHITE
                         col = tuple(int(c * vis + 6 * (1 - vis)) for c in col); yy = y0 + li * lh + int(18 * (1 - vis))
-                        if iskey and k != last:
-                            # palavra forte dá um "pulo" na própria legenda e ganha um traço dourado (não cobre a foto)
-                            pop = max(0.0, 1 - (t - p["w"][n - 1][1]) / .35)
-                            fk = font(int(sz * (1 + .16 * pop))); wk = fk.getlength(w); cx = x + f.getlength(w) / 2; cyy = yy + sz * .55
-                            dr.text((cx + 4, cyy + 5), w, font=fk, fill=(0, 0, 0), anchor="mm"); dr.text((cx, cyy), w, font=fk, fill=col, anchor="mm")
-                            ul = f.getlength(w) * min(1, (t - p["w"][n - 1][1]) / .3)
-                            if ul > 0: dr.rectangle([cx - ul / 2, yy + sz * 1.08, cx + ul / 2, yy + sz * 1.08 + 6], fill=GOLD)
-                        else:
-                            dr.text((x + 4, yy + 5), w, font=f, fill=(0, 0, 0)); dr.text((x, yy), w, font=f, fill=col)
+                        dr.text((x + 4, yy + 5), w, font=f, fill=(0, 0, 0)); dr.text((x, yy), w, font=f, fill=col)
                     x += f.getlength(w + " ")
             if k == last:
                 a = ease((t - p["s"] + .3) / .6); s2 = int(420 * (.85 + .15 * a))
