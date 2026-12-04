@@ -153,6 +153,7 @@ def montar(d, cfg, P, so=None):
     random.seed(3)
     dust = [(random.uniform(0, W), random.uniform(0, H), random.uniform(1.5, 4.5), random.uniform(10, 40), random.uniform(0, 6.28)) for _ in range(70)]
     BG = BGReader(f"{d}/work/bg.mp4")
+    backease = lambda x: 1 + 2.70158 * (x - 1) ** 3 + 1.70158 * (x - 1) ** 2 if x < 1 else 1.0
 
     def frame(i):
         t = i / FPS; s = 1 + .10 * i / NF; bw, bh = int(W * s), int(H * s)
@@ -171,6 +172,9 @@ def montar(d, cfg, P, so=None):
         for (x, y, r, sp, phs) in dust:
             yy = (y - sp * t) % H; xx = x + 12 * math.sin(t * .6 + phs); a = int(90 + 80 * math.sin(t * 1.5 + phs))
             dr.ellipse([xx - r, yy - r, xx + r, yy + r], fill=(min(255, 120 + a // 2), min(255, 90 + a // 3), 40))
+        dr = ImageDraw.Draw(img)
+        # barra de progresso dourada no topo (segura a pessoa até o fim)
+        dr.rectangle([0, 0, int(W * i / NF), 9], fill=GOLD)
         cur = None
         for k, p in enumerate(ph):
             nxt = ph[k + 1]["s"] if k + 1 < len(ph) else 99
@@ -186,9 +190,18 @@ def montar(d, cfg, P, so=None):
                 for w in ln:
                     vis = ease((t - p["w"][n][1] + .05) / .15); n += 1
                     if vis > 0:
-                        col = GOLD if re.sub(r"[^\wáéíóúâêôãõçà]", "", w.lower()) in KEY else WHITE
+                        iskey = re.sub(r"[^\wáéíóúâêôãõçà]", "", w.lower()) in KEY
+                        col = GOLD if iskey else WHITE
                         col = tuple(int(c * vis + 6 * (1 - vis)) for c in col); yy = y0 + li * lh + int(18 * (1 - vis))
-                        dr.text((x + 4, yy + 5), w, font=f, fill=(0, 0, 0)); dr.text((x, yy), w, font=f, fill=col)
+                        if iskey and k != last:
+                            # palavra forte dá um "pulo" na própria legenda e ganha um traço dourado (não cobre a foto)
+                            pop = max(0.0, 1 - (t - p["w"][n - 1][1]) / .35)
+                            fk = font(int(sz * (1 + .16 * pop))); wk = fk.getlength(w); cx = x + f.getlength(w) / 2; cyy = yy + sz * .55
+                            dr.text((cx + 4, cyy + 5), w, font=fk, fill=(0, 0, 0), anchor="mm"); dr.text((cx, cyy), w, font=fk, fill=col, anchor="mm")
+                            ul = f.getlength(w) * min(1, (t - p["w"][n - 1][1]) / .3)
+                            if ul > 0: dr.rectangle([cx - ul / 2, yy + sz * 1.08, cx + ul / 2, yy + sz * 1.08 + 6], fill=GOLD)
+                        else:
+                            dr.text((x + 4, yy + 5), w, font=f, fill=(0, 0, 0)); dr.text((x, yy), w, font=f, fill=col)
                     x += f.getlength(w + " ")
             if k == last:
                 a = ease((t - p["s"] + .3) / .6); s2 = int(420 * (.85 + .15 * a))

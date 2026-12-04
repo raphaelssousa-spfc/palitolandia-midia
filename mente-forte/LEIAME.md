@@ -10,6 +10,7 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
   última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
 - Logo + @mentefortefe embaixo, na zona segura (o fazer.py já faz).
+- Efeitos (pedido do dono 03/12): palavra forte dá um "pulo" na própria legenda e ganha traço dourado; barra dourada de progresso no topo. SEM emoji e NADA por cima das fotos (o fazer.py já faz; não acrescente outros efeitos).
 - Tamanho: 6 frases de conteúdo + 2 de CTA, uns 18–25 s. Frases curtas, português simples, nada de clichê de coach.
 - "Deus" com D maiúsculo. Versículo: cite o livro e o número, texto curto (no máximo uma frase), tradução Almeida.
 - Fundo: FOTOS do Pexels (licença grátis, sem crédito obrigatório). Uma foto por trecho; o fazer.py dá movimento lento.
