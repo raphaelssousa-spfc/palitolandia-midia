@@ -28,8 +28,8 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 ## Passo a passo
 1. Tema: o 1º de `estado.json` → `fila_temas` (se acabar, invente um novo no mesmo estilo: dor do dia a dia + virada de fé/força).
 2. Roteiro: escreva `video.json` (modelo: `videos/07-ninguem-viu/video.json`):
-   `num` (próximo número), `titulo`, `frases` (8, cada uma termina com ponto), `dourado` (palavras-chave minúsculas que ficam douradas),
-   `clipes` (5 fotos; cada uma cobre as frases listadas; todas as frases antes do CTA precisam de foto), `cta`: 2,
+   `num` (próximo número), `titulo`, `frases` (umas 12, cada uma termina com ponto), `dourado` (palavras-chave minúsculas que ficam douradas),
+   `clipes` (7 a 8 fotos; cada uma cobre as frases listadas; todas as frases antes do CTA precisam de foto), `cta`: 2,
    `efeitos` (uma {"palavra": ...} por frase, a palavra forte que fica gigante).
 3. Fotos: ache IDs no Pexels com WebSearch (`site:pexels.com/photo <termo em inglês>`) ou pelo navegador embutido do PC
    (`fetch('/search/<termo>/?orientation=portrait')` numa aba do pexels.com e pegue `/photo/...-<ID>/`).
