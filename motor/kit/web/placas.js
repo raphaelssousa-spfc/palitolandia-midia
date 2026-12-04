@@ -460,3 +460,98 @@ export const specs = (p, t = 0) => { const g = p.g; g.save(); g.lineJoin = 'roun
   g.font = 'bold 110px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.fillStyle = '#ffd23f'; g.lineWidth = 8;
   for (const [x, y, k] of [[110, 420, 0], [500, 400, 1]]) { const yy = y + 12 * Math.sin(t * 2 + k * 2); g.strokeText('?', x, yy); g.fillText('?', x, yy); }
   g.restore(); };
+// ---- Parece Mentira #15 (Coca-Cola x Torre Eiffel) — projeto motor/coca ----
+export const cardBg = (g, top = '#8fd0f5', bot = '#e8f6ff') => { g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.roundRect(28, 134, 560, 700, 40); g.fill();
+  const gr = g.createLinearGradient(0, 120, 0, 820); gr.addColorStop(0, top); gr.addColorStop(1, bot); g.fillStyle = gr; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.fill(); g.stroke(); };
+// Torre Eiffel de desenho (base em y=bx, altura h); face = carinha; sz = escala
+export const eiffelT = (g, x, y, s = 1, face = true, mood = 0) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 10;
+  g.fillStyle = '#8a6a4a'; g.beginPath(); g.moveTo(-150, 0); g.quadraticCurveTo(-60, -170, -30, -400); g.lineTo(-14, -520); g.lineTo(14, -520); g.lineTo(30, -400); g.quadraticCurveTo(60, -170, 150, 0);
+  g.lineTo(90, 0); g.quadraticCurveTo(0, -120, -90, 0); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#a5805a'; g.fillRect(-100, -200, 200, 26); g.strokeRect(-100, -200, 200, 26); g.fillRect(-48, -390, 96, 20); g.strokeRect(-48, -390, 96, 20);
+  g.beginPath(); g.moveTo(0, -520); g.lineTo(0, -570); g.stroke();
+  g.lineWidth = 4; g.strokeStyle = 'rgba(26,16,48,0.55)'; for (let k = 0; k < 7; k++) { const yy = -30 - k * 50, w = 120 - k * 14; g.beginPath(); g.moveTo(-w, yy); g.lineTo(w * 0.6, yy - 45); g.moveTo(w, yy); g.lineTo(-w * 0.6, yy - 45); g.stroke(); }
+  if (face) { g.fillStyle = '#fff'; g.strokeStyle = K; g.lineWidth = 6; for (const ex of [-22, 22]) { g.beginPath(); g.arc(ex, -300, 15, 0, 7); g.fill(); g.stroke(); g.fillStyle = K; g.beginPath(); g.arc(ex + 3, -298, 6, 0, 7); g.fill(); g.fillStyle = '#fff'; }
+    g.lineWidth = 6; g.beginPath(); if (mood === 1) g.arc(0, -262, 14, 0, 7); else g.arc(0, -270, 16, 0.2, Math.PI - 0.2); g.stroke(); }
+  g.restore(); };
+// garrafa de refri genérica (sem marca); vovo = óculos, coque e bengala
+export const sodaB = (g, x, y, s = 1, vovo = false, face = true) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 10;
+  g.fillStyle = '#4a2416'; g.beginPath(); g.moveTo(-22, -330); g.lineTo(22, -330); g.lineTo(26, -250); g.quadraticCurveTo(80, -200, 80, -120); g.lineTo(80, -10); g.quadraticCurveTo(80, 10, 60, 10); g.lineTo(-60, 10); g.quadraticCurveTo(-80, 10, -80, -10); g.lineTo(-80, -120); g.quadraticCurveTo(-80, -200, -26, -250); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#d8322f'; g.fillRect(-80, -150, 160, 80); g.strokeRect(-80, -150, 160, 80); txt(g, 'REFRI', 0, -110, 40, '#fff');
+  g.fillStyle = '#c9c9d2'; g.fillRect(-28, -352, 56, 26); g.strokeRect(-28, -352, 56, 26);
+  g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(-60, -60, 14, 50);
+  if (face) { g.fillStyle = '#fff'; g.lineWidth = 6; for (const ex of [-26, 26]) { g.beginPath(); g.arc(ex, -205, 14, 0, 7); g.fill(); g.stroke(); g.fillStyle = K; g.beginPath(); g.arc(ex + 2, -203, 6, 0, 7); g.fill(); g.fillStyle = '#fff'; }
+    g.strokeStyle = '#fff'; g.lineWidth = 6; g.beginPath(); g.arc(0, -180, 16, 0.2, Math.PI - 0.2); g.stroke(); g.strokeStyle = K; }
+  if (vovo) { g.fillStyle = '#eef0f4'; g.lineWidth = 8; g.beginPath(); g.arc(0, -372, 34, 0, 7); g.fill(); g.stroke();
+    g.lineWidth = 6; g.strokeStyle = '#ffd23f'; for (const ex of [-26, 26]) { g.beginPath(); g.arc(ex, -205, 22, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-4, -205); g.lineTo(4, -205); g.stroke();
+    g.strokeStyle = K; g.lineWidth = 12; g.beginPath(); g.moveTo(80, -90); g.lineTo(130, -60); g.lineTo(130, 10); g.stroke(); g.strokeStyle = '#8a5a34'; g.lineWidth = 9; g.beginPath(); g.moveTo(130, 10); g.lineTo(130, -110); g.arc(112, -110, 18, 0, Math.PI, true); g.stroke(); }
+  g.restore(); };
+// gancho: torre tomando refri de canudinho; t = balanço; sip = 0..1 (bolhas subindo)
+export const sip = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g);
+  g.fillStyle = '#7fbf5a'; g.fillRect(22, 740, 548, 74); g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); g.fillStyle = '#7fbf5a'; g.fillRect(16, 740, 560, 80); g.restore();
+  const w = 0.03 * Math.sin(t); eiffelT(g, 200, 760, 1.05, true, 1);
+  g.save(); g.translate(430, 760); g.rotate(w); sodaB(g, 0, 0, 1.05, false, false); g.restore();
+  g.strokeStyle = K; g.lineWidth = 22; g.lineCap = 'round'; g.beginPath(); g.moveTo(430, 430); g.lineTo(430, 330); g.quadraticCurveTo(420, 250, 300, 270); g.lineTo(218, 278); g.stroke();
+  g.strokeStyle = '#ff5a8a'; g.lineWidth = 12; g.stroke();
+  for (let k = 0; k < 3; k++) { const u = ((t * 0.25 + k / 3) % 1); g.fillStyle = '#4a2416'; g.beginPath(); g.arc(430 - (u > 0.5 ? (u - 0.5) * 400 : 0), 420 - Math.min(u, 0.5) * 300, 7, 0, 7); g.fill(); }
+  g.restore(); };
+// TV com propaganda de Natal (garrafa de gorro); t = neve
+export const tvXmas = (p, t = 0) => { const g = p.g; g.save(); g.translate(300, 470); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 12;
+  g.fillStyle = '#3a3f52'; g.beginPath(); g.roundRect(-250, -230, 500, 400, 36); g.fill(); g.stroke();
+  g.fillStyle = '#2b5fa8'; g.beginPath(); g.roundRect(-210, -195, 420, 320, 24); g.fill(); g.stroke();
+  g.save(); g.beginPath(); g.roundRect(-210, -195, 420, 320, 24); g.clip(); g.fillStyle = '#fff'; for (let k = 0; k < 22; k++) { const x = -200 + (k * 97) % 400, y = -190 + ((k * 61 + t * 60) % 310); g.beginPath(); g.arc(x, y, 6, 0, 7); g.fill(); }
+  g.fillStyle = '#f4f6fa'; g.fillRect(-210, 80, 420, 50); sodaB(g, 0, 95, 0.75, false, true);
+  g.fillStyle = '#d8322f'; g.beginPath(); g.moveTo(-40, -170); g.lineTo(40, -170); g.lineTo(60, -230); g.closePath(); g.lineWidth = 8; g.fill(); g.stroke(); g.fillStyle = '#fff'; g.beginPath(); g.arc(60, -228, 14, 0, 7); g.fill(); g.stroke(); g.fillRect(-48, -182, 96, 20); g.strokeRect(-48, -182, 96, 20);
+  g.restore(); g.lineWidth = 12; g.beginPath(); g.moveTo(-80, 170); g.lineTo(-120, 230); g.moveTo(80, 170); g.lineTo(120, 230); g.stroke(); g.restore(); };
+// a vovó Coca com a torre "netinha" (de chupeta); t = balanço
+export const vovo = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd9a8', '#fff3e0');
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); g.fillStyle = '#7fbf5a'; g.fillRect(16, 740, 560, 80); g.restore();
+  g.save(); g.translate(210, 760); g.rotate(0.04 * Math.sin(t)); sodaB(g, 0, 0, 1.15, true, true); g.restore();
+  eiffelT(g, 440, 760, 0.6, true, 0); g.fillStyle = '#ff8ab0'; g.lineWidth = 6; g.beginPath(); g.arc(440, 760 - 158, 12, 0, 7); g.fill(); g.stroke();
+  txt(g, 'NETINHA', 440, 385, 34, '#d8322f'); txt(g, 'VOVÓ', 210, 200, 48, '#7b3fe4'); g.restore(); };
+// copo de refri vs xícara de café (café da manhã); t = vapor
+export const breakfast = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe6a6', '#fff8e8');
+  g.fillStyle = '#b07a4a'; g.fillRect(22, 640, 548, 170); g.strokeRect(22, 640, 548, 170);
+  g.fillStyle = '#fff'; g.beginPath(); g.ellipse(170, 640, 120, 30, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#e9b24a'; g.beginPath(); g.ellipse(150, 625, 50, 22, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#fff6c8'; g.beginPath(); g.ellipse(196, 630, 36, 18, 0, 0, 7); g.fill(); g.stroke();
+  sodaB(g, 410, 650, 0.95, false, true); txt(g, 'BOM DIA!', 300, 220, 54, '#d8322f');
+  g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 8; for (let k = 0; k < 4; k++) { const u = (t * 0.3 + k / 4) % 1; g.beginPath(); g.arc(380 + k * 20, 560 - u * 160, 8, 0, 7); g.stroke(); }
+  g.restore(); };
+// ---- Verdade ou Mito #3 (GTA 6 x Avatar) — projeto motor/gta ----
+// balança: controle (esq.) x rolo de filme (dir.); tilt > 0 = lado do controle desce
+export const scaleGF = (p, tilt = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round'; g.lineCap = 'round'; cardBg(g, '#2a1f5a', '#7b3fe4');
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(240, 780); g.lineTo(360, 780); g.lineTo(320, 740); g.lineTo(280, 740); g.closePath(); g.fill(); g.stroke(); g.fillRect(288, 330, 24, 410); g.strokeRect(288, 330, 24, 410);
+  g.save(); g.translate(300, 340); g.rotate(-tilt); g.fillStyle = '#ffd23f'; g.fillRect(-230, -12, 460, 24); g.strokeRect(-230, -12, 460, 24);
+  for (const sx of [-200, 200]) { g.save(); g.translate(sx, 0); g.rotate(tilt); g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(-70, 200); g.moveTo(0, 0); g.lineTo(70, 200); g.stroke(); g.lineWidth = 12; g.fillStyle = '#ffd23f'; g.beginPath(); g.ellipse(0, 205, 95, 22, 0, 0, 7); g.fill(); g.stroke();
+    if (sx < 0) { g.save(); g.translate(0, 150); g.scale(0.32, 0.32); g.translate(-300, -520); pad(p); g.restore(); }
+    else { g.fillStyle = '#3a3f52'; g.beginPath(); g.arc(0, 130, 62, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#c9c9d2'; for (let k = 0; k < 6; k++) { const a = k * 1.047; g.beginPath(); g.arc(Math.cos(a) * 34, 130 + Math.sin(a) * 34, 13, 0, 7); g.fill(); } g.fillStyle = K; g.beginPath(); g.arc(0, 130, 10, 0, 7); g.fill(); }
+    g.restore(); }
+  g.restore(); txt(g, 'JOGO', 110, 760, 42, '#fff'); txt(g, 'FILME', 490, 760, 42, '#fff'); g.restore(); };
+// caixa de jogo "GTA 6" (genérica: pôr do sol + palmeira) com troféu de recorde; t = brilho
+export const gameBox = (p, t = 0, trophy = true) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round';
+  g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.roundRect(140, 214, 340, 470, 26); g.fill();
+  const gr = g.createLinearGradient(0, 200, 0, 670); gr.addColorStop(0, '#ff4fa3'); gr.addColorStop(0.6, '#ffb347'); gr.addColorStop(1, '#2bc6d8');
+  g.fillStyle = gr; g.beginPath(); g.roundRect(128, 200, 340, 470, 26); g.fill(); g.stroke();
+  g.fillStyle = '#ffe14f'; g.beginPath(); g.arc(298, 470, 80, Math.PI, 0); g.fill();
+  g.fillStyle = '#1a1030'; g.fillRect(380, 430, 14, 200); for (let k = 0; k < 5; k++) { g.save(); g.translate(387, 430); g.rotate(-1.9 + k * 0.6); g.beginPath(); g.ellipse(50, 0, 55, 14, 0, 0, 7); g.fill(); g.restore(); }
+  g.fillStyle = '#fff'; g.font = 'bold 92px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 14; g.strokeText('GTA 6', 298, 290); g.fillText('GTA 6', 298, 290);
+  if (trophy) { g.save(); g.translate(470, 640); g.rotate(0.15 * Math.sin(t)); g.lineWidth = 10; g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(-60, -110); g.lineTo(60, -110); g.quadraticCurveTo(60, -20, 0, -10); g.quadraticCurveTo(-60, -20, -60, -110); g.fill(); g.stroke(); g.fillRect(-12, -12, 24, 40); g.strokeRect(-12, -12, 24, 40); g.fillRect(-45, 26, 90, 26); g.strokeRect(-45, 26, 90, 26);
+    txt(g, '1º', 0, -70, 40, K); g.restore();
+    for (let k = 0; k < 5; k++) { const a = t + k * 1.26; g.fillStyle = '#fff'; g.beginPath(); g.arc(300 + Math.cos(a) * 230, 450 + Math.sin(a) * 280, 8 + 4 * Math.sin(a * 2), 0, 7); g.fill(); } }
+  g.restore(); };
+// cinema: tela azul, letreiro, pipoca, calendário de meses passando; t = 0..1
+export const cinema = (p, t = 0, sad = false) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round'; cardBg(g, '#3a1020', '#6a1a30');
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.roundRect(70, 160, 460, 90, 20); g.fill(); g.stroke(); txt(g, 'AVATAR', 300, 205, 62, '#d8322f');
+  for (let k = 0; k < 10; k++) { g.fillStyle = (Math.floor(t * 12) + k) % 2 ? '#fff6b0' : '#ff9a3a'; g.beginPath(); g.arc(90 + k * 47, 265, 8, 0, 7); g.fill(); }
+  g.fillStyle = '#4fb8ff'; g.beginPath(); g.roundRect(70, 300, 460, 250, 16); g.fill(); g.stroke(); g.fillStyle = '#2f8fd8'; for (let k = 0; k < 4; k++) { g.beginPath(); g.ellipse(140 + k * 110, 520, 50, 70, 0, Math.PI, 0); g.fill(); }
+  g.fillStyle = '#fff'; g.save(); g.translate(170, 700); g.fillStyle = '#d8322f'; g.beginPath(); g.moveTo(-60, -90); g.lineTo(60, -90); g.lineTo(45, 60); g.lineTo(-45, 60); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#fff'; g.fillRect(-20, -88, 22, 146); g.fillStyle = '#fff8d0'; for (let k = 0; k < 6; k++) { g.beginPath(); g.arc(-50 + k * 20, -100 - (k % 2) * 16, 22, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); } g.restore();
+  g.save(); g.translate(420, 700); g.fillStyle = '#fff'; g.lineWidth = 10; g.beginPath(); g.roundRect(-90, -90, 180, 160, 16); g.fill(); g.stroke(); g.fillStyle = '#d8322f'; g.beginPath(); g.roundRect(-90, -90, 180, 46, [16, 16, 0, 0]); g.fill(); g.stroke();
+  const mm = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET']; txt(g, mm[Math.min(8, Math.floor(t * 9))], 0, 0, 56, K); g.restore();
+  if (sad) { g.fillStyle = '#fff'; g.lineWidth = 6; g.beginPath(); g.arc(150, 650, 10, 0, 7); g.arc(190, 650, 10, 0, 7); g.fill(); g.beginPath(); g.arc(170, 690, 14, Math.PI + 0.3, -0.3); g.stroke(); }
+  g.restore(); };
+// calendário "FOLGA" + controle; t = balanço
+export const folga = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round';
+  g.save(); g.translate(300, 400); g.rotate(-0.05); g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(-195, -175, 400, 360); g.fillStyle = '#fff'; g.fillRect(-205, -185, 400, 360); g.strokeRect(-205, -185, 400, 360);
+  g.fillStyle = '#2f6fb2'; g.fillRect(-205, -185, 400, 80); g.strokeRect(-205, -185, 400, 80); txt(g, 'SEGUNDA', -5, -145, 52, '#fff');
+  txt(g, 'TRABALHO', -5, -40, 50, '#888'); g.strokeStyle = '#d8322f'; g.lineWidth = 14; g.beginPath(); g.moveTo(-160, -40); g.lineTo(150, -40); g.stroke();
+  g.save(); g.translate(-5, 80); g.rotate(-0.12 + 0.05 * Math.sin(t)); txt(g, 'FOLGA!', 0, 0, 96, '#1f9d55'); g.restore(); g.restore();
+  g.save(); g.translate(300, 700); g.rotate(0.1 * Math.sin(t * 1.3)); g.scale(0.7, 0.7); g.translate(-300, -520); pad(p); g.restore(); g.restore(); };

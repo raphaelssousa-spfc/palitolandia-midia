@@ -15,6 +15,14 @@ Instagram: @palitolandia.ia (conectado via Windsor.ai, conector `instagram`, con
 - HUMOR BRASILEIRO: ~1 a cada 4 vídeos, tema ou piada com jeito do Nordeste/Brasil (o "GPS da novela em Fortaleza" teve o recorde de curtidas).
 - Série A, fechamento: "Manda pra/pro [alguém específico e engraçado]. E segue a Palitolândia ponto i a pra ver o próximo." Duração 20–30 s; virada depois de ~metade do vídeo.
 
+## AJUSTES 24/11 (pedido do dono — valem MAIS que tudo acima e abaixo onde conflitarem)
+Motivo: o vídeo do GTA 6 teve 1.494 views (melhor desde 12/11) e foi mais assistido; os "Parece mentira" #9 a #13 ficaram entre 8 e 1.299 views (a maioria < 400, ~8 s assistidos).
+- TEMA QUENTE: 1 de cada 3 vídeos é de um assunto em alta na semana (jogo, filme, série, celular, famoso, notícia), encaixado na série A ou B. No máximo 2 buscas para achar e conferir (nada de boato). Os outros seguem a regra do TEMA FAMOSO (19/11). Marcar em `temas.md` quais foram "tema quente" e `"tema_quente": true` na fila.
+- PRIMEIRA FRASE = PERGUNTA DIRETA (A) ou AFIRMAÇÃO (B), falada, escrita e no começo da legenda do post. Selo da série só pequeno no canto. Nunca "Parece mentira #N"/"Verdade ou mito? #N" no começo da legenda nem falado no começo.
+- COMENTÁRIO FÁCIL: o pedido de comentário é pergunta de escolha A ou B ligada ao tema, resposta de 1 palavra (ex.: "Coca ou guaraná?", "Já comprou ou vai esperar?"). Vale para a fala final, a legenda e o campo `comentario`. Nunca genérico. Variar sempre.
+- SEM TEASER: nada de "Próximo:"/"Amanhã:" na legenda nem no vídeo. `proximo.md` continua guardando o tema do próximo da série A (uso interno).
+- Fechamento série A: pergunta de escolha + "Manda pro [alguém específico e engraçado]" + "E segue a Palitolândia ponto i a pra ver o próximo."
+
 ## SÉRIE B — VERDADE OU MITO? (18/11)
 - Uma afirmação extraordinária que pode ser VERDADE (coisa inacreditável que é real) ou MITO (coisa que todo mundo acha verdade e não é). Conta a história toda e SÓ NO FINAL revela.
 - Temas: lista em `temas.md` (usar na ordem; depois dos 10, criar novos no mesmo estilo, alternando verdade e mito sem padrão óbvio). Marcar "feito" ao produzir.
