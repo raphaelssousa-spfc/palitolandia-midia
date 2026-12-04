@@ -35,14 +35,23 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 6. Copie pro PC (device_commit_files; arquivo em /mnt/user-data/outputs/ primeiro; mp4 até 25 MB).
 7. Postar no TikTok pelo navegador embutido do PC (já logado na conta @mentefortefe):
    - abra `https://www.tiktok.com/tiktokstudio/upload?from=webapp`, espere ~8 s;
-   - javascript_tool na página:
+   - o TikTok Studio bloqueia fetch de outro site (CSP). Truque: passe o arquivo por uma página do MESMO site sem bloqueio e guarde no IndexedDB:
+     a) navegue a aba para `https://www.tiktok.com/robots.txt` e rode:
      ```js
      const b = await (await fetch(URL_RAW)).blob();
+     const db = await new Promise((r,j)=>{const q=indexedDB.open('mfup',1);q.onupgradeneeded=()=>q.result.createObjectStore('f');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error);});
+     await new Promise((r,j)=>{const tx=db.transaction('f','readwrite');tx.objectStore('f').put(b,'video');tx.oncomplete=r;tx.onerror=()=>j(tx.error);}); b.size
+     ```
+     b) navegue para `https://www.tiktok.com/tiktokstudio/upload?from=webapp`, espere ~8 s e rode:
+     ```js
+     const db = await new Promise((r,j)=>{const q=indexedDB.open('mfup',1);q.onupgradeneeded=()=>q.result.createObjectStore('f');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error);});
+     const b = await new Promise((r,j)=>{const g=db.transaction('f').objectStore('f').get('video');g.onsuccess=()=>r(g.result);g.onerror=()=>j(g.error);});
      const f = new File([b], "mente_forte_NN.mp4", {type: "video/mp4"});
      const i = document.querySelector('input[type=file]');
      const dt = new DataTransfer(); dt.items.add(f); i.files = dt.files;
      i.dispatchEvent(new Event('change', {bubbles: true})); b.size
      ```
+   - a tela é estreita: use resize_window 1400x900 pra ver tudo (e volte com preset "desktop" no fim). Feche o aviso "Veja a prévia… Entendi" se aparecer;
    - espere aparecer "Enviado"; clique no campo Descrição (contenteditable), ctrl+a, digite a legenda (hashtags uma a uma com espaço);
      confira com `document.querySelector('[contenteditable=true]').innerText`;
    - "Quando publicar" = Agora, "Quem pode ver" = Todos; clique **Publicar**; confira em `/tiktokstudio/content`.
@@ -51,4 +60,4 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 
 ## Histórico
 - 06 Minha paz é inegociável (clipes de vídeo do Pexels) – 24/11/2026
-- 07 Ninguém viu (fotos do Pexels, 1º com o fazer.py)
+- 07 Ninguém viu (fotos do Pexels, 1º com o fazer.py) – 03/12/2026

@@ -1,8 +1,19 @@
 {
  "feitos": [
-  {"num": 6, "titulo": "Minha paz é inegociável", "pasta": "videos/06-minha-paz", "postado_em": "2026-11-24T18:30-03:00",
-   "legenda": "Sua paz vale mais do que qualquer coisa. 🙏 Escolher a paz não é egoísmo, é cuidado. Manda pra quem precisa ouvir isso hoje. #minhapaz #reflexao #fe #superacao #motivacao #paz #deus"},
-  {"num": 7, "titulo": "Ninguém viu", "pasta": "videos/07-ninguem-viu", "postado_em": null, "legenda": null}
+  {
+   "num": 6,
+   "titulo": "Minha paz é inegociável",
+   "pasta": "videos/06-minha-paz",
+   "postado_em": "2026-11-24T18:30-03:00",
+   "legenda": "Sua paz vale mais do que qualquer coisa. 🙏 Escolher a paz não é egoísmo, é cuidado. Manda pra quem precisa ouvir isso hoje. #minhapaz #reflexao #fe #superacao #motivacao #paz #deus"
+  },
+  {
+   "num": 7,
+   "titulo": "Ninguém viu",
+   "pasta": "videos/07-ninguem-viu",
+   "postado_em": "2026-12-03T23:33-03:00",
+   "legenda": "Ninguém viu o que você aguentou... mas Deus viu. 🙏 Comenta amém se você acredita que a sua hora vai chegar. #fe #superacao #reflexao #motivacao #deus #forca"
+  }
  ],
  "fila_temas": [
   "Você não está atrasado (cada um tem seu tempo; para de se comparar)",
