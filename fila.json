@@ -196,6 +196,18 @@
       "serie": "A",
       "formato": "novo (16/11) + ajustes 19/11 e 24/11",
       "status": "pendente"
+    },
+    {
+      "id": "gta6-avatar",
+      "video": "videos/gta6-avatar.mp4",
+      "capa": "videos/gta6-avatar-capa.jpg",
+      "legenda": "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro? 🎮🎬\nPensa bem antes de ver o final...\nJá comprou ou vai esperar? Conta aqui 👇\nSegue @palitolandia.ia pra ver o próximo.\n#gta6 #verdadeoumito #curiosidades #games #avatar",
+      "comentario": "Já comprou o GTA 6 ou vai esperar? 👇",
+      "episodio": 3,
+      "serie": "B",
+      "tema_quente": true,
+      "formato": "serie B (18/11) + ajustes 24/11",
+      "status": "pendente"
     }
   ]
 }
