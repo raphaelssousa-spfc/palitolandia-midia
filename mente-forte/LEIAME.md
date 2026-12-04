@@ -10,14 +10,16 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
   última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
 - Logo + @mentefortefe embaixo, na zona segura (o fazer.py já faz).
-- Legenda no estilo "I mistura" (escolhido pelo dono 03/12): em cada frase, UMA palavra forte aparece gigante em letra de livro itálica dourada,
-  o resto da frase pequeno em branco em cima e embaixo, tudo no terço de cima. Barra dourada de progresso no topo.
-  SEM emoji e NADA por cima do meio das fotos (o fazer.py já faz; não acrescente outros efeitos).
-  No video.json, "efeitos": uma entrada por frase com {"palavra": "<a palavra forte da frase>"} (escolha a que mais pesa: "Deus", "noites", "chorou"...).
-- Tamanho: 6 frases de conteúdo + 2 de CTA, uns 18–25 s. Frases curtas, português simples, nada de clichê de coach.
-- "Deus" com D maiúsculo. Versículo: cite o livro e o número, texto curto (no máximo uma frase), tradução Almeida.
-- Fundo: FOTOS do Pexels (licença grátis, sem crédito obrigatório). Uma foto por trecho; o fazer.py dá movimento lento.
-  Vídeos do Pexels ficam mais bonitos, mas o servidor não baixa de videos.pexels.com e o navegador do PC não salva downloads; por isso fotos.
+- ESTILO DA LEGENDA MUDA A CADA VÍDEO (pedido do dono 03/12: "sempre mudando, sempre visando prender a atenção"). No video.json, "estilo" = uma letra:
+  I mistura (palavra forte gigante em letra de livro dourada, resto pequeno) · A dourado (palavras fortes douradas) · B caixa amarela (maiúsculas, palavra forte num fundo amarelo)
+  C uma palavra por vez (gigante, no ritmo da fala) · D pílula escura (faixa escura atrás) · E livro (itálico entre aspas, ótimo pra versículo)
+  F brilho (letra alta com brilho dourado, cara de cinema) · G karaokê (a palavra falada acende em verde) · H caixa branca (texto preto em faixa branca)
+  K contorno (letra grossa com borda amarela) · L empilhado (pedaços em tamanhos diferentes, palavra forte gigante dourada).
+  Escolha o que COMBINA com o tema: versículo/oração → E ou I; dor, saudade, cansaço → I, D, E ou G; virada, força, desafio → K, F, L, C ou B; reflexão calma → D, H, G ou A.
+  Nunca repita o estilo dos 2 últimos vídeos (veja "estilo" em estado.json → feitos). Gancho forte pede estilo forte (C, K, L, B) quando o tema deixar.
+  Teste rápido: `python3 tools/fazer.py <pasta> --previa --estilo X`. Barra dourada de progresso no topo e logo embaixo valem pra todos.
+  SEM emoji e NADA por cima do meio das fotos (não acrescente outros efeitos).
+  No video.json, "efeitos": uma entrada por frase com {"palavra": "<a palavra forte da frase>"} (a que mais pesa: "Deus", "noites", "chorou"...).
 - Arquivos de cada vídeo no PC: `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\CANAL DARK\MENTE FORTE\NN - <Título sem acento>\`
   (vídeo final, roteiro.txt, legenda.txt, fotos/). Uma pasta nova por vídeo. Não apagar nada do PC.
 - Legenda do post: NOVA a cada vídeo, ligada ao tema, jeito de gente falando (sem cara de IA, sem "transforme", sem lista).

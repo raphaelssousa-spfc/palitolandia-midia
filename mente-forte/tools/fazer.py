@@ -228,6 +228,113 @@ def montar(d, cfg, P, so=None):
             n = ki + 1; y += kh
         for ln in la: put(ln, y); y += lhs
 
+    # ---- outros estilos de legenda (o dono quer um estilo diferente a cada vídeo, sempre prendendo a atenção)
+    #      video.json "estilo": I mistura | A dourado | B caixa | C palavra | D pilula | E livro | F brilho | G karaoke | H branca | K contorno | L empilhado
+    GF = "/usr/share/fonts/truetype/google-fonts/ofl/"
+    FONTS = {"anton": GF + "anton/Anton-Regular.ttf", "arch": GF + "archivoblack/ArchivoBlack-Regular.ttf",
+             "mont": MONT, "serif": SERIF_I, "dj": BOLD}
+    _fc = {}
+    def F(name, sz):
+        key = (name, sz)
+        if key not in _fc:
+            try:
+                _fc[key] = ImageFont.truetype(FONTS[name], sz)
+                if name == "mont": _fc[key].set_variation_by_axes([800])
+            except Exception: _fc[key] = font(sz)
+        return _fc[key]
+    EST = {
+        "A": dict(font="dj", size=96, upper=False, key=GOLD),
+        "B": dict(font="arch", size=74, upper=True, keybox=(255, 214, 0), keycol=(0, 0, 0)),
+        "D": dict(font="mont", size=70, upper=False, linebox=(0, 0, 0, 170), key=GOLD),
+        "E": dict(font="serif", size=104, upper=False, key=GOLD, col=(250, 245, 230), quotes=True),
+        "F": dict(font="anton", size=124, upper=True, glow=True, col=(255, 248, 225), key=GOLD),
+        "G": dict(font="arch", size=76, upper=False, karaoke=(80, 255, 160)),
+        "H": dict(font="mont", size=68, upper=False, linebox=(255, 255, 255, 255), col=(0, 0, 0), key=(0, 0, 0)),
+        "K": dict(font="anton", size=130, upper=True, stroke=(255, 200, 0), key=(255, 255, 255)),
+    }
+    estilo = cfg.get("estilo", "I").upper()
+
+    def estilo_geral(img, k, p, t, st):
+        words = p["w"]; f = F(st["font"], st["size"]); col0 = st.get("col", WHITE); ki = key_index(k, p)
+        txt = [(w.upper() if st.get("upper") else w) for w, _ in words]
+        if st.get("quotes"): txt[0] = "“" + txt[0]; txt[-1] = txt[-1] + "”"
+        maxw = W - 140
+        while True:
+            lines, cur = [], []
+            for j, w in enumerate(txt):
+                if cur and f.getlength(" ".join(txt[x] for x in cur + [j])) > maxw: lines.append(cur); cur = [j]
+                else: cur.append(j)
+            lines.append(cur)
+            if all(f.getlength(" ".join(txt[x] for x in ln)) <= maxw for ln in lines) or f.size < 40: break
+            f = F(st["font"], f.size - 6)
+        lh = int(f.size * 1.32); total = lh * len(lines); y0 = max(190, int(H * .30) - total // 2)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        spoken = max([j for j, (_, tt) in enumerate(words) if t >= tt - .05] or [-1])
+        for li, ln in enumerate(lines):
+            vis_ln = [j for j in ln if t >= words[j][1] - .05]
+            if not vis_ln: continue
+            lw = f.getlength(" ".join(txt[j] for j in ln)); x = (W - lw) / 2; y = y0 + li * lh
+            if st.get("linebox"):
+                ww = f.getlength(" ".join(txt[j] for j in vis_ln))
+                ld.rounded_rectangle([x - 26, y - 10, x + ww + 26, y + f.size * 1.18], 22, fill=st["linebox"])
+            for j in ln:
+                tt = words[j][1]; vis = ease((t - tt + .05) / .15); wlen = f.getlength(txt[j])
+                if vis > 0:
+                    iskey = (j == ki)
+                    c = st.get("key", GOLD) if iskey and "key" in st else col0
+                    if st.get("karaoke"): c = st["karaoke"] if j == spoken else col0
+                    a = int(255 * vis); yy = y + int(14 * (1 - vis))
+                    if iskey and st.get("keybox"):
+                        ld.rounded_rectangle([x - 12, yy - 4, x + wlen + 12, yy + f.size * 1.2], 14, fill=(*st["keybox"], a)); c = st["keycol"]
+                    elif not st.get("linebox"):
+                        ld.text((x + 4, yy + 5), txt[j], font=f, fill=(0, 0, 0, int(a * .8)))
+                    if st.get("stroke"):
+                        ld.text((x, yy), txt[j], font=f, fill=(*c, a), stroke_width=10, stroke_fill=(*st["stroke"], a))
+                    else:
+                        ld.text((x, yy), txt[j], font=f, fill=(*c[:3], a))
+                x += wlen + f.getlength(" ")
+        if st.get("glow"):
+            from PIL import ImageFilter
+            g = lay.filter(ImageFilter.GaussianBlur(16)); gr = Image.new("RGBA", (W, H), (255, 180, 50, 0)); gr.putalpha(g.getchannel("A"))
+            img = Image.alpha_composite(img.convert("RGBA"), gr)
+        return Image.alpha_composite(img.convert("RGBA"), lay).convert("RGB")
+
+    def estilo_palavra(img, k, p, t):   # C: uma palavra por vez, gigante
+        words = p["w"]; ki = key_index(k, p); j = max([j for j, (_, tt) in enumerate(words) if t >= tt - .05] or [0])
+        w = words[j][0].upper(); x = (t - words[j][1] + .05) / .25; sc = max(.3, backease(min(1, max(0, x))))
+        sz = int(200 * sc); f = F("anton", max(20, sz))
+        while f.getlength(w) > W - 120 and sz > 60: sz -= 10; f = F("anton", sz)
+        dr = ImageDraw.Draw(img); c = GOLD if j == ki else WHITE
+        dr.text((W / 2 + 6, int(H * .30) + 8), w, font=f, fill=(0, 0, 0), anchor="mm")
+        dr.text((W / 2, int(H * .30)), w, font=f, fill=c, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
+        return img
+
+    def estilo_empilhado(img, k, p, t):  # L: pedaços em tamanhos diferentes, palavra forte maior e dourada
+        words = p["w"]; ki = key_index(k, p); dr = ImageDraw.Draw(img)
+        rows, cur = [], []
+        for j in range(len(words)):
+            if j == ki:
+                if cur: rows.append(cur)
+                rows.append([j]); cur = []
+            else:
+                cur.append(j)
+                if len(cur) == 3: rows.append(cur); cur = []
+        if cur: rows.append(cur)
+        sizes = []
+        for r in rows:
+            sz = 210 if r == [ki] else (120 if len(r) == 1 else 92)
+            txt = " ".join(words[j][0].upper() for j in r); f = F("anton", sz)
+            while f.getlength(txt) > W - 120 and sz > 50: sz -= 8; f = F("anton", sz)
+            sizes.append((txt, f, r))
+        total = sum(int(f.size * 1.18) for _, f, _ in sizes); y = max(170, int(H * .30) - total // 2)
+        for txt, f, r in sizes:
+            tt = words[r[0]][1]; vis = ease((t - tt + .05) / .18)
+            if vis > 0:
+                c = GOLD if r == [ki] else WHITE; c = tuple(int(v * vis + 6 * (1 - vis)) for v in c)
+                w = f.getlength(txt); dr.text(((W - w) / 2 + 5, y + 6), txt, font=f, fill=(0, 0, 0)); dr.text(((W - w) / 2, y), txt, font=f, fill=c)
+            y += int(f.size * 1.18)
+        return img
+
     def frame(i):
         t = i / FPS; s = 1 + .10 * i / NF; bw, bh = int(W * s), int(H * s)
         img = dark.resize((bw, bh), Image.BILINEAR).crop(((bw - W) // 2, (bh - H) // 2, (bw - W) // 2 + W, (bh - H) // 2 + H))
@@ -255,7 +362,11 @@ def montar(d, cfg, P, so=None):
         if cur:
             k, p = cur
             if k != last:
-                estilo_mistura(dr, k, p, t)
+                if estilo in EST: img = estilo_geral(img, k, p, t, EST[estilo])
+                elif estilo == "C": img = estilo_palavra(img, k, p, t)
+                elif estilo == "L": img = estilo_empilhado(img, k, p, t)
+                else: estilo_mistura(dr, k, p, t)
+                dr = ImageDraw.Draw(img)
             else:
               ws = [w for w, _ in p["w"]]; sz = 84
               lines = layout(ws, sz); f = font(sz); lh = int(sz * 1.25); y0 = int(H * .56); n = 0
@@ -296,6 +407,7 @@ def montar(d, cfg, P, so=None):
 
 if __name__ == "__main__":
     d = os.path.abspath(sys.argv[1]); cfg = json.load(open(f"{d}/video.json")); os.makedirs(f"{d}/work", exist_ok=True)
+    if "--estilo" in sys.argv: cfg["estilo"] = sys.argv[sys.argv.index("--estilo") + 1]
     P = json.load(open(f"{d}/work/phrases.json")) if os.path.exists(f"{d}/work/phrases.json") and os.path.exists(f"{d}/voice.wav") else narracao(d, cfg)
     if not os.path.exists(f"{d}/mix_raw.wav"): trilha(d, P)
     fundo(d, cfg, P)
