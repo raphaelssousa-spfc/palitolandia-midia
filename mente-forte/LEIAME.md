@@ -1,0 +1,54 @@
+# Mente Forte (@mentefortefe) – como fazer e postar um vídeo
+
+TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"), motivação e fé, em português do Brasil.
+Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
+
+## Regras do dono (valem sempre)
+- Voz **pm_santa** (já é o padrão do fazer.py). Legenda queimada no vídeo (sempre a versão com legenda).
+- **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
+- **Final de verdade**, nunca terminar do nada. As 2 últimas frases são sempre o CTA:
+  penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
+  última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
+- Logo + @mentefortefe embaixo, na zona segura (o fazer.py já faz).
+- Tamanho: 6 frases de conteúdo + 2 de CTA, uns 18–25 s. Frases curtas, português simples, nada de clichê de coach.
+- "Deus" com D maiúsculo. Versículo: cite o livro e o número, texto curto (no máximo uma frase), tradução Almeida.
+- Fundo: FOTOS do Pexels (licença grátis, sem crédito obrigatório). Uma foto por trecho; o fazer.py dá movimento lento.
+  Vídeos do Pexels ficam mais bonitos, mas o servidor não baixa de videos.pexels.com e o navegador do PC não salva downloads; por isso fotos.
+- Arquivos de cada vídeo no PC: `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\CANAL DARK\MENTE FORTE\NN - <Título sem acento>\`
+  (vídeo final, roteiro.txt, legenda.txt, fotos/). Uma pasta nova por vídeo. Não apagar nada do PC.
+- Legenda do post: NOVA a cada vídeo, ligada ao tema, jeito de gente falando (sem cara de IA, sem "transforme", sem lista).
+  1–2 frases curtas + 1 pedido de comentário + 5 a 7 hashtags (#fe #superacao #reflexao #motivacao + 2–3 do tema). Sem @ de ninguém.
+
+## Passo a passo
+1. Tema: o 1º de `estado.json` → `fila_temas` (se acabar, invente um novo no mesmo estilo: dor do dia a dia + virada de fé/força).
+2. Roteiro: escreva `video.json` (modelo: `videos/07-ninguem-viu/video.json`):
+   `num` (próximo número), `titulo`, `frases` (8, cada uma termina com ponto), `dourado` (palavras-chave minúsculas que ficam douradas),
+   `clipes` (5 fotos; cada uma cobre as frases listadas; todas as frases antes do CTA precisam de foto), `cta`: 2.
+3. Fotos: ache IDs no Pexels com WebSearch (`site:pexels.com/photo <termo em inglês>`) ou pelo navegador embutido do PC
+   (`fetch('/search/<termo>/?orientation=portrait')` numa aba do pexels.com e pegue `/photo/...-<ID>/`).
+   Baixe pelo servidor: `curl -o clipes/N_nome.jpg "https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2000"`.
+   OLHE cada foto (folha de miniaturas): tem que combinar com a frase, vertical ou recortável, sem marca, sem texto, sem famoso. Gente brasileira/latina quando der.
+4. `python3 tools/fazer.py <pasta> --previa` → OLHE `previa.jpg` (texto legível, nada cortado, foto certa em cada frase).
+   Depois `python3 tools/fazer.py <pasta>` → `<pasta>/mente_forte_NN.mp4`. O 1º uso baixa o modelo de voz pelo npm (~92 MB).
+5. Salve `videos/NN-slug/` (mp4 + video.json + legenda.txt), commit e `git -c push.negotiate=true push` (pull --rebase antes).
+   URL pública: `https://raw.githubusercontent.com/raphaelssousa-spfc/palitolandia-midia/<sha>/mente-forte/videos/NN-slug/mente_forte_NN.mp4` (confira 200 com curl).
+6. Copie pro PC (device_commit_files; arquivo em /mnt/user-data/outputs/ primeiro; mp4 até 25 MB).
+7. Postar no TikTok pelo navegador embutido do PC (já logado na conta @mentefortefe):
+   - abra `https://www.tiktok.com/tiktokstudio/upload?from=webapp`, espere ~8 s;
+   - javascript_tool na página:
+     ```js
+     const b = await (await fetch(URL_RAW)).blob();
+     const f = new File([b], "mente_forte_NN.mp4", {type: "video/mp4"});
+     const i = document.querySelector('input[type=file]');
+     const dt = new DataTransfer(); dt.items.add(f); i.files = dt.files;
+     i.dispatchEvent(new Event('change', {bubbles: true})); b.size
+     ```
+   - espere aparecer "Enviado"; clique no campo Descrição (contenteditable), ctrl+a, digite a legenda (hashtags uma a uma com espaço);
+     confira com `document.querySelector('[contenteditable=true]').innerText`;
+   - "Quando publicar" = Agora, "Quem pode ver" = Todos; clique **Publicar**; confira em `/tiktokstudio/content`.
+     "Conteúdo sob análise" é normal (o TikTok revisa e libera sozinho).
+8. Atualize `estado.json` (item em `feitos` com postado_em e legenda; tire o tema da fila). Commit e push.
+
+## Histórico
+- 06 Minha paz é inegociável (clipes de vídeo do Pexels) – 24/11/2026
+- 07 Ninguém viu (fotos do Pexels, 1º com o fazer.py)
