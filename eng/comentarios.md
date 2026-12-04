@@ -2,6 +2,24 @@
 
 Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias seguidos nem repetir comentário.
 
+## 2026-12-04
+
+1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
+   - Se for de asfalto: "Rolo de pneus e rolo liso não fazem o mesmo serviço: o de pneus amassa e fecha vazios, o liso dá acabamento. A ordem e o número de passadas se acertam num trecho experimental."
+   - Se for de outra obra: "Boa. No dimensionamento, contar os caminhões separados por tipo de eixo é essencial. Quem castiga o pavimento é a carga pesada, o carro quase não entra na conta."
+2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
+   - Se for de rua/asfalto: "Tapa-buraco com corte reto, fundo limpo e pintura de ligação também nas laterais dura bem mais do que só jogar massa no buraco."
+   - Se for de outra obra: "Boa. Tubo de drenagem precisa de berço bem feito e reaterro cuidadoso nas laterais. Sem apoio uniforme, ele trinca ou desalinha."
+3. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
+   - Se for de estrutura/concreto: "Água a mais no caminhão pra facilitar o lançamento derruba a resistência. Se precisa de mais fluidez, o caminho é aditivo, combinado com a concreteira."
+   - Se for de outra obra: "Concordo. Encunhar a alvenaria cedo demais costuma dar trinca. Esperar a parede assentar antes de apertar contra a viga ajuda muito."
+4. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
+   - Se for de infiltração/trinca: "Em marquise e sacada em balanço, infiltração não é só estética: a água corrói a armadura de cima, justamente a que segura a peça."
+   - Se for de outra obra: "Boa. Selante de junta em fachada também tem vida útil. Ressecado, ele deixa a água entrar atrás do revestimento."
+5. [@eduardomikail](https://www.instagram.com/eduardomikail/) – construção e dicas de engenharia
+   - Se for de laje/estrutura: "Deixar mestras ou pontos de nível prontos antes de concretar controla a espessura da laje e evita sobrar concreto ou faltar seção."
+   - Se for de outra obra: "Verdade. Antes de furar parede, olhar onde ficam tomadas e registros ajuda, porque a tubulação costuma correr alinhada com eles. Um detector confirma."
+
 ## 2026-12-03
 
 1. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
@@ -191,20 +209,3 @@ Histórico dos últimos 14 dias (mais novo no topo). Não repetir perfil 3 dias 
 5. [@leilabrito_eng](https://www.instagram.com/leilabrito_eng/) – patologias e manutenção predial
    - Se for de infiltração/trinca: "Bom lembrar que mofo no canto da parede muitas vezes é ponte térmica ou umidade subindo do solo, não só falta de ventilação."
    - Se for de outra obra: "Concordo. Registrar fotos e datas das fissuras ajuda a provar se o problema parou ou continua evoluindo."
-
-## 2026-11-20
-
-1. [@pavimentar.eng](https://www.instagram.com/pavimentar.eng/) – pavimentação e asfalto técnico
-   - Se for de asfalto: "Temperatura de compactação é detalhe que muita obra perde. Massa fria na rolagem não adensa direito e o pavimento já nasce com vazios demais."
-   - Se for de outra obra: "Concordo. Controle tecnológico em campo, com ensaio de grau de compactação, é o que separa obra durável de obra que só parece pronta."
-2. [@infra_urbana](https://www.instagram.com/infra_urbana/) – infraestrutura urbana e saneamento
-   - Se for de rua/asfalto: "Buraco que volta toda chuva quase sempre é problema de base saturada. Tapar em cima sem tratar embaixo é só adiar o defeito."
-   - Se for de outra obra: "Ótimo ponto. Cadastro correto das redes antes de abrir vala evita rompimento e retrabalho, e quase ninguém dá valor a isso."
-3. [@eng.civiladrianovanjura](https://www.instagram.com/eng.civiladrianovanjura/) – dicas de obra e engenharia
-   - Se for de estrutura/concreto: "Cura do concreto nos primeiros dias pesa tanto quanto o traço. Concreto que seca rápido demais perde resistência e fissura."
-   - Se for de outra obra: "Boa dica. Padronizar o checklist de conferência antes de concretar ou fechar parede evita erro caro."
-4. [@engcivilcamilasoares](https://www.instagram.com/engcivilcamilasoares/) – engenharia civil no dia a dia
-   - "Isso é real. Engenharia é metade cálculo e metade acompanhar a execução. Projeto bom mal executado vira problema do mesmo jeito."
-5. [@danilolorenceto](https://www.instagram.com/danilolorenceto/) – reforma e obra residencial
-   - Se for de reforma/acabamento: "Vale olhar o caimento do piso antes do porcelanato. Se a água não escoa pro ralo, o problema aparece só depois de pronto."
-   - Se for de outra obra: "Boa. Em reforma, abrir e conferir hidráulica e elétrica antigas antes de revestir poupa muita dor de cabeça."
