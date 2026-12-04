@@ -11,7 +11,16 @@
 
 ## Fila (do mais forte pro mais fraco; o dono pode trocar a ordem)
 SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia, do mato até pronta, mostrando o trabalho de cada um. Um episódio por execução, na ordem. Cada episódio tem gancho próprio e funciona sozinho; "Ep. N" só na capa/legenda. Dizer "limpeza do terreno" (nunca "desmatamento") e citar licença ambiental.
-1. Ep. 1 — Topógrafo marca onde a estrada vai passar (estação total, prisma, estacas, eixo) — em produção 04/12
+1. Ep. 1 — Topógrafo marca onde a estrada vai passar (estação total, prisma, estacas, eixo)
+   - EM ANDAMENTO (04/12): projeto Flow "dez. 04 - 18:25" (https://flow.google.com/project/bee352bc-ea4d-40b9-af07-57d4598f0827), refs já subidas. Clipe 1 GERADO ("Man talking in countryside"); faltam 2–5 (o PC caiu). Camisa: polo azul-claro manga curta. Local: cerrado sem estrada, estação total amarela, estacas com fita laranja.
+   - Movimentos: 1 drone descendo/speed ramp; 2 câmera sai dele pro aparelho e volta; 3 rack focus no ajudante com prisma; 4 órbita cravando estaca; 5 aerial pullback na linha de estacas.
+     1 "Toda rodovia começa assim: no meio do mato, sem máquina nenhuma. Quem chega primeiro é o topógrafo."
+     2 "Esse aparelho é a estação total. Ela mede ângulo e distância com laser, com precisão de milímetro."
+     3 "Lá na frente o ajudante segura o prisma. O laser bate nele e volta, e o aparelho calcula o ponto."
+     4 "Cada estaca dessa marca o centro da estrada e a altura certa. É o mapa que as máquinas vão seguir."
+     5 "Sem topógrafo, a estrada sai torta e a água empoça. Você sabia que tudo começa com ele?"
+   - Tela final #q: "Sabia que tudo<br><em>começa com ele?</em>" (left:60px; width:960px; font-size:78px)
+   - Barba no prompt: "short neatly trimmed full beard ... ends just below the chin ... gray-white patch in the center of the chin (not long, not pointed, no goatee)"
 2. Ep. 2 — Limpeza do terreno: trator de esteira tira mato e raiz (com licença ambiental)
 3. Ep. 3 — Corte e aterro: escavadeira, caminhão, morro vira plano
 4. Ep. 4 — Compactação: rolo pé-de-carneiro, teste de densidade
