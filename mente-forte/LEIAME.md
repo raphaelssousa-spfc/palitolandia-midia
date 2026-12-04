@@ -6,6 +6,8 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 ## Regras do dono (valem sempre)
 - Voz **pm_santa** (já é o padrão do fazer.py). Legenda queimada no vídeo (sempre a versão com legenda).
 - **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
+- Tamanho (pedido do dono 04/12): vídeos de uns 30 s (28–35 s). Umas 10 frases de conteúdo + 2 de CTA, 7 a 8 fotos (troca de cena a cada 3–5 s).
+  Estrutura: gancho forte → a dor (2–3 frases) → a virada com fé (versículo ou frase forte) → o que fazer agora → esperança → CTA. Frases curtas, português simples, nada de clichê de coach.
 - **Final de verdade**, nunca terminar do nada. As 2 últimas frases são sempre o CTA:
   penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
   última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
