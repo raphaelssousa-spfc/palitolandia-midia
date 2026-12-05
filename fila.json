@@ -195,7 +195,9 @@
       "episodio": 15,
       "serie": "A",
       "formato": "novo (16/11) + ajustes 19/11 e 24/11",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-05 20:43 (America/Fortaleza)",
+      "media_id": "18141376696632813"
     },
     {
       "id": "gta6-avatar",
