@@ -1,0 +1,126 @@
+{
+ "num": 8,
+ "titulo": "Você não está atrasado",
+ "estilo": "K",
+ "frases": [
+  "Você não está atrasado.",
+  "Eu sei como dói ver todo mundo andando.",
+  "Um já casou e o outro já se formou.",
+  "E você olha pra sua vida e acha que ficou pra trás.",
+  "Mas Eclesiastes três diz que tudo tem o seu tempo determinado.",
+  "Então para de se comparar.",
+  "Faz hoje o que dá pra fazer.",
+  "Semente também cresce sem ninguém ver.",
+  "Deus não esqueceu de você.",
+  "O seu tempo vai chegar.",
+  "Comenta eu confio e manda pra quem precisa ouvir isso.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": [
+  "atrasado",
+  "dói",
+  "formou",
+  "trás",
+  "determinado",
+  "comparar",
+  "hoje",
+  "semente",
+  "deus",
+  "chegar",
+  "confio",
+  "forte",
+  "determinado",
+  "ninguém"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_relogio.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_andando.jpg",
+   "frases": [
+    1
+   ]
+  },
+  {
+   "arquivo": "3_formatura.jpg",
+   "frases": [
+    2
+   ]
+  },
+  {
+   "arquivo": "4_celular.jpg",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "5_biblia.jpg",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "6_plantando.jpg",
+   "frases": [
+    5,
+    6
+   ]
+  },
+  {
+   "arquivo": "7_broto.jpg",
+   "frases": [
+    7
+   ]
+  },
+  {
+   "arquivo": "8_amanhecer.jpg",
+   "frases": [
+    8,
+    9
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "atrasado"
+  },
+  {
+   "palavra": "dói"
+  },
+  {
+   "palavra": "formou"
+  },
+  {
+   "palavra": "trás"
+  },
+  {
+   "palavra": "determinado"
+  },
+  {
+   "palavra": "comparar"
+  },
+  {
+   "palavra": "hoje"
+  },
+  {
+   "palavra": "semente"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "chegar"
+  },
+  {
+   "palavra": "confio"
+  },
+  {
+   "palavra": "forte"
+  }
+ ]
+}
