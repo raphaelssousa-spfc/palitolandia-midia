@@ -1,0 +1,31 @@
+<template>
+<style>
+@font-face{font-family:'Anton';src:url('assets/fonts/Anton-Regular.ttf');}
+@font-face{font-family:'Fira Sans Black';src:url('assets/fonts/FiraSans-Black.ttf');}
+#root{position:absolute;inset:0;}
+.at{position:absolute;left:0;width:1080px;top:340px;height:520px;display:flex;align-items:center;justify-content:center;}
+.at-in{font-family:'Anton';line-height:.95;text-align:center;text-transform:uppercase;text-shadow:0 10px 30px rgba(0,0,0,.35);}
+</style>
+<div id="root" data-composition-id="atras" data-width="1080" data-height="1920">
+<div id="at-0" class="clip at" style="top:340px" data-start="3.0" data-duration="4.70" data-track-index="0" data-layout-allow-overflow><div id="at-in0" class="at-in" style="color:#FFFFFF;font-size:180px">TOPÓGRAFO</div></div>
+<div id="at-1" class="clip at" style="top:340px" data-start="8.1" data-duration="3.50" data-track-index="0" data-layout-allow-overflow><div id="at-in1" class="at-in" style="color:#FFC81E;font-size:230px">ESTAÇÃO<br>TOTAL</div></div>
+<div id="at-2" class="clip at" style="top:340px" data-start="24.0" data-duration="3.60" data-track-index="0" data-layout-allow-overflow><div id="at-in2" class="at-in" style="color:#FFC81E;font-size:250px">ESTACA</div></div>
+<div id="at-3" class="clip at" style="top:340px" data-start="31.9" data-duration="3.50" data-track-index="0" data-layout-allow-overflow><div id="at-in3" class="at-in" style="color:#FFC81E;font-size:190px">DO MATO<br>AO ASFALTO</div></div>
+</div>
+<script>
+const tl = gsap.timeline({paused:true});
+tl.fromTo("#at-in0",{opacity:0,scale:1.35,y:40},{opacity:1,scale:1,y:0,duration:0.45,ease:"expo.out"},3.0);
+tl.to("#at-in0",{scale:1.05,duration:3.90,ease:"none"},3.45);
+tl.to("#at-in0",{opacity:0,scale:0.94,duration:0.3,ease:"power2.in"},7.38);
+tl.fromTo("#at-in1",{opacity:0,scale:1.35,y:40},{opacity:1,scale:1,y:0,duration:0.45,ease:"expo.out"},8.1);
+tl.to("#at-in1",{scale:1.05,duration:2.70,ease:"none"},8.55);
+tl.to("#at-in1",{opacity:0,scale:0.94,duration:0.3,ease:"power2.in"},11.28);
+tl.fromTo("#at-in2",{opacity:0,scale:1.35,y:40},{opacity:1,scale:1,y:0,duration:0.45,ease:"expo.out"},24.0);
+tl.to("#at-in2",{scale:1.05,duration:2.80,ease:"none"},24.45);
+tl.to("#at-in2",{opacity:0,scale:0.94,duration:0.3,ease:"power2.in"},27.28);
+tl.fromTo("#at-in3",{opacity:0,scale:1.35,y:40},{opacity:1,scale:1,y:0,duration:0.45,ease:"expo.out"},31.9);
+tl.to("#at-in3",{scale:1.05,duration:2.70,ease:"none"},32.35);
+tl.to("#at-in3",{opacity:0,scale:0.94,duration:0.3,ease:"power2.in"},35.08);
+window.__timelines["atras"] = tl;
+</script>
+</template>

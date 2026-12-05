@@ -1,0 +1,124 @@
+<template>
+<style>
+@font-face{font-family:'Anton';src:url('assets/fonts/Anton-Regular.ttf');}
+@font-face{font-family:'Fira Sans Black';src:url('assets/fonts/FiraSans-Black.ttf');}
+#root{position:absolute;inset:0;}
+.fg{position:absolute;left:120px;width:840px;top:300px;}
+.card{position:relative;background:rgba(15,16,22,.82);border-radius:30px;padding:30px 36px;box-shadow:0 18px 50px rgba(0,0,0,.45);overflow:hidden;}
+.bar{position:absolute;left:0;top:0;bottom:0;width:14px;background:#FFC81E;}
+.lbl{font-family:'Fira Sans Black';color:#fff;font-size:44px;line-height:1.1;text-transform:uppercase;}
+.lbl em{font-style:normal;color:#FFC81E;}
+.small{font-family:'Fira Sans Black';color:#cfcfcf;font-size:30px;letter-spacing:2px;text-transform:uppercase;}
+.chip{display:inline-block;font-family:'Anton';font-size:64px;color:#111;background:#FFC81E;border-radius:16px;padding:4px 22px;margin-right:22px;vertical-align:middle;}
+.segs{display:flex;gap:10px;margin-top:22px;}
+.seg{flex:1;height:16px;border-radius:8px;background:rgba(255,255,255,.18);overflow:hidden;}
+.seg i{display:block;height:100%;width:100%;background:#FFC81E;transform-origin:0 50%;}
+.row{display:flex;align-items:center;gap:26px;}
+svg{display:block;}
+</style>
+<div id="root" data-composition-id="figuras" data-width="1080" data-height="1920">
+
+  <!-- 1. Série -->
+  <div id="fg-ep" class="clip fg" style="top:820px" data-start="0.2" data-duration="2.8" data-track-index="0">
+    <div id="fg-ep-card" class="card"><div class="bar"></div>
+      <div class="row"><span class="chip">EP. 1</span><span class="lbl">DO MATO<br><em>AO ASFALTO</em></span></div>
+      <div class="segs"><div class="seg"><i id="fg-ep-s1"></i></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div>
+    </div>
+  </div>
+
+  <!-- 2. Régua 1 mm -->
+  <div id="fg-mm" class="clip fg" style="top:820px" data-start="11.8" data-duration="3.9" data-track-index="0">
+    <div id="fg-mm-card" class="card"><div class="bar"></div>
+      <div class="small">Precisão da estação total</div>
+      <div class="row" style="margin-top:10px">
+        <div class="lbl" style="font-size:96px;font-family:Anton;color:#FFC81E">1 mm</div>
+        <svg width="460" height="120" viewBox="0 0 460 120">
+          <rect x="0" y="20" width="460" height="80" rx="10" fill="#FFC81E"/>
+          <g id="fg-mm-ticks" stroke="#111" stroke-width="4">
+            <line x1="20" y1="20" x2="20" y2="80"/><line x1="60" y1="20" x2="60" y2="50"/><line x1="100" y1="20" x2="100" y2="50"/><line x1="140" y1="20" x2="140" y2="50"/><line x1="180" y1="20" x2="180" y2="50"/>
+            <line x1="220" y1="20" x2="220" y2="80"/><line x1="260" y1="20" x2="260" y2="50"/><line x1="300" y1="20" x2="300" y2="50"/><line x1="340" y1="20" x2="340" y2="50"/><line x1="380" y1="20" x2="380" y2="50"/><line x1="420" y1="20" x2="420" y2="80"/>
+          </g>
+          <path id="fg-mm-arrow" d="M20 108 L60 108" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Laser vai e volta -->
+  <div id="fg-lz" class="clip fg" style="top:240px" data-start="19.8" data-duration="3.9" data-track-index="0">
+    <div id="fg-lz-card" class="card"><div class="bar"></div>
+      <div class="lbl">O laser <em>vai e volta</em></div><div class="small" style="margin-top:4px">ângulo + distância = ponto</div>
+      <svg width="768" height="150" viewBox="0 0 768 230" preserveAspectRatio="xMidYMid meet" style="margin-top:6px">
+        <line x1="0" y1="214" x2="768" y2="214" stroke="rgba(255,255,255,.3)" stroke-width="4"/>
+        <!-- tripé + aparelho -->
+        <g stroke="#FFC81E" stroke-width="8" stroke-linecap="round"><line x1="90" y1="120" x2="50" y2="212"/><line x1="90" y1="120" x2="130" y2="212"/><line x1="90" y1="120" x2="90" y2="212"/></g>
+        <rect x="62" y="58" width="56" height="64" rx="10" fill="#FFC81E"/><circle cx="104" cy="88" r="12" fill="#111"/>
+        <!-- bastão + prisma -->
+        <line x1="680" y1="70" x2="680" y2="212" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="680" cy="62" r="26" fill="#9fd8ff" stroke="#fff" stroke-width="6"/>
+        <!-- feixe -->
+        <line id="fg-lz-ida" x1="118" y1="82" x2="652" y2="62" stroke="#ff2d2d" stroke-width="7" stroke-linecap="round" stroke-dasharray="560" stroke-dashoffset="560"/>
+        <line id="fg-lz-volta" x1="652" y1="74" x2="118" y2="96" stroke="#ff8a2d" stroke-width="5" stroke-linecap="round" stroke-dasharray="560" stroke-dashoffset="560"/>
+        
+      </svg>
+    </div>
+  </div>
+
+  <!-- 4. Estaca -->
+  <div id="fg-st" class="clip fg" style="top:800px" data-start="27.8" data-duration="3.8" data-track-index="0">
+    <div id="fg-st-card" class="card"><div class="bar"></div>
+      <div class="row">
+        <svg width="170" height="196" viewBox="0 0 260 300">
+          <line x1="0" y1="250" x2="260" y2="250" stroke="rgba(255,255,255,.3)" stroke-width="4"/>
+          <g id="fg-st-stake"><rect x="116" y="60" width="28" height="210" fill="#c99a5b"/><path d="M144 80 L210 96 L196 112 L144 104 Z" fill="#ff7a1a"/><path d="M116 270 L130 296 L144 270 Z" fill="#c99a5b"/></g>
+          <line id="fg-st-h" x1="20" y1="40" x2="240" y2="40" stroke="#FFC81E" stroke-width="6" stroke-linecap="round"/>
+          <line id="fg-st-v" x1="40" y1="250" x2="40" y2="70" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="lbl"><em>Centro</em><br>da estrada</div>
+          <div class="lbl" style="margin-top:20px">+ altura<br>certa</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Próximo episódio -->
+  <div id="fg-nx" class="clip fg" data-start="35.6" data-duration="4.0" data-track-index="0">
+    <div id="fg-nx-card" class="card"><div class="bar"></div>
+      <div class="small">Próximo episódio</div>
+      <div class="row" style="margin-top:8px"><span class="chip">EP. 2</span><span class="lbl">Limpeza<br><em>do terreno</em></span></div>
+      <div class="segs"><div class="seg"><i></i></div><div class="seg"><i id="fg-nx-s2"></i></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div>
+    </div>
+  </div>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+function card(id, s, e) {
+  tl.fromTo(id, { opacity: 0, x: 140, rotation: 3 }, { opacity: 1, x: 0, rotation: 0, duration: 0.45, ease: "back.out(1.6)" }, s);
+  tl.to(id, { opacity: 0, x: -120, duration: 0.3, ease: "power2.in" }, e - 0.32);
+}
+card("#fg-ep-card", 0.2, 3.0);
+tl.fromTo("#fg-ep-s1", { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power2.inOut" }, 0.8);
+
+card("#fg-mm-card", 11.8, 15.7);
+tl.fromTo("#fg-mm-ticks line", { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 1, duration: 0.25, stagger: 0.05, ease: "power2.out" }, 12.2);
+tl.fromTo("#fg-mm-arrow", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 13.0);
+
+card("#fg-lz-card", 19.8, 23.7);
+tl.to("#fg-lz-ida", { strokeDashoffset: 0, duration: 0.7, ease: "power1.in" }, 20.3);
+tl.to("#fg-lz-volta", { strokeDashoffset: 0, duration: 0.7, ease: "power1.out" }, 21.0);
+tl.to("#fg-lz-ida", { strokeDashoffset: 560, duration: 0.6, ease: "none" }, 22.0);
+tl.to("#fg-lz-volta", { strokeDashoffset: -560, duration: 0.6, ease: "none" }, 22.2);
+
+card("#fg-st-card", 27.8, 31.6);
+tl.fromTo("#fg-st-stake", { y: -160, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "bounce.out" }, 28.1);
+tl.fromTo("#fg-st-h", { scaleX: 0, transformOrigin: "50% 50%" }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 28.8);
+tl.fromTo("#fg-st-v", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.4, ease: "power2.out" }, 29.3);
+
+card("#fg-nx-card", 35.6, 39.6);
+tl.fromTo("#fg-nx-s2", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.inOut" }, 36.4);
+
+window.__timelines["figuras"] = tl;
+</script>
+</template>
