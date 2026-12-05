@@ -35,3 +35,12 @@ a câmera sai dele e mostra a etapa (aerial pullback, speed ramp, rack focus, ó
    `HYPERFRAMES_SKIP_SKILLS=1 npx -y hyperframes render -o <pasta_trabalho>/endcard_raw.mp4` (dentro da pasta do endcard).
 3. `python3 montar.py <pasta_trabalho> <saida.mp4>` → legenda palavra por palavra (palavra falada em amarelo, altura do peito, sincronizada pela voz), tela final e volume -14 LUFS.
 4. Olhe uma folha de quadros (início com legenda, meio, tela final) antes de entregar.
+
+## Edição com HyperFrames (pedido do dono 05/12 — padrão daqui pra frente)
+Molde: eng/flow-reels/hyperframes-ep1 (index.html + compositions/atras|frente|legenda|figuras.html, gen.py, gen_orbit.py).
+1. Normalize os 5 clipes (1080x1920, 30 fps, -g 30) e junte em assets/base.mp4.
+2. Recorte da pessoa: `npx hyperframes remove-background` (se o onnxruntime-node não instalar: python3 eng/flow-reels/recorte.py base.mp4 cutout.webm u2net_human_seg.onnx — modelo do GitHub do rembg) e depois python3 eng/flow-reels/refinar_recorte.py (tapa buracos, menos tremida).
+3. Camadas (z-index): base → atras (palavra) → cutout.webm → frente (mesma palavra) → legenda → figuras → tela final.
+4. Palavra gigante: dá um giro 360° (sai de trás, passa grande pela frente, volta) em ~1,8 s com keyframes (NUNCA onUpdate: o render não chama callbacks), para atrás e sobe/cresce devagar. Contorno preto 8 px. Altura = topo do capacete (meça o alfa do recorte). Em close fechado, não use palavra atrás.
+5. Cards/figuras NUNCA em cima do rosto: na altura do peito (top ~820) ou acima do capacete.
+6. Render: hyperframes render --quality delivery; depois ffmpeg loudnorm -14 LUFS e crf 20.
