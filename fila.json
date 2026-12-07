@@ -224,6 +224,17 @@
    "serie": "A",
    "formato": "novo (16/11) + ajustes 19/11 e 24/11",
    "status": "pendente"
+  },
+  {
+   "id": "formiga-planta",
+   "video": "videos/formiga-planta.mp4",
+   "capa": "videos/formiga-planta-capa.jpg",
+   "legenda": "Tem formiga que planta a própria comida? 🐜🌱\nO final muda tudo...\nE você: cozinha ou delivery? Conta aqui 👇\nSegue @palitolandia.ia pra ver o próximo.\n#verdadeoumito #curiosidades #formiga #natureza #vocesabia",
+   "comentario": "Time cozinha ou time delivery? 👇",
+   "episodio": 4,
+   "serie": "B",
+   "formato": "serie B (18/11) + ajustes 24/11",
+   "status": "pendente"
   }
  ]
 }

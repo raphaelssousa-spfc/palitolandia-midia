@@ -1,0 +1,117 @@
+{
+ "duration": 27.063292,
+ "frames30": 812,
+ "source": "silence-align (cost 0.65)",
+ "segments": [
+  [
+   0.0,
+   2.27117
+  ],
+  [
+   2.51446,
+   3.75504
+  ],
+  [
+   3.98821,
+   6.68587
+  ],
+  [
+   6.92092,
+   9.73821
+  ],
+  [
+   10.0889,
+   11.2797
+  ],
+  [
+   11.4988,
+   12.3048
+  ],
+  [
+   12.5289,
+   14.6988
+  ],
+  [
+   14.9525,
+   17.7105
+  ],
+  [
+   17.9282,
+   19.5153
+  ],
+  [
+   19.7398,
+   21.4475
+  ],
+  [
+   21.7544,
+   23.9944
+  ],
+  [
+   24.2427,
+   26.7515
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Tem formiga que planta a pr\u00f3pria comida.",
+   "s": 0.0,
+   "e": 2.271
+  },
+  {
+   "text": "Verdade ou mito?",
+   "s": 2.514,
+   "e": 3.755
+  },
+  {
+   "text": "Dizem que ela corta folha e leva pro formigueiro.",
+   "s": 3.988,
+   "e": 6.686
+  },
+  {
+   "text": "Mas formiga n\u00e3o tem enxada, nem trator, nem regador.",
+   "s": 6.921,
+   "e": 9.738
+  },
+  {
+   "text": "E a resposta \u00e9...",
+   "s": 10.089,
+   "e": 11.28
+  },
+  {
+   "text": "Verdade!",
+   "s": 11.499,
+   "e": 12.305
+  },
+  {
+   "text": "A formiga-cortadeira n\u00e3o come a folha.",
+   "s": 12.529,
+   "e": 14.699
+  },
+  {
+   "text": "Ela usa a folha pra plantar um fungo, e come o fungo.",
+   "s": 14.953,
+   "e": 17.71
+  },
+  {
+   "text": "\u00c9 uma horta debaixo da terra!",
+   "s": 17.928,
+   "e": 19.515
+  },
+  {
+   "text": "Comenta a\u00ed: cozinha ou delivery?",
+   "s": 19.74,
+   "e": 21.448
+  },
+  {
+   "text": "Marca o amigo que n\u00e3o cuida nem de um cacto.",
+   "s": 21.754,
+   "e": 23.994
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 24.243,
+   "e": 26.752
+  }
+ ]
+}

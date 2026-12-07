@@ -623,3 +623,71 @@ export const spoonCan = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle =
   g.beginPath(); g.ellipse(0, 250, 44, 30, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#f6e3a8'; g.beginPath(); g.ellipse(0, 250, 34, 20, 0, 0, 7); g.fill(); g.restore();
   for (let k = 0; k < 2; k++) { const v = (t * 0.4 + k / 2) % 1; g.fillStyle = '#f6e3a8'; g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.ellipse(250 + k * 90, 470 + v * 120, 10, 14, 0, 0, 7); g.fill(); g.stroke(); }
   g.restore(); };
+// ---- Verdade ou Mito #4 (formiga que planta a comida) — projeto motor/formiga ----
+// formiga de lado (olhando p/ direita): t = passo das pernas; o = { hat: chapéu de palha, leaf: folha nas costas, bib: guardanapo }
+export const ant = (g, x, y, s = 1, t = 0, o = {}) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = K;
+  g.lineWidth = 7; for (let k = 0; k < 3; k++) { const ph = Math.sin(t * 6 + k * 2.1) * 14, bx = -20 + k * 22; g.beginPath(); g.moveTo(bx, -40); g.lineTo(bx - 18 + ph, -12); g.lineTo(bx - 26 + ph * 1.4, 18); g.stroke(); g.beginPath(); g.moveTo(bx, -40); g.lineTo(bx + 16 - ph, -12); g.lineTo(bx + 24 - ph * 1.2, 18); g.stroke(); }
+  g.lineWidth = 8; g.fillStyle = '#b0402a';
+  g.beginPath(); g.ellipse(-80, -58, 52, 38, -0.25, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.ellipse(0, -52, 32, 22, 0, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.arc(60, -76, 32, 0, 7); g.fill(); g.stroke();
+  g.lineWidth = 6; g.beginPath(); g.moveTo(66, -104); g.quadraticCurveTo(80, -150, 112, -150); g.moveTo(76, -100); g.quadraticCurveTo(100, -140, 128, -126); g.stroke();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(70, -82, 12, 0, 7); g.fill(); g.stroke(); g.fillStyle = K; g.beginPath(); g.arc(74, -81, 5, 0, 7); g.fill();
+  g.beginPath(); g.lineWidth = 5; g.arc(76, -62, 10, 0.1, Math.PI - 0.6); g.stroke();
+  if (o.bib) { g.fillStyle = '#fff'; g.lineWidth = 5; g.beginPath(); g.moveTo(40, -50); g.lineTo(80, -50); g.lineTo(60, -10); g.closePath(); g.fill(); g.stroke(); }
+  if (o.leaf) { g.save(); g.translate(20, -110); g.rotate(-0.4 + 0.05 * Math.sin(t * 3)); g.fillStyle = '#3fae4a'; g.lineWidth = 7; g.beginPath(); g.moveTo(-70, 0); g.quadraticCurveTo(0, -70, 80, 0); g.quadraticCurveTo(0, 50, -70, 0); g.fill(); g.stroke(); g.lineWidth = 4; g.beginPath(); g.moveTo(-60, 0); g.lineTo(70, 0); g.stroke(); g.restore();
+    g.lineWidth = 6; g.beginPath(); g.moveTo(80, -60); g.lineTo(30, -105); g.stroke(); }
+  if (o.hat) { g.fillStyle = '#f2cf6a'; g.lineWidth = 6; g.beginPath(); g.ellipse(60, -104, 52, 12, -0.1, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.ellipse(58, -116, 28, 18, -0.1, Math.PI, 0); g.fill(); g.stroke(); g.fillStyle = '#d8322f'; g.fillRect(32, -112, 52, 7); }
+  g.restore(); };
+// gancho: formiga de chapéu e guardanapo na mesa, garfo na mão, prato com folha; t = tempo
+export const antDinner = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd9a8', '#fff3e0');
+  g.fillStyle = '#e0453a'; g.fillRect(22, 540, 548, 40); for (let k = 0; k < 7; k++) { g.fillStyle = '#fff'; g.fillRect(22 + k * 80, 540, 40, 40); } g.strokeRect(22, 540, 548, 40);
+  g.fillStyle = '#b07a4a'; g.fillRect(22, 580, 548, 230); g.strokeRect(22, 580, 548, 230); g.fillStyle = '#8a5a34'; for (let k = 0; k < 3; k++) g.fillRect(22, 640 + k * 55, 548, 8);
+  ant(g, 250, 540, 1.5, t * 0.3, { hat: true, bib: true });
+  g.save(); g.translate(355, 380); g.rotate(-0.6 + 0.25 * Math.sin(t * 2)); g.fillStyle = '#c9ced8'; g.lineWidth = 7; g.beginPath(); g.roundRect(-6, -10, 12, 110, 5); g.fill(); g.stroke(); for (const dx of [-12, 0, 12]) { g.beginPath(); g.moveTo(dx, -10); g.lineTo(dx, -45); g.stroke(); } g.restore();
+  g.fillStyle = '#fff'; g.lineWidth = 9; g.beginPath(); g.ellipse(450, 540, 100, 26, 0, 0, 7); g.fill(); g.stroke();
+  g.save(); g.translate(450, 520); g.rotate(0.1 * Math.sin(t)); g.fillStyle = '#3fae4a'; g.lineWidth = 7; g.beginPath(); g.moveTo(-70, 0); g.quadraticCurveTo(0, -50, 70, 0); g.quadraticCurveTo(0, 30, -70, 0); g.fill(); g.stroke(); g.restore();
+  for (let k = 0; k < 3; k++) { const u = (t * 0.3 + k / 3) % 1; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 7; g.beginPath(); g.arc(420 + k * 30, 480 - u * 160, 7, 0, 7); g.stroke(); }
+  g.restore(); };
+// fila de formigas levando folhas para o formigueiro; t = andar
+export const antTrail = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff');
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); g.fillStyle = '#7fbf5a'; g.fillRect(16, 520, 560, 300); g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(120, 240, 50, 0, 7); g.fill(); g.restore();
+  g.fillStyle = '#a5704a'; g.lineWidth = 10; g.beginPath(); g.moveTo(330, 580); g.quadraticCurveTo(460, 380, 590, 580); g.closePath(); g.fill(); g.stroke(); g.fillStyle = K; g.beginPath(); g.ellipse(455, 510, 32, 20, 0, 0, 7); g.fill();
+  for (let k = 0; k < 4; k++) { const u = ((t * 0.05 + k / 4) % 1); ant(g, 40 + u * 330, 720 - (k % 2) * 60 - u * 120, 0.6, t + k, { leaf: true }); }
+  g.restore(); };
+// sem enxada, sem trator, sem regador: 3 ícones riscados + formiga confusa; t = tempo
+export const noTools = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 10; g.lineJoin = 'round'; g.lineCap = 'round'; cardBg(g, '#fff0b0', '#fffaf0');
+  const X = (x, y) => { g.save(); g.strokeStyle = '#d8322f'; g.lineWidth = 16; g.beginPath(); g.moveTo(x - 60, y - 60); g.lineTo(x + 60, y + 60); g.moveTo(x + 60, y - 60); g.lineTo(x - 60, y + 60); g.stroke(); g.restore(); };
+  const n = Math.min(3, Math.floor(t * 0.12) + 1);
+  // enxada
+  g.save(); g.translate(130, 290); g.strokeStyle = '#8a5a34'; g.lineWidth = 14; g.beginPath(); g.moveTo(-40, 60); g.lineTo(40, -50); g.stroke(); g.fillStyle = '#9aa0ab'; g.strokeStyle = K; g.lineWidth = 8; g.beginPath(); g.moveTo(30, -60); g.lineTo(70, -40); g.lineTo(60, 0); g.closePath(); g.fill(); g.stroke(); g.restore(); if (n >= 1) X(130, 290);
+  // trator
+  g.save(); g.translate(300, 300); g.fillStyle = '#1f9d55'; g.lineWidth = 8; g.beginPath(); g.roundRect(-70, -40, 100, 50, 8); g.fill(); g.stroke(); g.beginPath(); g.roundRect(-10, -90, 50, 60, 6); g.fill(); g.stroke(); g.fillStyle = K; g.beginPath(); g.arc(20, 20, 38, 0, 7); g.fill(); g.beginPath(); g.arc(-50, 30, 24, 0, 7); g.fill(); g.restore(); if (n >= 2) X(300, 290);
+  // regador
+  g.save(); g.translate(470, 300); g.fillStyle = '#4fb8ff'; g.lineWidth = 8; g.beginPath(); g.roundRect(-45, -40, 80, 80, 10); g.fill(); g.stroke(); g.beginPath(); g.moveTo(35, -10); g.lineTo(75, -50); g.stroke(); g.beginPath(); g.arc(-5, -50, 26, Math.PI, 0); g.stroke(); g.restore(); if (n >= 3) X(470, 290);
+  ant(g, 300, 720, 1.5, 0, {}); g.fillStyle = '#7b3fe4'; g.font = 'bold 110px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.fillText('?', 420 + 8 * Math.sin(t), 560);
+  g.restore(); };
+// horta de fungo debaixo da terra (corte do formigueiro); t = crescimento 0..1; hat = formiga agricultora; leafIn = folha entrando
+export const fungus = (p, t = 1, hat = false, w = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round'; cardBg(g, '#8fd0f5', '#8fd0f5');
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); g.fillStyle = '#7fbf5a'; g.fillRect(16, 200, 560, 60); g.fillStyle = '#8a5a34'; g.fillRect(16, 260, 560, 560);
+  g.fillStyle = '#6a4226'; for (let k = 0; k < 14; k++) { g.beginPath(); g.arc(40 + (k * 83) % 520, 300 + (k * 137) % 480, 8, 0, 7); g.fill(); }
+  g.fillStyle = '#3a2414'; g.lineWidth = 10; g.beginPath(); g.moveTo(290, 260); g.lineTo(330, 260); g.lineTo(330, 420); g.lineTo(290, 420); g.fill();
+  g.beginPath(); g.ellipse(300, 580, 240, 170, 0, 0, 7); g.fill(); g.stroke(); g.restore();
+  g.save(); g.beginPath(); g.ellipse(300, 580, 234, 164, 0, 0, 7); g.clip();
+  const n = 9; for (let k = 0; k < n; k++) { const sz = Math.max(0, Math.min(1, t * n - k * 0.6)) * (34 + (k % 3) * 8); if (sz <= 0) continue; const x = 140 + (k * 47) % 320, y = 700 - (k % 3) * 36;
+    g.fillStyle = '#f4f1e8'; g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.arc(x, y, sz, 0, 7); g.arc(x + sz * 0.8, y + 6, sz * 0.7, 0, 7); g.fill(); g.stroke(); }
+  for (let k = 0; k < 4; k++) { g.fillStyle = '#3fae4a'; g.strokeStyle = K; g.lineWidth = 4; g.save(); g.translate(150 + k * 90, 735); g.rotate(k * 0.7); g.beginPath(); g.ellipse(0, 0, 22, 10, 0, 0, 7); g.fill(); g.stroke(); g.restore(); }
+  ant(g, 360 + 10 * Math.sin(w), 600, 0.9, w, { leaf: !hat, hat });
+  g.restore();
+  if (hat) { g.save(); g.translate(150, 230); g.rotate(-0.06); g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.roundRect(-90, -40, 180, 70, 10); g.fill(); g.stroke(); g.strokeStyle = '#8a5a34'; g.lineWidth = 12; g.beginPath(); g.moveTo(0, 30); g.lineTo(0, 70); g.stroke(); txt(g, 'HORTA', 0, -5, 44, '#1f9d55'); g.restore(); }
+  g.restore(); };
+// cacto murcho e tristinho no vaso; t = tempo
+export const sadCactus = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round'; g.lineCap = 'round'; cardBg(g, '#c9d6e0', '#eef2f5');
+  g.fillStyle = '#c8683a'; g.beginPath(); g.moveTo(190, 600); g.lineTo(410, 600); g.lineTo(380, 790); g.lineTo(220, 790); g.closePath(); g.fill(); g.stroke(); g.fillRect(170, 570, 260, 40); g.strokeRect(170, 570, 260, 40);
+  const d = 0.55 + 0.05 * Math.sin(t);
+  g.save(); g.translate(300, 570); g.fillStyle = '#8aa05a'; g.lineWidth = 10; g.beginPath(); g.moveTo(-45, 0); g.quadraticCurveTo(-50, -200, 60 + 120 * d, -230 + 140 * d); g.lineTo(100 + 100 * d, -150 + 150 * d); g.quadraticCurveTo(40, -150, 45, 0); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#fff'; g.lineWidth = 6; for (const ex of [-14, 14]) { g.beginPath(); g.moveTo(ex - 10, -100); g.lineTo(ex + 10, -100); g.stroke(); }
+  g.beginPath(); g.arc(0, -60, 16, Math.PI + 0.3, -0.3); g.stroke(); g.restore();
+  g.fillStyle = '#4fb8ff'; g.beginPath(); g.ellipse(275, 525, 7, 11, 0, 0, 7); g.fill();
+  for (let k = 0; k < 2; k++) { const a = t * 2 + k * 3; g.fillStyle = K; g.beginPath(); g.arc(300 + Math.cos(a) * 140, 300 + Math.sin(a * 1.3) * 50, 7, 0, 7); g.fill(); g.strokeStyle = '#888'; g.lineWidth = 3; g.beginPath(); g.ellipse(300 + Math.cos(a) * 140, 292 + Math.sin(a * 1.3) * 50, 9, 5, 0, 0, 7); g.stroke(); }
+  g.restore(); };

@@ -22,7 +22,7 @@
 - TEMA QUENTE (fora da lista): "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro." VERDADE (≈US$ 3,8 bi em 24 h, nov/2026, CNN Brasil/Exame; Avatar no cinema ≈US$ 2,9 bi) — feito: Verdade ou Mito #3, 04/12 (id gta6-avatar; TEMA QUENTE; novas no kit: PL.scaleGF, PL.gameBox, PL.cinema, PL.folga)
 1. "Ladrões cavaram um túnel até dentro de um banco no Brasil." VERDADE (Banco Central de Fortaleza, 2005). — feito: Verdade ou Mito #1, 18/11 (id tunel-banco)
 2. "A Muralha da China dá pra ver do espaço a olho nu." MITO. — feito: Verdade ou Mito #2, 23/11 (id muralha-espaco; 1º astronauta chinês, 2003, não viu; fina e da cor do chão)
-3. "Tem formiga que planta a própria comida." VERDADE (formiga-cortadeira cultiva fungo).
+3. "Tem formiga que planta a própria comida." VERDADE (formiga-cortadeira cultiva fungo). — feito: Verdade ou Mito #4, 07/12 (id formiga-planta; novas no kit: PL.ant, PL.antDinner, PL.antTrail, PL.noTools, PL.fungus, PL.sadCactus)
 4. "Peixinho dourado só lembra das coisas por 3 segundos." MITO.
 5. "Existe um animal com 3 corações e sangue azul." VERDADE (polvo).
 6. "Raio nunca cai duas vezes no mesmo lugar." MITO (Empire State leva vários por ano).
@@ -38,6 +38,7 @@ Comentário:
 - "Comenta aí: Coca ou guaraná?" (PM #15)
 - "Comenta aí: já comprou ou vai esperar?" (VoM #3)
 - "Comenta aí: brigadeiro ou beijinho?" (PM #16)
+- "Comenta aí: cozinha ou delivery?" (VoM #4)
 Manda pra alguém (as duas séries):
 - "Manda pro amigo gamer que se acha das antigas." (PM #14)
 - "Marca o amigo sumido que parece que mora num túnel." (VoM #1 — refeito 18/11; a 1ª versão "Manda pra quem cava na praia pra chegar no Japão" foi recusada pelo dono)
@@ -45,6 +46,7 @@ Manda pra alguém (as duas séries):
 - "Manda pro amigo que toma refri até no café da manhã." (PM #15)
 - "Manda pro amigo que pediu folga só pra jogar GTA." (VoM #3)
 - "Manda pro amigo que come direto da lata." (PM #16)
+- "Marca o amigo que não cuida nem de um cacto." (VoM #4)
 Legendas/comentários fixados de posts já usados (variar):
 - PM #14 legenda: "Um deles é bem mais velho do que parece... 🎮🌙" / comentário: "Videogame ou homem na Lua: em quem você apostou? 👇"
 - VoM #1 legenda: "Isso parece roteiro de filme... 🎬" + "Verdade ou mito? Crava a sua antes de ver o final 👇" / comentário fixado: "Verdade ou mito? Crava aqui antes de ver o final 👇"
@@ -52,6 +54,7 @@ Legendas/comentários fixados de posts já usados (variar):
 - PM #15 legenda: "O que veio primeiro: a Coca-Cola ou a Torre Eiffel? 🥤🗼 / A resposta pega quase todo mundo..." / comentário: "Time Coca ou time guaraná? 👇"
 - VoM #3 legenda: "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro? 🎮🎬 / Pensa bem antes de ver o final..." / comentário: "Já comprou o GTA 6 ou vai esperar? 👇"
 - PM #16 legenda: "O que veio primeiro: o leite condensado ou a lâmpada? 🥫💡 / Tem gente que erra feio essa..." / comentário: "Time brigadeiro ou time beijinho? 👇"
+- VoM #4 legenda: "Tem formiga que planta a própria comida? 🐜🌱 / O final muda tudo..." / comentário: "Time cozinha ou time delivery? 👇"
 
 ## Tema quente (marcar aqui)
 - VoM #3 GTA 6 x Avatar (04/12) — tema quente
