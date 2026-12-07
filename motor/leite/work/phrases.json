@@ -1,0 +1,117 @@
+{
+ "duration": 27.262625,
+ "frames30": 818,
+ "source": "silence-align (cost 0.22)",
+ "segments": [
+  [
+   0.0,
+   1.06746
+  ],
+  [
+   1.23408,
+   3.065
+  ],
+  [
+   3.29633,
+   4.87742
+  ],
+  [
+   5.00212,
+   6.18717
+  ],
+  [
+   6.43046,
+   9.2905
+  ],
+  [
+   9.52808,
+   10.5708
+  ],
+  [
+   10.8078,
+   12.2057
+  ],
+  [
+   12.4343,
+   16.8848
+  ],
+  [
+   17.1585,
+   19.579
+  ],
+  [
+   19.8247,
+   21.7344
+  ],
+  [
+   21.962,
+   24.1903
+  ],
+  [
+   24.4365,
+   26.9619
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O que veio primeiro:",
+   "s": 0.0,
+   "e": 1.067
+  },
+  {
+   "text": "o leite condensado ou a l\u00e2mpada?",
+   "s": 1.234,
+   "e": 3.065
+  },
+  {
+   "text": "L\u00e2mpada parece coisa antiga,",
+   "s": 3.296,
+   "e": 4.877
+  },
+  {
+   "text": "do tempo do \u00c9dison.",
+   "s": 5.002,
+   "e": 6.187
+  },
+  {
+   "text": "E leite condensado, coisa moderna de brigadeiro.",
+   "s": 6.43,
+   "e": 9.29
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 9.528,
+   "e": 10.571
+  },
+  {
+   "text": "O leite condensado!",
+   "s": 10.808,
+   "e": 12.206
+  },
+  {
+   "text": "Mil oitocentos e cinquenta e seis: vinte e tr\u00eas anos antes da l\u00e2mpada do \u00c9dison.",
+   "s": 12.434,
+   "e": 16.885
+  },
+  {
+   "text": "Dava pra fazer brigadeiro \u00e0 luz de vela!",
+   "s": 17.159,
+   "e": 19.579
+  },
+  {
+   "text": "Comenta a\u00ed: brigadeiro ou beijinho?",
+   "s": 19.825,
+   "e": 21.734
+  },
+  {
+   "text": "Manda pro amigo que come direto da lata.",
+   "s": 21.962,
+   "e": 24.19
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 24.436,
+   "e": 26.962
+  }
+ ]
+}

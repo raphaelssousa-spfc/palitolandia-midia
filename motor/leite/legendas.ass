@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,DejaVu Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,11,5,2,60,60,520,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.13,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}O {\c&H00FFFFFF&}QUE {\c&H00FFFFFF&}VEIO
+Dialogue: 0,0:00:00.13,0:00:00.31,Cap,,0,0,0,,{\c&H00FFFFFF&}O {\c&H0000E6FF&}QUE {\c&H00FFFFFF&}VEIO
+Dialogue: 0,0:00:00.31,0:00:00.57,Cap,,0,0,0,,{\c&H00FFFFFF&}O {\c&H00FFFFFF&}QUE {\c&H0000E6FF&}VEIO
+Dialogue: 0,0:00:00.57,0:00:01.23,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PRIMEIRO: {\c&H00FFFFFF&}O
+Dialogue: 0,0:00:01.23,0:00:01.36,Cap,,0,0,0,,{\c&H00FFFFFF&}PRIMEIRO: {\c&H0000E6FF&}O
+Dialogue: 0,0:00:01.36,0:00:01.69,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}LEITE
+Dialogue: 0,0:00:01.69,0:00:02.34,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}CONDENSADO {\c&H00FFFFFF&}OU
+Dialogue: 0,0:00:02.34,0:00:02.47,Cap,,0,0,0,,{\c&H0040D060&}CONDENSADO {\c&H0000E6FF&}OU
+Dialogue: 0,0:00:02.47,0:00:02.60,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}A {\c&H0040D060&}LÂMPADA?
+Dialogue: 0,0:00:02.60,0:00:03.18,Cap,,0,0,0,,{\c&H00FFFFFF&}A {\c&H0000E6FF&}LÂMPADA?
+Dialogue: 0,0:00:03.30,0:00:03.76,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}LÂMPADA
+Dialogue: 0,0:00:03.76,0:00:04.16,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PARECE {\c&H00FFFFFF&}COISA
+Dialogue: 0,0:00:04.16,0:00:04.49,Cap,,0,0,0,,{\c&H00FFFFFF&}PARECE {\c&H0000E6FF&}COISA
+Dialogue: 0,0:00:04.49,0:00:05.00,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}ANTIGA,
+Dialogue: 0,0:00:05.00,0:00:05.16,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}DO {\c&H00FFFFFF&}TEMPO {\c&H00FFFFFF&}DO
+Dialogue: 0,0:00:05.16,0:00:05.56,Cap,,0,0,0,,{\c&H00FFFFFF&}DO {\c&H0000E6FF&}TEMPO {\c&H00FFFFFF&}DO
+Dialogue: 0,0:00:05.56,0:00:05.71,Cap,,0,0,0,,{\c&H00FFFFFF&}DO {\c&H00FFFFFF&}TEMPO {\c&H0000E6FF&}DO
+Dialogue: 0,0:00:05.71,0:00:06.43,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}EDISON. {\c&H00FFFFFF&}E
+Dialogue: 0,0:00:06.43,0:00:06.57,Cap,,0,0,0,,{\c&H00FFFFFF&}EDISON. {\c&H0000E6FF&}E
+Dialogue: 0,0:00:06.57,0:00:06.92,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}LEITE
+Dialogue: 0,0:00:06.92,0:00:07.62,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}CONDENSADO,
+Dialogue: 0,0:00:07.62,0:00:07.96,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}COISA {\c&H0040D060&}MODERNA
+Dialogue: 0,0:00:07.96,0:00:08.45,Cap,,0,0,0,,{\c&H00FFFFFF&}COISA {\c&H0000E6FF&}MODERNA
+Dialogue: 0,0:00:08.45,0:00:08.59,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}DE
+Dialogue: 0,0:00:08.59,0:00:09.53,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}BRIGADEIRO. {\c&H00FFFFFF&}A
+Dialogue: 0,0:00:09.53,0:00:09.70,Cap,,0,0,0,,{\c&H0040D060&}BRIGADEIRO. {\c&H0000E6FF&}A
+Dialogue: 0,0:00:09.70,0:00:10.40,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}RESPOSTA {\c&H00FFFFFF&}É...
+Dialogue: 0,0:00:10.40,0:00:10.69,Cap,,0,0,0,,{\c&H00FFFFFF&}RESPOSTA {\c&H0000E6FF&}É...
+Dialogue: 0,0:00:10.81,0:00:10.97,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}O {\c&H0040D060&}LEITE
+Dialogue: 0,0:00:10.97,0:00:11.39,Cap,,0,0,0,,{\c&H00FFFFFF&}O {\c&H0000E6FF&}LEITE
+Dialogue: 0,0:00:11.39,0:00:12.33,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}CONDENSADO!
+Dialogue: 0,0:00:12.43,0:00:12.99,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}1856: {\c&H0040D060&}23 {\c&H0040D060&}ANOS
+Dialogue: 0,0:00:12.99,0:00:13.27,Cap,,0,0,0,,{\c&H00FFFFFF&}1856: {\c&H0000E6FF&}23 {\c&H0040D060&}ANOS
+Dialogue: 0,0:00:13.27,0:00:13.82,Cap,,0,0,0,,{\c&H00FFFFFF&}1856: {\c&H0040D060&}23 {\c&H0000E6FF&}ANOS
+Dialogue: 0,0:00:13.82,0:00:14.52,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}ANTES {\c&H00FFFFFF&}DA
+Dialogue: 0,0:00:14.52,0:00:14.80,Cap,,0,0,0,,{\c&H00FFFFFF&}ANTES {\c&H0000E6FF&}DA
+Dialogue: 0,0:00:14.80,0:00:15.78,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}LÂMPADA {\c&H00FFFFFF&}DO
+Dialogue: 0,0:00:15.78,0:00:16.05,Cap,,0,0,0,,{\c&H0040D060&}LÂMPADA {\c&H0000E6FF&}DO
+Dialogue: 0,0:00:16.05,0:00:17.16,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}EDISON. {\c&H00FFFFFF&}DAVA
+Dialogue: 0,0:00:17.16,0:00:17.45,Cap,,0,0,0,,{\c&H00FFFFFF&}EDISON. {\c&H0000E6FF&}DAVA
+Dialogue: 0,0:00:17.45,0:00:17.67,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PRA {\c&H00FFFFFF&}FAZER
+Dialogue: 0,0:00:17.67,0:00:18.04,Cap,,0,0,0,,{\c&H00FFFFFF&}PRA {\c&H0000E6FF&}FAZER
+Dialogue: 0,0:00:18.04,0:00:18.77,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}BRIGADEIRO {\c&H00FFFFFF&}À
+Dialogue: 0,0:00:18.77,0:00:18.92,Cap,,0,0,0,,{\c&H0040D060&}BRIGADEIRO {\c&H0000E6FF&}À
+Dialogue: 0,0:00:18.92,0:00:19.14,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}LUZ {\c&H00FFFFFF&}DE {\c&H00FFFFFF&}VELA!
+Dialogue: 0,0:00:19.14,0:00:19.29,Cap,,0,0,0,,{\c&H00FFFFFF&}LUZ {\c&H0000E6FF&}DE {\c&H00FFFFFF&}VELA!
+Dialogue: 0,0:00:19.29,0:00:19.70,Cap,,0,0,0,,{\c&H00FFFFFF&}LUZ {\c&H00FFFFFF&}DE {\c&H0000E6FF&}VELA!
+Dialogue: 0,0:00:19.82,0:00:20.28,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}COMENTA {\c&H00FFFFFF&}AÍ:
+Dialogue: 0,0:00:20.28,0:00:20.41,Cap,,0,0,0,,{\c&H0040D060&}COMENTA {\c&H0000E6FF&}AÍ:
+Dialogue: 0,0:00:20.41,0:00:21.07,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}BRIGADEIRO {\c&H00FFFFFF&}OU
+Dialogue: 0,0:00:21.07,0:00:21.20,Cap,,0,0,0,,{\c&H0040D060&}BRIGADEIRO {\c&H0000E6FF&}OU
+Dialogue: 0,0:00:21.20,0:00:21.85,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}BEIJINHO?
+Dialogue: 0,0:00:21.96,0:00:22.31,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}MANDA {\c&H00FFFFFF&}PRO
+Dialogue: 0,0:00:22.31,0:00:22.52,Cap,,0,0,0,,{\c&H00FFFFFF&}MANDA {\c&H0000E6FF&}PRO
+Dialogue: 0,0:00:22.52,0:00:22.87,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}AMIGO {\c&H00FFFFFF&}QUE
+Dialogue: 0,0:00:22.87,0:00:23.08,Cap,,0,0,0,,{\c&H00FFFFFF&}AMIGO {\c&H0000E6FF&}QUE
+Dialogue: 0,0:00:23.08,0:00:23.35,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}COME {\c&H00FFFFFF&}DIRETO
+Dialogue: 0,0:00:23.35,0:00:23.77,Cap,,0,0,0,,{\c&H00FFFFFF&}COME {\c&H0000E6FF&}DIRETO
+Dialogue: 0,0:00:23.77,0:00:23.91,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}DA {\c&H00FFFFFF&}LATA. {\c&H00FFFFFF&}E
+Dialogue: 0,0:00:23.91,0:00:24.44,Cap,,0,0,0,,{\c&H00FFFFFF&}DA {\c&H0000E6FF&}LATA. {\c&H00FFFFFF&}E
+Dialogue: 0,0:00:24.44,0:00:24.57,Cap,,0,0,0,,{\c&H00FFFFFF&}DA {\c&H00FFFFFF&}LATA. {\c&H0000E6FF&}E
+Dialogue: 0,0:00:24.57,0:00:24.90,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}SEGUE
+Dialogue: 0,0:00:24.90,0:00:25.97,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}@PALITOLANDIA.IA
+Dialogue: 0,0:00:25.97,0:00:26.16,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PRA {\c&H00FFFFFF&}VER {\c&H00FFFFFF&}O
+Dialogue: 0,0:00:26.16,0:00:26.36,Cap,,0,0,0,,{\c&H00FFFFFF&}PRA {\c&H0000E6FF&}VER {\c&H00FFFFFF&}O
+Dialogue: 0,0:00:26.36,0:00:26.50,Cap,,0,0,0,,{\c&H00FFFFFF&}PRA {\c&H00FFFFFF&}VER {\c&H0000E6FF&}O
+Dialogue: 0,0:00:26.50,0:00:27.08,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PRÓXIMO.

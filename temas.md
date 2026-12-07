@@ -16,6 +16,7 @@
 - Harvard é mais velha que a gravidade de Newton (1636 x 1687, 51 anos; alunos flutuando 'sem lei da gravidade'; maçã) — Parece Mentira #13, 16/11 — PRIMEIRO no formato novo (25 s, loop)
 - O videogame é mais velho que o homem na Lua (Tennis for Two, out/1958, Brookhaven, osciloscópio x Apollo 11, jul/1969; 11 anos; "um dos primeiros") — Parece Mentira #14, 20/11 (id videogame-lua; cenário lunar do cleopatra; novas no kit: PL.scope, PL.tvBW, PL.pad, PROP.joy)
 - A Coca-Cola é mais velha que a Torre Eiffel (1º copo 8/5/1886, Atlanta x torre aberta 31/3/1889; quase 3 anos; 'a Coca é a vovó da torre') — Parece Mentira #15, 04/12 (id coca-eiffel; novas no kit: PL.sip, PL.eiffelT, PL.sodaB, PL.tvXmas, PL.vovo, PL.breakfast, PL.cardBg)
+- O leite condensado é mais velho que a lâmpada (patente de Gail Borden 19/8/1856 x lâmpada do Edison 1879; 23 anos; 'brigadeiro à luz de vela'; humor brasileiro) — Parece Mentira #16, 07/12 (id leite-lampada; novas no kit: PL.milkCan, PL.bulb, PL.milkBulb, PL.oldBulb, PL.party, PL.candle, PL.spoonCan)
 
 # SÉRIE B — VERDADE OU MITO? (temas aprovados pelo dono, 18/11 — usar nesta ordem)
 - TEMA QUENTE (fora da lista): "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro." VERDADE (≈US$ 3,8 bi em 24 h, nov/2026, CNN Brasil/Exame; Avatar no cinema ≈US$ 2,9 bi) — feito: Verdade ou Mito #3, 04/12 (id gta6-avatar; TEMA QUENTE; novas no kit: PL.scaleGF, PL.gameBox, PL.cinema, PL.folga)
@@ -36,18 +37,21 @@ Comentário:
 - "Quem caiu nessa, comenta aqui!" (VoM #2)
 - "Comenta aí: Coca ou guaraná?" (PM #15)
 - "Comenta aí: já comprou ou vai esperar?" (VoM #3)
+- "Comenta aí: brigadeiro ou beijinho?" (PM #16)
 Manda pra alguém (as duas séries):
 - "Manda pro amigo gamer que se acha das antigas." (PM #14)
 - "Marca o amigo sumido que parece que mora num túnel." (VoM #1 — refeito 18/11; a 1ª versão "Manda pra quem cava na praia pra chegar no Japão" foi recusada pelo dono)
 - "Marca o amigo que procura os óculos com eles na cara." (VoM #2)
 - "Manda pro amigo que toma refri até no café da manhã." (PM #15)
 - "Manda pro amigo que pediu folga só pra jogar GTA." (VoM #3)
+- "Manda pro amigo que come direto da lata." (PM #16)
 Legendas/comentários fixados de posts já usados (variar):
 - PM #14 legenda: "Um deles é bem mais velho do que parece... 🎮🌙" / comentário: "Videogame ou homem na Lua: em quem você apostou? 👇"
 - VoM #1 legenda: "Isso parece roteiro de filme... 🎬" + "Verdade ou mito? Crava a sua antes de ver o final 👇" / comentário fixado: "Verdade ou mito? Crava aqui antes de ver o final 👇"
 - VoM #2 legenda: "Lá de cima, dá pra ver ou não? 👀" + "Verdade ou mito? Responde antes de ver o final 👇" / comentário fixado: "Muralha da China vista do espaço: verdade ou mito? Vota aqui antes do final 👇"
 - PM #15 legenda: "O que veio primeiro: a Coca-Cola ou a Torre Eiffel? 🥤🗼 / A resposta pega quase todo mundo..." / comentário: "Time Coca ou time guaraná? 👇"
 - VoM #3 legenda: "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro? 🎮🎬 / Pensa bem antes de ver o final..." / comentário: "Já comprou o GTA 6 ou vai esperar? 👇"
+- PM #16 legenda: "O que veio primeiro: o leite condensado ou a lâmpada? 🥫💡 / Tem gente que erra feio essa..." / comentário: "Time brigadeiro ou time beijinho? 👇"
 
 ## Tema quente (marcar aqui)
 - VoM #3 GTA 6 x Avatar (04/12) — tema quente
