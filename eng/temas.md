@@ -27,6 +27,17 @@
 - DO ZERO (3D, "Se você...") · #04 · grande obra · Como se cava um túnel de metrô? (tatuzão: cava à mão desaba e rua afunda, escudo/tatuzão, cabeça de corte, sem parede atrás, aduelas montadas pelo braço, macacos hidráulicos empurram os anéis, piada do operário soterrado na terra, correia transportadora, tatuzão de SP >10 m de altura e ~2 mil t, a cidade nem para; agendado 19/11 12:40)
 - DO ZERO (3D, "Se você...") · #05 · pavimentação/grande obra · Como se faz uma pista de aeroporto? (asfalto na terra afunda com avião de +500 t, tira terra fofa e compacta = subleito, sub-base e base, revestimento grosso, chuva amolece → canais = drenagem, piada do avião aquaplanando + placa NÃO!, grooving (riscos pra água fugir), Galeão 4 km ≈ 40 campos, marcas pretas = borracha de pneu, tem que limpar; agendado 23/11 12:40)
 
+# FILA APROVADA PELO DONO (07/12) — PAVIMENTAÇÃO: pegar o PRIMEIRO não riscado, nessa ordem; riscar ao usar
+Vale mais que escolher tema livre. Conferir os fatos com WebSearch antes; se um fato não se confirmar, ajustar o roteiro (não inventar).
+Evitar repetir mecanismo de vídeo já feito (ex.: o #16 olho de gato repetiu o "brilho no farol" do #08 — não fazer de novo).
+1. Por que a pista escorrega mais na primeira chuva? (óleo, borracha e poeira acumulados viram película lisa com a 1ª água; chuva longa lava) · A/B: já sentiu o carro deslizar? sim ou não
+2. Por que o posto de gasolina tem piso de concreto e não asfalto? (combustível/óleo dissolve o ligante do asfalto) · A/B: no posto da sua rua é concreto ou asfalto?
+3. Como a máquina deixa o asfalto tão retinho? (vibroacabadora: mesa, sensor de nível, fio-guia) — como é feito · A/B: retinho ou ondulado?
+4. Por que a estrada é inclinada na curva? (superelevação: ajuda o carro a fazer a curva sem escorregar pra fora) · A/B: já sentiu a curva "puxar"? sim ou não
+5. Por que soltam pedrinha na estrada nova e ela quebra o para-brisa? (tratamento superficial com brita, solta nos primeiros dias) · A/B: já trincou o para-brisa? sim ou não
+6. Como o asfalto velho vira asfalto novo? (reciclagem do fresado) — como é feito · A/B: reciclar ou jogar fora?
+7. Bloquete, paralelepípedo ou asfalto: qual dura mais na sua rua? (comparação) · A/B: na sua rua é bloquete, paralelepípedo ou asfalto?
+
 # Ideias de temas (pegar daqui; riscar ao usar)
 ## Construção
 - Sapata, radier ou estaca: qual fundação usar?
