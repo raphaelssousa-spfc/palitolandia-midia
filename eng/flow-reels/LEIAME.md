@@ -18,6 +18,7 @@ Análise dos números: nos Reels realistas 53–57% pulavam nos 3 primeiros segu
 - Segurança do trabalho sem palavra sensível: nada de "morte", "acidente fatal", sangue ou queda mostrada; fale "protege", "evita que se machuque".
 - **Final:** pergunta A ou B + pedido de envio específico do tema (ex.: "Manda pra quem tá com essa trinca em casa").
 - **Capa:** o quadro mais forte do PROBLEMA, não o rosto.
+- **Trinca (pedido 08/12):** trinca de janela/porta SEMPRE nasce exatamente no canto do vão e vai em diagonal pra FORA (canto de baixo desce, canto de cima sobe). Escrever isso no prompt. Se o vídeo explica um erro, mostrar o ERRADO (ex.: vão sem verga/contraverga) e, depois que ele fala o problema, o CERTO.
 - Conferência: clipe que era só da obra e saiu com pessoa falando pra câmera, ou voz muito diferente → refazer 1 vez.
 
 ## Regras do dono
