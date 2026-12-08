@@ -3,6 +3,11 @@
 ## Prontos, não postados
 (nenhum)
 
+## Pela metade (terminar primeiro)
+- 2026-12-08 · flow-06 · CASA: por que a trinca torta sai do canto da janela (falta verga/contraverga, passar 30 cm pra cada lado) · camisa cinza-claro social manga longa (manga dobrada) · OS 5 CLIPES JÁ ESTÃO PRONTOS no Flow, projeto "dez. 08 - 14:15" (https://flow.google.com/project/d6906252-b2a6-43a9-b342-0f14a60dbf79) — NÃO gastar crédito: só baixar (720p) e montar. Nomes no Flow: c1 "Camera moving along w…" (trinca macro), c2 "Crack forming in brick wall", c3 "Man pointing at window…", c4 "Worker placing steel rebar", c5 o último (ele na frente da casa). Faltou: a pasta Downloads não estava liberada pra esta tarefa (pedido de acesso ficou esperando no PC).
+  - Falas: c1 "Sabe aquela trinca torta que sai do canto da janela? Ela quase nunca aparece em outro lugar da parede." · c2 "O canto da janela é onde o peso da parede de cima se concentra. E o tijolo sozinho não aguenta." · c3 "Por isso a janela precisa de uma viga pequena em cima, a verga, e outra embaixo, a contraverga." · c4 "E cada uma tem que passar uns trinta centímetros pra cada lado. Muita obra esquece ou faz curtinha." · c5 "A sua trinca sai do canto da janela ou do meio da parede? Manda pra quem tem uma dessas."
+  - Tela final #q: "Sai do canto da janela<br><em>ou do meio da parede?</em>" (left:60px; width:960px; font-size:78px)
+
 ## Feitos
 - 2026-11-23 · flow-01 · Camadas da estrada (subleito, sub-base/base, imprimação, asfalto, rolo) · camisa cáqui · postado (Instagram 23/11 19:40, pela conversa) · legenda: "Você pisa nele todo dia… mas sabe o que tem embaixo?"
 - 2026-11-25 · flow-02 · Por que o buraco volta depois do tapa-buraco · camisa azul-marinho · media_id 17923252689462740 · postado (Instagram 25/11) · legenda: "Tapa-buraco novo e em duas semanas o buraco tá lá de novo. Não é azar 👀" · comentário: "Qual rua da sua cidade tem o buraco mais antigo? Fala o nome aí 👇"
