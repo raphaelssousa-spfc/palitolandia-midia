@@ -4,6 +4,15 @@ Formato aprovado em 23/11/2026 (vídeo modelo: eng/videos/flow-01-camadas-estrad
 Raphael (clone realista) fala pra câmera numa obra de verdade, como se alguém gravasse;
 a câmera sai dele e mostra a etapa (aerial pullback, speed ramp, rack focus, órbita), sempre com a narração contínua.
 
+## AJUSTES 08/12/2026 — pedido do dono (VALEM MAIS que tudo abaixo e que o prompt da tarefa onde conflitarem)
+Análise dos números: nos Reels realistas 53–57% pulavam nos 3 primeiros segundos (abaixo de ~33% o Reel passa de 1.100 views).
+- **MENOS ROSTO, MAIS TEMA.** O Raphael aparece no máximo em **2 dos 5 clipes** (de preferência o 3 e o 5), e mesmo nesses a câmera sai dele pra mostrar o detalhe. Nos outros clipes: só a obra / o problema / o processo, com a voz dele em off. No prompt desses clipes, troque o trecho do apresentador por: `voiceover narration by the same calm Brazilian Portuguese male baritone voice, speaker NOT visible on screen` e NÃO anexe as fotos de referência.
+- **Clipe 1 SEM ele:** abre direto no problema acontecendo (rua afundando, buraco com água, trinca na parede, máquina cavando, asfalto rachando) + a pergunta em off. Nada de rosto, apresentação ou "olá" no começo.
+- **Temas:** de cada 3 vídeos, 2 de rua/asfalto/obra e 1 de **casa/reforma** (trinca, infiltração, mofo, reboco estufando, laje com goteira, piso soltando).
+- **Final:** pergunta A ou B + pedido de envio específico do tema (ex.: "Manda pra quem tá com essa trinca em casa").
+- **Capa:** o quadro mais forte do PROBLEMA, não o rosto.
+- Conferência: clipe que era só da obra e saiu com pessoa falando pra câmera, ou voz muito diferente → refazer 1 vez.
+
 ## Regras do dono
 - Clone com a cara dele, **1,93 m** (uma cabeça mais alto que os peões), jeito **calmo**, voz do próprio Flow, boca natural (sem exagero).
 - **Roupa nova a cada tema** (mudar a cor da camisa; anotar em temas usados), sempre com **EPI**: capacete branco, **colete refletivo**, óculos escuros estilo Ray-Ban, botina.
