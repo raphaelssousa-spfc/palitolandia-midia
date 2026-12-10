@@ -6,6 +6,20 @@ Tudo do perfil de engenharia fica na pasta `eng/` (não mexer nos arquivos da Pa
 Instagram: @eng.raphaelserra (Windsor.ai, conector `instagram`, conta id `17841404396456793`).
 ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engenharia nela.
 
+## AJUSTES 08/12 (dono) — valem mais que o resto deste manual onde conflitarem
+- MISTURA em ciclo de 4 vídeos: 2 PAVIMENTAÇÃO, 1 CASA/REFORMA (trinca, infiltração, mofo, reboco estufando, piso soltando, laje com goteira) e 1 MUNDO DA OBRA
+  (máquinas, segurança do trabalho, topografia, profissões, coisas da rua: caçamba, tapume, placa de obra, grua, bueiro). Ver o campo "tipo" dos últimos itens de fila.json
+  ("pavimentacao", "casa" ou "obra"). Pavimentação e obra: estilo Pave.tsx (obra: copiar src/Betoneira.tsx, id obra-NN-slug). Casa: molde creme (Verga.tsx/Erros.tsx); se quebrar, Pave.tsx com fundo creme. 3D DO ZERO parado.
+- Segurança do trabalho sem palavras sensíveis (nada de morte, acidente fatal, tragédia, sangue ou queda mostrada): "evita que se machuque", "protege".
+- Avatar como sempre (círculo amarelo no canto inferior esquerdo, grande na tela final acima do @).
+- 1º segundo = imagem do tema ACONTECENDO + pergunta falada e escrita grande. Nunca card parado, logo, lista ou número de itens.
+- Fórmula "Por que [coisa que todo mundo VÊ ou OUVE]?" em pelo menos 2 de cada 3. Nunca repetir tema já feito nem parecido em sequência.
+- Movimento o tempo todo; pouco texto; legenda palavra por palavra. Capa = cena de ação mais forte + pergunta curta.
+- 25–35 s.
+- COMPARTILHAR: pedido de envio específico do tema ("Manda pra quem tá com essa trinca em casa"). Nunca genérico.
+- COMENTÁRIO: pergunta A ou B curta ligada ao tema, na fala final, legenda e campo comentario. Nunca "Comenta aqui 👇" sozinho.
+- Fila: produzir só se houver menos de 2 itens "pendente". Postagem: 4 Reels/semana (19:40 dom, ter, qui; 21:10 sáb), mesmo vídeo no TikTok.
+
 ## FORMATO NOVO (16/11) — vale mais que o resto deste manual onde conflitar
 Análise do perfil: os 2 únicos Reels acima de 1 mil views foram os com mais movimento (concreto "tum-tum" 3D e asfalto velho cinza);
 os que parecem "slide de aula" (card parado, série creme) ficaram em 100–300 views. Lá fora viraliza o PROCESSO ACONTECENDO
