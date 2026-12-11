@@ -4,7 +4,13 @@
 - 2026-12-10 · flow-07 · MUNDO DA OBRA: por que tanta casa tem ferro saindo da laje (ferro de espera; ferrugem racha o pilar; cobrir a ponta) · original: eng/videos/flow-07-ferro-espera.mp4 · -bf: eng/videos/flow-07-ferro-espera-bf.mp4 · capa: eng/videos/flow-07-ferro-espera-capa.jpg (ferros no telhado + "POR QUE TEM FERRO SAINDO DO TETO?") · thumbnailOffset: 43693 · camisa branca social manga curta · Raphael só nos clipes 3 e 5 · legenda: "Não é obra largada nem descuido. Esse ferro em cima da casa tá esperando uma coisa 👀\nVocê achava que era obra parada ou sabia que era pro andar de cima?\nComenta aqui 👇\n#obra #construcaocivil #engenhariacivil #casa #pedreiro"
 
 ## Pela metade (terminar primeiro)
-(nenhum)
+- 2026-12-11 · flow-08 · Verga e contraverga (DO ZERO, ver Fila) · 0 de 5 clipes: Flow abriu às 14:14 com "Seus créditos do Google Flow acabaram" (projeto vazio "dez. 11 - 14:14" ficou criado) · camisa planejada: terracota, camisa de trabalho manga longa · Raphael só no 3 e no 5 · roteiro novo (14–20 palavras cada):
+  1. (sem ele, drone descendo + speed ramp até a trinca; casa simples rebocada e pintada, janela de aço com grade, trinca fina zigue-zague saindo EXATAMENTE do canto do caixilho a ~45°, de baixo desce, de cima sobe) "Aquela trinca torta saindo do canto da janela não é culpa do reboco. Ela vem de dentro da parede."
+  2. (sem ele, rack focus; parede de tijolo em obra, reboco descascado, tijolos encostados direto no caixilho, sem viga) "Quando o pedreiro sobe a parede e encaixa a janela direto no tijolo, o peso fica todo concentrado no canto."
+  3. (ELE, órbita e a câmera sai pro canto do vão) "O peso de cima empurra, o canto é o ponto mais fraco, e a parede racha na diagonal."
+  4. (sem ele, câmera desliza de cima pra baixo; armador colocando viga de concreto com ferro em cima do vão e outra embaixo, passando dos dois lados) "O certo é uma viga de concreto com ferro em cima da janela, a verga, e outra embaixo, a contraverga."
+  5. (ELE, aerial pullback) "Ela passa uns trinta centímetros de cada lado. E aí, na sua casa tem trinca no canto da janela?"
+  · tela final #q: "Sua casa tem trinca<br><em>no canto da janela?</em>"
 
 ## Feitos
 - 2026-12-10 · flow-06 · trinca no canto da janela · REPROVADO pelo dono de novo (10/12, "não gostei") · NÃO postar, tema encerrado.
