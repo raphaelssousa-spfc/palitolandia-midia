@@ -1,12 +1,10 @@
 # Temas dos Reels realistas (Flow)
 
 ## Prontos, não postados
-(nenhum)
+- 2026-12-10 · flow-07 · MUNDO DA OBRA: por que tanta casa tem ferro saindo da laje (ferro de espera; ferrugem racha o pilar; cobrir a ponta) · original: eng/videos/flow-07-ferro-espera.mp4 · -bf: eng/videos/flow-07-ferro-espera-bf.mp4 · capa: eng/videos/flow-07-ferro-espera-capa.jpg (ferros no telhado + "POR QUE TEM FERRO SAINDO DO TETO?") · thumbnailOffset: 43693 · camisa branca social manga curta · Raphael só nos clipes 3 e 5 · legenda: "Não é obra largada nem descuido. Esse ferro em cima da casa tá esperando uma coisa 👀\nVocê achava que era obra parada ou sabia que era pro andar de cima?\nComenta aqui 👇\n#obra #construcaocivil #engenhariacivil #casa #pedreiro"
 
 ## Pela metade (terminar primeiro)
-- flow-07 · MUNDO DA OBRA: por que tanta casa tem ferro saindo da laje (ferro de espera) · 5 clipes GERADOS 10/12 à noite no projeto "dez. 09 - 14:14" e aprovados na conferência; falta baixar (dono salvar) e montar · camisa branca social manga curta · Raphael só c3 e c5
-  - falas: c1 "Por que tanta casa no Brasil tem esses ferros saindo do teto? Não é obra abandonada, tem motivo." · c2 "Esses ferros são a espera. Eles saem de dentro dos pilares e ficam esperando o próximo andar." · c3 "Quando a família junta dinheiro, emenda o ferro novo nesses e levanta o andar de cima." · c4 "O perigo é a ferrugem: o ferro incha, racha o concreto do pilar e a água entra." · c5 "Cubra a ponta do ferro pra não enferrujar. Na sua rua tem casa com ferro de espera? Manda pra alguém."
-  - cards: c1 edit/31ad5dbc… · c2 edit/83df092b… · c3 edit/ec859cf3… · c4 edit/2a30f702… · c5 edit/b8a514c8…
+(nenhum)
 
 ## Feitos
 - 2026-12-10 · flow-06 · trinca no canto da janela · REPROVADO pelo dono de novo (10/12, "não gostei") · NÃO postar, tema encerrado.
