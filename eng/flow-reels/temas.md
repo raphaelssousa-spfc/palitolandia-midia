@@ -1,7 +1,7 @@
 # Temas dos Reels realistas (Flow)
 
 ## Prontos, não postados
-- 2026-12-10 · flow-07 · MUNDO DA OBRA: por que tanta casa tem ferro saindo da laje (ferro de espera; ferrugem racha o pilar; cobrir a ponta) · original: eng/videos/flow-07-ferro-espera.mp4 · -bf: eng/videos/flow-07-ferro-espera-bf.mp4 · capa: eng/videos/flow-07-ferro-espera-capa.jpg (ferros no telhado + "POR QUE TEM FERRO SAINDO DO TETO?") · thumbnailOffset: 43693 · camisa branca social manga curta · Raphael só nos clipes 3 e 5 · legenda: "Não é obra largada nem descuido. Esse ferro em cima da casa tá esperando uma coisa 👀\nVocê achava que era obra parada ou sabia que era pro andar de cima?\nComenta aqui 👇\n#obra #construcaocivil #engenhariacivil #casa #pedreiro"
+- 2026-12-10 · flow-07 · MUNDO DA OBRA: por que tanta casa tem ferro saindo da laje (ferro de espera; ferrugem racha o pilar; cobrir a ponta) · original: eng/videos/flow-07-ferro-espera.mp4 · -bf: eng/videos/flow-07-ferro-espera-bf.mp4 · capa: eng/videos/flow-07-ferro-espera-capa.jpg (feita no ChatGPT com imagem crua + contexto; aprovada pelo dono 11/12) · thumbnailOffset: 43693 · camisa branca social manga curta · Raphael só nos clipes 3 e 5 · legenda: "Não é obra largada nem descuido. Esse ferro em cima da casa tá esperando uma coisa 👀\nVocê achava que era obra parada ou sabia que era pro andar de cima?\nComenta aqui 👇\n#obra #construcaocivil #engenhariacivil #casa #pedreiro"
 
 ## Pela metade (terminar primeiro)
 - 2026-12-11 · flow-08 · Verga e contraverga (DO ZERO, ver Fila) · 0 de 5 clipes: Flow abriu às 14:14 com "Seus créditos do Google Flow acabaram" (projeto vazio "dez. 11 - 14:14" ficou criado) · camisa planejada: terracota, camisa de trabalho manga longa · Raphael só no 3 e no 5 · roteiro novo (14–20 palavras cada):
