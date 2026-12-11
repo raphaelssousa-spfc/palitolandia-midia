@@ -20,6 +20,7 @@ Análise dos números: nos Reels realistas 53–57% pulavam nos 3 primeiros segu
 - **Capa:** o quadro mais forte do PROBLEMA, não o rosto.
 - **Trinca (pedido 08/12):** trinca de janela/porta SEMPRE nasce exatamente no canto do vão e vai em diagonal pra FORA (canto de baixo desce, canto de cima sobe). Escrever isso no prompt. Se o vídeo explica um erro, mostrar o ERRADO (ex.: vão sem verga/contraverga) e, depois que ele fala o problema, o CERTO.
 - **Trinca de janela no Flow (aprendido 09/12):** olhar fotos reais no Google antes (busca "trinca canto janela falta de verga"). Foto real = casa simples já rebocada e pintada, janela de aço com grade, trinca fina em zigue-zague saindo do canto do caixilho a ~45° (de cima sobe, de baixo desce). Em parede de tijolo crua o Flow SEMPRE põe verga/faixa cinza em cima do vão, mesmo pedindo "no lintel": pra mostrar "sem verga", usar reboco descascado em volta da janela com os tijolos encostados direto no caixilho. Não pedir "drone filming wall cracking" (sai X gigante e poeira).
+- Conferir clipe sem baixar (10/12): abra o clipe e, por javascript, desenhe quadros do <video> num <canvas> fixo na tela e tire print. Download do navegador embutido só chega na Downloads quando alguém clica Salvar no PC.
 - Conferência: clipe que era só da obra e saiu com pessoa falando pra câmera, ou voz muito diferente → refazer 1 vez.
 
 ## Regras do dono
