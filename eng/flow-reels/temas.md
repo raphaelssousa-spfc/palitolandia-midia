@@ -1,5 +1,8 @@
 # Temas dos Reels realistas (Flow)
 
+## Padrão de capa (dono, 11/12 — aprovado)
+Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círculos, selos). Leve sombra escura de baixo pra cima. Texto à esquerda, no MEIO da imagem (entre y≈1000 e y≈1520 de 1920, pra não cortar na grade 3:4): palavra-chave do tema em amarelo #f2c14e, MAIÚSCULA, GRANDE (58px, bold) + UMA pergunta curta em branco (Inter Display 800, ~104px, máx. 2 linhas) + @eng.raphaelserra pequeno. Nada mais. Modelo: eng/flow-reels/capa-padrao.html (render 1080x1920 com Playwright). Exemplo: eng/videos/flow-07-ferro-espera-capa-v2.jpg.
+
 ## Prontos, não postados
 (nenhum)
 
