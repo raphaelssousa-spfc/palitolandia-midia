@@ -1,6 +1,7 @@
 # Reels realistas do @eng.raphaelserra no Google Flow
 
 Formato aprovado em 23/11/2026 (vídeo modelo: eng/videos/flow-01-camadas-estrada.mp4).
+**Modelo de capricho aprovado pelo dono em 11/12: eng/videos/flow-07-ferro-espera.mp4 + capa flow-07-ferro-espera-capa.jpg** ("ficou muito boa, caprichou nos detalhes"). Fazer todos nesse nível.
 Raphael (clone realista) fala pra câmera numa obra de verdade, como se alguém gravasse;
 a câmera sai dele e mostra a etapa (aerial pullback, speed ramp, rack focus, órbita), sempre com a narração contínua.
 
