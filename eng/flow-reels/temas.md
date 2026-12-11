@@ -4,7 +4,9 @@
 (nenhum)
 
 ## Pela metade (terminar primeiro)
-(nenhum)
+- flow-07 · MUNDO DA OBRA: por que tanta casa tem ferro saindo da laje (ferro de espera) · 5 clipes GERADOS 10/12 à noite no projeto "dez. 09 - 14:14" e aprovados na conferência; falta baixar (dono salvar) e montar · camisa branca social manga curta · Raphael só c3 e c5
+  - falas: c1 "Por que tanta casa no Brasil tem esses ferros saindo do teto? Não é obra abandonada, tem motivo." · c2 "Esses ferros são a espera. Eles saem de dentro dos pilares e ficam esperando o próximo andar." · c3 "Quando a família junta dinheiro, emenda o ferro novo nesses e levanta o andar de cima." · c4 "O perigo é a ferrugem: o ferro incha, racha o concreto do pilar e a água entra." · c5 "Cubra a ponta do ferro pra não enferrujar. Na sua rua tem casa com ferro de espera? Manda pra alguém."
+  - cards: c1 edit/31ad5dbc… · c2 edit/83df092b… · c3 edit/ec859cf3… · c4 edit/2a30f702… · c5 edit/b8a514c8…
 
 ## Feitos
 - 2026-12-10 · flow-06 · trinca no canto da janela · REPROVADO pelo dono de novo (10/12, "não gostei") · NÃO postar, tema encerrado.
@@ -27,5 +29,5 @@ SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia,
 9. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
 
 ## Camisas já usadas
-cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa
+cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta
 Regra do dono (04/12): variar bem o TIPO e a cor — polo, social manga curta, social manga longa, camisa de trabalho. Nunca repetir cor+tipo.
