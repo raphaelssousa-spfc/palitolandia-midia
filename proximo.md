@@ -1,4 +1,4 @@
 # Próximo episódio (série A — uso interno, sem teaser no vídeo nem na legenda)
-numero: 17
-tema: O bondinho do Pão de Açúcar é mais velho que o Cristo Redentor (bondinho inaugurado em 27/10/1912 x Cristo inaugurado em 12/10/1931 — 19 anos antes; conferido: bondinho.com.br, Diário do Rio, National Geographic Brasil). Tema brasileiro e famoso.
-pergunta_inicial: "O que veio primeiro: o bondinho do Pão de Açúcar ou o Cristo Redentor?"
+numero: 18
+tema: O Pokémon é mais velho que o Google (Pokémon Red/Green, Japão, 27/02/1996 x Google fundado em 04/09/1998 — 2 anos e meio antes; conferido: Smithsonian, Wikipedia "Pokémon Red, Blue, and Yellow"; Google: data oficial de fundação). Tema famoso (jogo + site que todo mundo usa).
+pergunta_inicial: "O que veio primeiro: o Pokémon ou o Google?"

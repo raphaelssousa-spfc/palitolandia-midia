@@ -1,0 +1,126 @@
+{
+ "duration": 28.089167,
+ "frames30": 843,
+ "source": "silence-align (cost 0.37)",
+ "segments": [
+  [
+   0.130125,
+   1.10946
+  ],
+  [
+   1.35208,
+   3.94704
+  ],
+  [
+   4.301,
+   6.70862
+  ],
+  [
+   6.97962,
+   9.13525
+  ],
+  [
+   9.41892,
+   10.4762
+  ],
+  [
+   10.741,
+   11.5905
+  ],
+  [
+   11.8747,
+   13.115
+  ],
+  [
+   13.3399,
+   14.925
+  ],
+  [
+   15.3095,
+   17.8487
+  ],
+  [
+   18.1204,
+   19.2776
+  ],
+  [
+   19.5455,
+   21.6609
+  ],
+  [
+   21.9112,
+   24.8643
+  ],
+  [
+   25.1505,
+   27.741
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O que veio primeiro:",
+   "s": 0.13,
+   "e": 1.109
+  },
+  {
+   "text": "o bondinho do P\u00e3o de A\u00e7\u00facar ou o Cristo Redentor?",
+   "s": 1.352,
+   "e": 3.947
+  },
+  {
+   "text": "O Cristo parece que est\u00e1 l\u00e1 desde sempre.",
+   "s": 4.301,
+   "e": 6.709
+  },
+  {
+   "text": "E o bondinho, coisa moderna de selfie.",
+   "s": 6.98,
+   "e": 9.135
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 9.419,
+   "e": 10.476
+  },
+  {
+   "text": "O bondinho!",
+   "s": 10.741,
+   "e": 11.591
+  },
+  {
+   "text": "Mil novecentos e doze:",
+   "s": 11.875,
+   "e": 13.115
+  },
+  {
+   "text": "dezenove anos antes do Cristo.",
+   "s": 13.34,
+   "e": 14.925
+  },
+  {
+   "text": "Os primeiros turistas olhavam o Corcovado...",
+   "s": 15.309,
+   "e": 17.849
+  },
+  {
+   "text": "e cad\u00ea o Cristo?",
+   "s": 18.12,
+   "e": 19.278
+  },
+  {
+   "text": "Comenta: P\u00e3o de A\u00e7\u00facar ou Corcovado?",
+   "s": 19.546,
+   "e": 21.661
+  },
+  {
+   "text": "Manda pro amigo que tem medo at\u00e9 de escada rolante.",
+   "s": 21.911,
+   "e": 24.864
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 25.151,
+   "e": 27.741
+  }
+ ]
+}

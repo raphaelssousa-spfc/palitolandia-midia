@@ -691,3 +691,90 @@ export const sadCactus = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle 
   g.fillStyle = '#4fb8ff'; g.beginPath(); g.ellipse(275, 525, 7, 11, 0, 0, 7); g.fill();
   for (let k = 0; k < 2; k++) { const a = t * 2 + k * 3; g.fillStyle = K; g.beginPath(); g.arc(300 + Math.cos(a) * 140, 300 + Math.sin(a * 1.3) * 50, 7, 0, 7); g.fill(); g.strokeStyle = '#888'; g.lineWidth = 3; g.beginPath(); g.ellipse(300 + Math.cos(a) * 140, 292 + Math.sin(a * 1.3) * 50, 9, 5, 0, 0, 7); g.stroke(); }
   g.restore(); };
+// ---- Parece Mentira #17 (bondinho do Pão de Açúcar x Cristo Redentor) — projeto motor/bondinho ----
+export const sugarloaf = (g, x, y, s = 1) => { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 10; g.lineJoin = 'round';
+  g.fillStyle = '#8c8f86'; g.beginPath(); g.moveTo(-95, 0); g.bezierCurveTo(-90, -150, -60, -235, 0, -240); g.bezierCurveTo(55, -235, 85, -150, 95, 0); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#5c9a48'; g.beginPath(); g.moveTo(-95, 0); g.bezierCurveTo(-94, -40, -80, -70, -60, -60); g.lineTo(-20, -40); g.lineTo(30, -55); g.bezierCurveTo(70, -70, 92, -40, 95, 0); g.closePath(); g.fill(); g.stroke(); g.restore(); };
+export const hillC = (g, peak = 300, top = 600, col = '#4f9a4a') => { g.save(); g.strokeStyle = K; g.lineWidth = 10; g.lineJoin = 'round'; g.fillStyle = col;
+  g.beginPath(); g.moveTo(16, 820); g.lineTo(16, 760); g.quadraticCurveTo(peak - 120, top + 40, peak - 30, top); g.lineTo(peak + 30, top); g.quadraticCurveTo(peak + 140, top + 50, 576, 740); g.lineTo(576, 820); g.closePath(); g.fill(); g.stroke(); g.restore(); };
+// estátua de braços abertos (genérica, desenho); mood: 0 sorriso, 1 susto "O", 2 dormindo
+export const cristo = (g, x, y, s = 1, mood = 0, o = {}) => { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 9; g.lineJoin = 'round'; const st = '#ece7da';
+  g.fillStyle = '#cfc8b6'; g.beginPath(); g.roundRect(-36, -4, 72, 46, 6); g.fill(); g.stroke();
+  g.fillStyle = st; g.beginPath(); g.moveTo(-30, 0); g.lineTo(-24, -150); g.lineTo(24, -150); g.lineTo(30, 0); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.roundRect(-118, -172, 236, 26, 12); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(0, -150); g.lineTo(0, -40); g.lineWidth = 4; g.stroke(); g.lineWidth = 9;
+  g.beginPath(); g.arc(0, -196, 26, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = K; if (mood === 2) { g.lineWidth = 5; for (const ex of [-10, 10]) { g.beginPath(); g.arc(ex, -198, 6, 0.2, Math.PI - 0.2); g.stroke(); } }
+  else for (const ex of [-10, 10]) { g.beginPath(); g.arc(ex, -200, mood === 1 ? 5 : 4, 0, 7); g.fill(); }
+  g.lineWidth = 5; g.beginPath(); if (mood === 1) { g.ellipse(0, -182, 6, 8, 0, 0, 7); g.fill(); } else { g.arc(0, -190, 9, 0.3, Math.PI - 0.3); g.stroke(); }
+  if (o.cob) { g.strokeStyle = '#ffffff'; g.lineWidth = 3; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 110, -148); g.lineTo(sx * 26, -60); g.moveTo(sx * 70, -148); g.lineTo(sx * 27, -90); g.moveTo(sx * 92, -148); g.quadraticCurveTo(sx * 60, -110, sx * 26, -78); g.moveTo(sx * 50, -148); g.quadraticCurveTo(sx * 40, -120, sx * 27, -110); g.stroke(); } g.strokeStyle = K; }
+  if (o.nest !== undefined) { g.fillStyle = '#8a5a34'; g.lineWidth = 6; g.beginPath(); g.ellipse(0, -224, 34, 12, 0, 0, 7); g.fill(); g.stroke();
+    const b = Math.abs(Math.sin(o.nest * 3)) * 8; g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(6, -244 - b, 13, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#ff9a3a'; g.beginPath(); g.moveTo(18, -246 - b); g.lineTo(30, -242 - b); g.lineTo(18, -238 - b); g.fill(); g.fillStyle = K; g.beginPath(); g.arc(10, -248 - b, 2.5, 0, 7); g.fill(); }
+  g.restore(); };
+const mini = (g, x, y, col = '#f2c9a0', o = {}) => { g.save(); g.strokeStyle = K; g.lineWidth = 6; g.fillStyle = col; g.beginPath(); g.arc(x, y, 22, 0, 7); g.fill(); g.stroke();
+  if (o.shades) { g.fillStyle = K; g.beginPath(); g.roundRect(x - 18, y - 9, 16, 10, 3); g.roundRect(x + 2, y - 9, 16, 10, 3); g.fill(); }
+  else if (o.shut) { g.lineWidth = 4; for (const ex of [-8, 8]) { g.beginPath(); g.moveTo(ex - 5, y - 4); g.lineTo(ex + 5, y - 2); g.stroke(); } }
+  else { g.fillStyle = K; for (const ex of [-7, 7]) { g.beginPath(); g.arc(x + ex, y - 4, 3.5, 0, 7); g.fill(); } }
+  g.lineWidth = 4; g.beginPath(); if (o.scared) { g.moveTo(x - 9, y + 10); for (let k = 0; k < 4; k++) g.lineTo(x - 6 + k * 5, y + (k % 2 ? 8 : 12)); g.stroke(); } else { g.arc(x, y + 4, 8, 0.3, Math.PI - 0.3); g.stroke(); }
+  if (o.boater) { g.fillStyle = '#f0d890'; g.lineWidth = 5; g.beginPath(); g.ellipse(x, y - 18, 30, 7, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.roundRect(x - 16, y - 34, 32, 16, 3); g.fill(); g.stroke(); g.fillStyle = '#a8323a'; g.fillRect(x - 15, y - 24, 30, 5); }
+  g.restore(); };
+// cabine do bondinho (x,y = ponto no cabo); vintage = cabine de madeira antiga
+export const cabin = (g, x, y, s = 1, vintage = false, ppl = [], rot = 0) => { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 8; g.lineJoin = 'round';
+  g.fillStyle = '#5c5a57'; g.beginPath(); g.roundRect(-26, -10, 52, 20, 8); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(0, 10); g.lineTo(0, 60); g.stroke();
+  g.fillStyle = vintage ? '#a8743a' : '#e0453a'; g.beginPath(); g.roundRect(-80, 60, 160, 120, vintage ? 10 : 34); g.fill(); g.stroke();
+  g.fillStyle = vintage ? '#f5ead6' : '#bfe6ff'; g.beginPath(); g.roundRect(-64, 76, 128, 56, vintage ? 4 : 20); g.fill(); g.stroke();
+  ppl.forEach((pp, i) => mini(g, ppl.length > 1 ? -32 + i * 64 : 0, 112, pp.col, pp));
+  g.fillStyle = vintage ? '#a8743a' : '#e0453a'; g.beginPath(); g.rect(-72, 126, 144, 12); g.fill();
+  if (vintage) { g.lineWidth = 4; for (const yy of [148, 164]) { g.beginPath(); g.moveTo(-76, yy); g.lineTo(76, yy); g.stroke(); } }
+  g.restore(); };
+const sky = (g) => cardBg(g, '#4f9fe6', '#d4ecfb');
+const sep = (g) => cardBg(g, '#c9ab7a', '#f3e6cc');
+// gancho: o bondinho pendurado no braço da estátua, balançando
+export const ride = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; sky(g);
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip();
+  sugarloaf(g, 100, 800, 0.8); hillC(g, 290, 700);
+  cristo(g, 290, 700, 1.65, 1);
+  const hx = 290 + 112 * 1.65, hy = 700 - 160 * 1.65, a = 0.32 * Math.sin(t * 1.4);
+  g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.moveTo(hx, hy); g.lineTo(600, hy - 70); g.stroke();
+  cabin(g, hx - 8, hy + 6, 0.95, false, [{ col: '#f2c9a0', shades: true }, { col: '#8a5a3a' }], a);
+  g.restore(); g.lineWidth = 12; g.strokeStyle = K; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); g.restore(); };
+// pista enganosa 1: estátua "desde sempre" (teia, ninho, dormindo)
+export const oldCristo = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; sep(g);
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); hillC(g, 300, 660, '#7a8a4a');
+  cristo(g, 300, 660, 1.45, 2, { cob: true, nest: t });
+  g.fillStyle = '#ffffff'; g.font = 'bold 44px DejaVu Sans, sans-serif'; g.textAlign = 'center'; const z = (t * 0.6) % 1;
+  g.globalAlpha = 1 - z; g.fillText('Zzz', 400, 300 - z * 60); g.globalAlpha = 1;
+  g.restore(); g.lineWidth = 12; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); g.restore(); };
+// pista enganosa 2: bondinho moderno com turistas de selfie
+export const selfie = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; sky(g);
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip();
+  g.fillStyle = '#3f8fd0'; g.fillRect(16, 740, 560, 80); sugarloaf(g, 450, 760, 1.5);
+  g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.moveTo(0, 250); g.lineTo(600, 520); g.stroke();
+  const u = 0.35 + 0.05 * Math.sin(t * 0.5), cx = u * 600, cy = 250 + u * 270;
+  cabin(g, cx, cy, 1.15, false, [{ col: '#f2c9a0', shades: true }, { col: '#8a5a3a', shades: true }], 0.02 * Math.sin(t));
+  g.strokeStyle = K; g.lineWidth = 8; g.beginPath(); g.moveTo(cx - 40, cy + 150); g.lineTo(cx - 150, cy + 30); g.stroke();
+  g.save(); g.translate(cx - 160, cy + 20); g.rotate(-0.5); g.fillStyle = '#2b2430'; g.beginPath(); g.roundRect(-22, -38, 44, 76, 8); g.fill(); g.stroke(); g.restore();
+  if (Math.sin(t * 2.2) > 0.6) { g.fillStyle = '#fff59a'; g.beginPath(); for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, r = k % 2 ? 22 : 55; g.lineTo(cx - 175 + Math.cos(a) * r, cy - 10 + Math.sin(a) * r); } g.closePath(); g.fill(); }
+  g.restore(); g.lineWidth = 12; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); g.restore(); };
+// piada: turistas de 1912 olham o morro... sem estátua ("EM BREVE")
+export const cade = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; sep(g);
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip();
+  hillC(g, 420, 560, '#7a8a4a');
+  g.strokeStyle = K; g.lineWidth = 7; g.beginPath(); g.moveTo(420, 560); g.lineTo(420, 470); g.stroke();
+  g.fillStyle = '#fff3d0'; g.beginPath(); g.roundRect(318, 420, 204, 56, 8); g.fill(); g.stroke();
+  g.fillStyle = K; g.font = 'bold 30px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('EM BREVE', 420, 449);
+  const b = 10 * Math.sin(t * 2); g.font = 'bold 110px DejaVu Sans, sans-serif'; g.fillStyle = '#ffd23f'; g.lineWidth = 8; g.strokeText('?', 420, 330 + b); g.fillText('?', 420, 330 + b);
+  g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.moveTo(0, 360); g.lineTo(290, 450); g.stroke();
+  cabin(g, 150, 405, 1.25, true, [{ col: '#f2c9a0', boater: true }, { col: '#d9a77a', boater: true }]);
+  g.restore(); g.lineWidth = 12; g.strokeStyle = K; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); g.restore(); };
+// manda: amigo com medo de altura agarrado na cabine tremendo
+export const medo = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; sky(g);
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip();
+  g.fillStyle = '#3f8fd0'; g.fillRect(16, 760, 560, 60); sugarloaf(g, 120, 780, 0.9);
+  g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.moveTo(0, 285); g.lineTo(600, 315); g.stroke();
+  const sh = 5 * Math.sin(t * 9);
+  cabin(g, 300 + sh, 300, 1.9, false, [{ col: '#f2c9a0', shut: true, scared: true }]);
+  g.fillStyle = '#7fd0ff'; g.strokeStyle = K; g.lineWidth = 4; for (const [dx, dy, k] of [[-80, 470, 0], [80, 460, 1.3]]) { const yy = dy + ((t * 0.8 + k) % 1) * 30; g.beginPath(); g.moveTo(300 + dx, yy - 16); g.quadraticCurveTo(300 + dx + 12, yy + 4, 300 + dx, yy + 8); g.quadraticCurveTo(300 + dx - 12, yy + 4, 300 + dx, yy - 16); g.fill(); g.stroke(); }
+  g.lineWidth = 6; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(300 + sh + sx * 170, 480); g.lineTo(300 + sh + sx * 190, 455); g.moveTo(300 + sh + sx * 170, 540); g.lineTo(300 + sh + sx * 195, 540); g.stroke(); }
+  g.restore(); g.lineWidth = 12; g.strokeStyle = K; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); g.restore(); };
