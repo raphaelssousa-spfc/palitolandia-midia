@@ -215,7 +215,8 @@
    "status": "postado",
    "postado_em": "2026-12-10 19:15 (America/Fortaleza)",
    "media_id": "18166409977508667",
-   "obs_postagem": "Postado pelo Windsor: o Buffer novo estava na conta errada"
+   "obs_postagem": "Postado 2x por erro: 08/12 19:13 pelo Buffer (o push do fila falhou e ficou pendente) e 10/12 19:13 pelo Windsor. Dono apagou um em 11/12.",
+   "buffer_instagram_id": "6b1880e6368c47974a13feab"
   },
   {
    "id": "leite-lampada",
