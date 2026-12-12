@@ -230,7 +230,9 @@
       "episodio": 16,
       "serie": "A",
       "formato": "novo (16/11) + ajustes 19/11 e 24/11",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-12 20:42 (America/Fortaleza)",
+      "buffer_instagram_id": "6b1ddbbd2efac0defce55eba"
     },
     {
       "id": "formiga-planta",
