@@ -7,12 +7,12 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 (nenhum)
 
 ## Pela metade (terminar primeiro)
-- 2026-12-11 · flow-08 · Verga e contraverga (DO ZERO, ver Fila) · 0 de 5 clipes: Flow abriu às 14:14 com "Seus créditos do Google Flow acabaram" (projeto vazio "dez. 11 - 14:14" ficou criado) · camisa planejada: terracota, camisa de trabalho manga longa · Raphael só no 3 e no 5 · roteiro novo (14–20 palavras cada):
-  1. (sem ele, drone descendo + speed ramp até a trinca; casa simples rebocada e pintada, janela de aço com grade, trinca fina zigue-zague saindo EXATAMENTE do canto do caixilho a ~45°, de baixo desce, de cima sobe) "Aquela trinca torta saindo do canto da janela não é culpa do reboco. Ela vem de dentro da parede."
-  2. (sem ele, rack focus; parede de tijolo em obra, reboco descascado, tijolos encostados direto no caixilho, sem viga) "Quando o pedreiro sobe a parede e encaixa a janela direto no tijolo, o peso fica todo concentrado no canto."
-  3. (ELE, órbita e a câmera sai pro canto do vão) "O peso de cima empurra, o canto é o ponto mais fraco, e a parede racha na diagonal."
-  4. (sem ele, câmera desliza de cima pra baixo; armador colocando viga de concreto com ferro em cima do vão e outra embaixo, passando dos dois lados) "O certo é uma viga de concreto com ferro em cima da janela, a verga, e outra embaixo, a contraverga."
-  5. (ELE, aerial pullback) "Ela passa uns trinta centímetros de cada lado. E aí, na sua casa tem trinca no canto da janela?"
+- 2026-12-12 · flow-08 · Verga e contraverga (DO ZERO) · **5 de 5 clipes GERADOS** no Flow, projeto "dez. 12 - 14:15" (https://flow.google.com/project/543e3c87-11ab-4fa1-80dc-e1188f2ea87d) · créditos do dia gastos (50) · conferidos por quadros (canvas): todos ok (camisa terracota, colete, capacete, óculos, botina; c1 trinca saindo do canto da janela; c2 tijolo colado no caixilho; c4 armador com verga em cima e contraverga embaixo) · FALTA: baixar (os 5 downloads 720p ficaram esperando a janela "Salvar" no PC, nada chegou na Downloads), montar, capa, legenda, estoque · NÃO gerar de novo: só baixar desse projeto. Ordem dos cards no projeto (mais novo primeiro): c5 "Man ... window", c3 "Man inspecting construction", c4 "Worker building concrete...", c2 "Bricks surrounding steel...", c1 "Drone approaching wall..." · camisa: terracota, camisa de trabalho manga longa (sarja, dois bolsos) · Raphael só no 3 e no 5
+  1. "Aquela trinca torta saindo do canto da janela não é culpa do reboco. Ela vem de dentro da parede."
+  2. "Quando o pedreiro sobe a parede e encaixa a janela direto no tijolo, o peso fica todo concentrado no canto."
+  3. "O peso de cima empurra, o canto é o ponto mais fraco, e a parede racha na diagonal."
+  4. "O certo é uma viga de concreto com ferro em cima da janela, a verga, e outra embaixo, a contraverga."
+  5. "Ela passa uns trinta centímetros de cada lado. E aí, na sua casa tem trinca no canto da janela?"
   · tela final #q: "Sua casa tem trinca<br><em>no canto da janela?</em>"
 
 ## Feitos
