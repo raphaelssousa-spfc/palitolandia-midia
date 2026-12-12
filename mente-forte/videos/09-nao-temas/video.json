@@ -1,0 +1,125 @@
+{
+ "num": 9,
+ "titulo": "Não temas",
+ "estilo": "E",
+ "frases": [
+  "O medo está tirando o seu sono?",
+  "Medo do amanhã e de não dar conta.",
+  "Você sorri pra todo mundo.",
+  "Mas por dentro está tremendo.",
+  "Então escuta o que Deus diz.",
+  "Não temas, porque eu sou contigo.",
+  "Eu te fortaleço, e te ajudo.",
+  "Isaías 41, versículo 10.",
+  "Ele não disse que seria fácil.",
+  "Disse que você não ia sozinho.",
+  "Comenta amém e manda pra quem está com medo.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": [
+  "medo",
+  "amanhã",
+  "sorri",
+  "tremendo",
+  "deus",
+  "temas",
+  "fortaleço",
+  "isaías",
+  "fácil",
+  "sozinho",
+  "amém",
+  "forte",
+  "ajudo"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_sono.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_amanha.jpg",
+   "frases": [
+    1
+   ]
+  },
+  {
+   "arquivo": "3_sorriso.jpg",
+   "frases": [
+    2,
+    3
+   ]
+  },
+  {
+   "arquivo": "4_biblia.jpg",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "5_montanha.jpg",
+   "frases": [
+    5,
+    6
+   ]
+  },
+  {
+   "arquivo": "6_oracao.jpg",
+   "frases": [
+    7
+   ]
+  },
+  {
+   "arquivo": "7_tempestade.jpg",
+   "frases": [
+    8
+   ]
+  },
+  {
+   "arquivo": "8_caminho.jpg",
+   "frases": [
+    9
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "medo"
+  },
+  {
+   "palavra": "amanhã"
+  },
+  {
+   "palavra": "sorri"
+  },
+  {
+   "palavra": "tremendo"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "temas"
+  },
+  {
+   "palavra": "fortaleço"
+  },
+  {
+   "palavra": "Isaías"
+  },
+  {
+   "palavra": "fácil"
+  },
+  {
+   "palavra": "sozinho"
+  },
+  {
+   "palavra": "amém"
+  },
+  {
+   "palavra": "forte"
+  }
+ ]
+}
