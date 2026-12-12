@@ -4,16 +4,10 @@
 Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círculos, selos). Leve sombra escura de baixo pra cima. Texto à esquerda, no MEIO da imagem (entre y≈1000 e y≈1520 de 1920, pra não cortar na grade 3:4): palavra-chave do tema em amarelo #f2c14e, MAIÚSCULA, GRANDE (58px, bold) + UMA pergunta curta em branco (Inter Display 800, ~104px, máx. 2 linhas) + @eng.raphaelserra pequeno. Nada mais. Modelo: eng/flow-reels/capa-padrao.html (render 1080x1920 com Playwright). Exemplo: eng/videos/flow-07-ferro-espera-capa-v2.jpg.
 
 ## Prontos, não postados
-(nenhum)
+- 2026-12-12 · flow-08 · Verga e contraverga (trinca no canto da janela, feito do zero) · original eng/videos/flow-08-verga-contraverga.mp4 · -bf eng/videos/flow-08-verga-contraverga-bf.mp4 · capa eng/videos/flow-08-verga-contraverga-capa.jpg (padrão minimalista: quadro do c1, "TRINCA NA JANELA / Por que racha no canto da janela?") · thumbnailOffset 43793 · camisa terracota, camisa de trabalho manga longa · Raphael só no c3 e c5 · legenda: "Essa trinca no canto da janela não aparece por acaso. Ela tá avisando que faltou uma coisa dentro da parede 👀\nNa sua casa ela é A) fininha, só no reboco ou B) volta mesmo depois de pintar?\nComenta aqui 👇\n#trinca #reforma #construcaocivil #engenhariacivil #obra"
 
 ## Pela metade (terminar primeiro)
-- 2026-12-12 · flow-08 · Verga e contraverga (DO ZERO) · **5 de 5 clipes GERADOS** no Flow, projeto "dez. 12 - 14:15" (https://flow.google.com/project/543e3c87-11ab-4fa1-80dc-e1188f2ea87d) · créditos do dia gastos (50) · conferidos por quadros (canvas): todos ok (camisa terracota, colete, capacete, óculos, botina; c1 trinca saindo do canto da janela; c2 tijolo colado no caixilho; c4 armador com verga em cima e contraverga embaixo) · FALTA: baixar (os 5 downloads 720p ficaram esperando a janela "Salvar" no PC, nada chegou na Downloads), montar, capa, legenda, estoque · NÃO gerar de novo: só baixar desse projeto. Ordem dos cards no projeto (mais novo primeiro): c5 "Man ... window", c3 "Man inspecting construction", c4 "Worker building concrete...", c2 "Bricks surrounding steel...", c1 "Drone approaching wall..." · camisa: terracota, camisa de trabalho manga longa (sarja, dois bolsos) · Raphael só no 3 e no 5
-  1. "Aquela trinca torta saindo do canto da janela não é culpa do reboco. Ela vem de dentro da parede."
-  2. "Quando o pedreiro sobe a parede e encaixa a janela direto no tijolo, o peso fica todo concentrado no canto."
-  3. "O peso de cima empurra, o canto é o ponto mais fraco, e a parede racha na diagonal."
-  4. "O certo é uma viga de concreto com ferro em cima da janela, a verga, e outra embaixo, a contraverga."
-  5. "Ela passa uns trinta centímetros de cada lado. E aí, na sua casa tem trinca no canto da janela?"
-  · tela final #q: "Sua casa tem trinca<br><em>no canto da janela?</em>"
+(nenhum)
 
 ## Feitos
 - 2026-12-11 · flow-07 · MUNDO DA OBRA: ferro saindo da laje (ferro de espera) · camisa branca social manga curta · Buffer post_id 6b1c5aeb8f298016c65eadbe · postado (Instagram 11/12, pelo Buffer) · legenda: "Não é obra largada nem descuido. Esse ferro em cima da casa tá esperando uma coisa 👀" (A obra parada / B pro andar de cima)
@@ -25,7 +19,6 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 - 2026-12-05 · flow-05 · SÉRIE Do mato ao asfalto Ep. 1 — Topógrafo (estação total, prisma, estacas) · camisa polo azul-claro manga curta · editado com HyperFrames (palavra girando 360° frente/atrás e parando atrás, legenda palavra por palavra, cards animados: série 1/10, régua 1 mm, laser vai e volta, estaca centro+altura, próximo Ep. 2) · projeto em eng/flow-reels/hyperframes-ep1 · media_id 18045281372841668 · postado (Instagram 05/12, aprovado pelo dono) · legenda: "Ep. 1 · Do mato ao asfalto 🛣️ Toda rodovia começa num lugar onde ainda não tem nada. E quem chega primeiro não é máquina." (A câmera filmando / B medindo o terreno) · comentário: "Você já trabalhou com topografia ou conhece alguém que trabalha? Marca ele aqui 👇"
 
 ## Fila (do mais forte pro mais fraco; o dono pode trocar a ordem)
-PRIMEIRO DA FILA (pedido do dono 11/12): **Verga e contraverga — DO ZERO.** Fazer como se fosse a primeira vez: NÃO reaproveitar nada do flow-06 (nem clipes, nem roteiro, nem falas, nem capa, nem legenda, nem prompts). Pensar gancho, roteiro, cenas e capa novos. Padrão de capricho = flow-07 (ferro de espera), que o dono aprovou: gancho com o problema na tela no 1º segundo, cada clipe mostrando exatamente o que a fala diz, Raphael só em 2 clipes, capa com o quadro mais forte + pergunta grande em 2 linhas (branco/amarelo) + @eng.raphaelserra, legenda nova. Salvar como flow-08-<slug>. Depois disso, segue a série abaixo.
 SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia, do mato até pronta, mostrando o trabalho de cada um. Um episódio por execução, na ordem. Cada episódio tem gancho próprio e funciona sozinho; "Ep. N" só na capa/legenda. Dizer "limpeza do terreno" (nunca "desmatamento") e citar licença ambiental.
 1. Ep. 2 — Limpeza do terreno: trator de esteira tira mato e raiz (com licença ambiental)
 2. Ep. 3 — Corte e aterro: escavadeira, caminhão, morro vira plano
@@ -38,5 +31,5 @@ SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia,
 9. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
 
 ## Camisas já usadas
-cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta
+cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa
 Regra do dono (04/12): variar bem o TIPO e a cor — polo, social manga curta, social manga longa, camisa de trabalho. Nunca repetir cor+tipo.
