@@ -298,20 +298,27 @@
     },
     {
       "id": "pavimentacao-17-primeira-chuva",
-      "status": "pendente",
+      "status": "postado",
       "video": "videos/pavimentacao-17-primeira-chuva.mp4",
       "capa": "videos/pavimentacao-17-primeira-chuva-capa.jpg",
       "legenda": "Por que a pista escorrega mais justo na PRIMEIRA chuva? 🌧️🚗\nNão é só a água. Tem uma coisa que fica dias esperando na pista.\nVocê já sentiu o carro deslizar: sim ou não? 👇\n\n#engenhariacivil #pavimentacao #asfalto #estrada #chuva #transito #direcaodefensiva #engenharia",
-      "comentario": "Já sentiu o carro DESLIZAR na chuva? SIM ou NÃO? Responde aqui 👇"
+      "comentario": "Já sentiu o carro DESLIZAR na chuva? SIM ou NÃO? Responde aqui 👇",
+      "postado_em": "2026-12-08T19:47:09-03:00",
+      "buffer_instagram_id": "6b188836a6dec79cd8a3e8c5",
+      "tiktok_post_id": "6b18884657f83756beee3d65",
+      "obs": "marcado em 12/12: ja tinha saido no IG (08/12 e 10/12) e TikTok (08/12); nao repostado"
     },
     {
       "id": "obra-01-betoneira",
-      "status": "pendente",
+      "status": "postado",
       "tipo": "obra",
       "video": "videos/obra-01-betoneira.mp4",
       "capa": "videos/obra-01-betoneira-capa.jpg",
       "legenda": "Por que o caminhão betoneira NUNCA para de girar? 🚛🌀\nTem um motivo, e tem um truque escondido lá dentro.\nVocê achava que era pra MISTURAR ou pra NÃO ENDURECER? 👇\n\n#engenhariacivil #obra #construcao #betoneira #concreto #maquinaspesadas #engenharia",
-      "comentario": "Você achava que era pra MISTURAR ou pra NÃO ENDURECER? A ou B? Responde aqui 👇"
+      "comentario": "Você achava que era pra MISTURAR ou pra NÃO ENDURECER? A ou B? Responde aqui 👇",
+      "postado_em": "2026-12-12T21:13:37-03:00",
+      "buffer_instagram_id": "6b1de2f9576400542847e6fb",
+      "tiktok_post_id": "6b1de30d74fb13340920473c"
     }
   ],
   "frequencia": "todos os dias, 2 postagens"
