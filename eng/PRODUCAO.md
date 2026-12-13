@@ -18,6 +18,7 @@ ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engen
 - 25–35 s.
 - COMPARTILHAR: pedido de envio específico do tema ("Manda pra quem tá com essa trinca em casa"). Nunca genérico.
 - COMENTÁRIO: pergunta A ou B curta ligada ao tema, na fala final, legenda e campo comentario. Nunca "Comenta aqui 👇" sozinho.
+- Casa: molde creme mais novo = `src/Piso.tsx` (piso em corte, câmera `Cam`, tela final com Seguir; id casa-NN-slug).
 - Fila: produzir só se houver menos de 2 itens "pendente". Postagem: 4 Reels/semana (19:40 dom, ter, qui; 21:10 sáb), mesmo vídeo no TikTok.
 
 ## FORMATO NOVO (16/11) — vale mais que o resto deste manual onde conflitar
