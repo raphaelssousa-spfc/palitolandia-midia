@@ -103,7 +103,7 @@ def steps_slide(s, n, total):
     d = ImageDraw.Draw(im)
     fT = font(ANTON, 110)
     y = text_block(d, [s["title"].upper()], fT, 60, 110, fill=WHITE)
-    d.rectangle([60, y + 10, 220, y + 22], fill=ORANGE)
+    d.rectangle([60, y + 42, 220, y + 54], fill=ORANGE)
     y += 90
     fN = font(ANTON, 120); fH = font(POP_B, 48); fD = font(POP_M, 34)
     for i, (h, desc) in enumerate(s["steps"], 1):
