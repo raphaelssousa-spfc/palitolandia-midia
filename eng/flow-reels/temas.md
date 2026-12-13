@@ -4,12 +4,13 @@
 Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círculos, selos). Leve sombra escura de baixo pra cima. Texto à esquerda, no MEIO da imagem (entre y≈1000 e y≈1520 de 1920, pra não cortar na grade 3:4): palavra-chave do tema em amarelo #f2c14e, MAIÚSCULA, GRANDE (58px, bold) + UMA pergunta curta em branco (Inter Display 800, ~104px, máx. 2 linhas) + @eng.raphaelserra pequeno. Nada mais. Modelo: eng/flow-reels/capa-padrao.html (render 1080x1920 com Playwright). Exemplo: eng/videos/flow-07-ferro-espera-capa-v2.jpg.
 
 ## Prontos, não postados
-- 2026-12-12 · flow-08 · Verga e contraverga (trinca no canto da janela, feito do zero) · original eng/videos/flow-08-verga-contraverga.mp4 · -bf eng/videos/flow-08-verga-contraverga-bf.mp4 · capa eng/videos/flow-08-verga-contraverga-capa.jpg (padrão minimalista: quadro do c1, "TRINCA NA JANELA / Por que racha no canto da janela?") · thumbnailOffset 43793 · camisa terracota, camisa de trabalho manga longa · Raphael só no c3 e c5 · legenda: "Essa trinca no canto da janela não aparece por acaso. Ela tá avisando que faltou uma coisa dentro da parede 👀\nNa sua casa ela é A) fininha, só no reboco ou B) volta mesmo depois de pintar?\nComenta aqui 👇\n#trinca #reforma #construcaocivil #engenhariacivil #obra"
+(nenhum)
 
 ## Pela metade (terminar primeiro)
 (nenhum)
 
 ## Feitos
+- 2026-12-12 · flow-08 · verga e contraverga (trinca no canto da janela) · REPROVADO pelo dono (12/12, "ficou ruim igual os outros") · NÃO postar. Tema trinca de janela / verga ENCERRADO de vez: não fazer de novo, nem com outro jeito. Próximo: seguir a Fila (Ep. 2).
 - 2026-12-11 · flow-07 · MUNDO DA OBRA: ferro saindo da laje (ferro de espera) · camisa branca social manga curta · Buffer post_id 6b1c5aeb8f298016c65eadbe · postado (Instagram 11/12, pelo Buffer) · legenda: "Não é obra largada nem descuido. Esse ferro em cima da casa tá esperando uma coisa 👀" (A obra parada / B pro andar de cima)
 - 2026-12-10 · flow-06 · trinca no canto da janela · REPROVADO pelo dono de novo (10/12, "não gostei") · NÃO postar, tema encerrado.
 - 2026-11-23 · flow-01 · Camadas da estrada (subleito, sub-base/base, imprimação, asfalto, rolo) · camisa cáqui · postado (Instagram 23/11 19:40, pela conversa) · legenda: "Você pisa nele todo dia… mas sabe o que tem embaixo?"
