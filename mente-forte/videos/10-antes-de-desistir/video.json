@@ -1,0 +1,130 @@
+{
+ "num": 10,
+ "titulo": "Antes de desistir",
+ "estilo": "I",
+ "frases": [
+  "Antes de desistir, escuta isso.",
+  "Você está cansado de lutar por isso.",
+  "E parece que nada muda.",
+  "Mas olha o que já ficou para trás.",
+  "Você venceu todo dia difícil até hoje.",
+  "E Deus estava lá em cada um.",
+  "Não nos cansemos de fazer o bem.",
+  "A seu tempo ceifaremos.",
+  "Gálatas 6, versículo 9.",
+  "Hoje, só dá mais um passo.",
+  "Comenta eu não desisto e manda pra quem está cansado.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": [
+  "desistir",
+  "cansado",
+  "nada",
+  "trás",
+  "venceu",
+  "deus",
+  "cansemos",
+  "ceifaremos",
+  "gálatas",
+  "passo",
+  "desisto",
+  "forte",
+  "mente",
+  "olha",
+  "tempo",
+  "hoje",
+  "ceifaremos",
+  "passo"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_desistir.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_cansado.jpg",
+   "frases": [
+    1,
+    2
+   ]
+  },
+  {
+   "arquivo": "3_olha.jpg",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "4_venceu.jpg",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "5_deus.jpg",
+   "frases": [
+    5
+   ]
+  },
+  {
+   "arquivo": "6_biblia.jpg",
+   "frases": [
+    6
+   ]
+  },
+  {
+   "arquivo": "7_colheita.jpg",
+   "frases": [
+    7,
+    8
+   ]
+  },
+  {
+   "arquivo": "8_passo.jpg",
+   "frases": [
+    9
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "desistir"
+  },
+  {
+   "palavra": "cansado"
+  },
+  {
+   "palavra": "nada"
+  },
+  {
+   "palavra": "olha"
+  },
+  {
+   "palavra": "venceu"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "cansemos"
+  },
+  {
+   "palavra": "tempo"
+  },
+  {
+   "palavra": "Gálatas"
+  },
+  {
+   "palavra": "Hoje"
+  },
+  {
+   "palavra": "desisto"
+  },
+  {
+   "palavra": "forte"
+  }
+ ]
+}
