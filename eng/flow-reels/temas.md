@@ -4,7 +4,7 @@
 Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círculos, selos). Leve sombra escura de baixo pra cima. Texto à esquerda, no MEIO da imagem (entre y≈1000 e y≈1520 de 1920, pra não cortar na grade 3:4): palavra-chave do tema em amarelo #f2c14e, MAIÚSCULA, GRANDE (58px, bold) + UMA pergunta curta em branco (Inter Display 800, ~104px, máx. 2 linhas) + @eng.raphaelserra pequeno. Nada mais. Modelo: eng/flow-reels/capa-padrao.html (render 1080x1920 com Playwright). Exemplo: eng/videos/flow-07-ferro-espera-capa-v2.jpg.
 
 ## Prontos, não postados
-(nenhum)
+- 2026-12-13 · flow-09 · SÉRIE Do mato ao asfalto Ep. 2 — Limpeza do terreno (licença ambiental, faixa do topógrafo, trator de esteira tira raiz e terra preta, terra boa guardada pros barrancos) · original eng/videos/flow-09-ep2-limpeza-terreno.mp4 · com capa: eng/videos/flow-09-ep2-limpeza-terreno-bf.mp4 · capa eng/videos/flow-09-ep2-limpeza-terreno-capa.jpg (padrão minimalista; quadro cru: flow-09-ep2-limpeza-terreno-quadro.jpg) · thumbnailOffset 43793 · camisa azul-petróleo de trabalho manga longa (no vídeo saiu bem escura, puxando pro marinho) · Raphael só nos clipes 3 e 5 · legenda: "Antes de qualquer estrada, o trator passa raspando o chão. E não é só pra tirar o mato 👀 Ep. 2 · Do mato ao asfalto 🛣️ Por que você acha que tiram essa terra preta? A) atrapalha a máquina B) apodrece embaixo do asfalto. Comenta aqui 👇 #engenhariacivil #pavimentacao #terraplenagem #rodovia #obra"
 
 ## Pela metade (terminar primeiro)
 (nenhum)
@@ -21,16 +21,15 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 
 ## Fila (do mais forte pro mais fraco; o dono pode trocar a ordem)
 SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia, do mato até pronta, mostrando o trabalho de cada um. Um episódio por execução, na ordem. Cada episódio tem gancho próprio e funciona sozinho; "Ep. N" só na capa/legenda. Dizer "limpeza do terreno" (nunca "desmatamento") e citar licença ambiental.
-1. Ep. 2 — Limpeza do terreno: trator de esteira tira mato e raiz (com licença ambiental)
-2. Ep. 3 — Corte e aterro: escavadeira, caminhão, morro vira plano
-3. Ep. 4 — Compactação: rolo pé-de-carneiro, teste de densidade
-4. Ep. 5 — Drenagem: bueiro e galeria antes do asfalto
-5. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
-6. Ep. 7 — Imprimação: caminhão espargidor, a cola
-7. Ep. 8 — Asfalto: vibroacabadora e rolos
-8. Ep. 9 — Sinalização: faixa, tacha, placa
-9. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
+1. Ep. 3 — Corte e aterro: escavadeira, caminhão, morro vira plano
+2. Ep. 4 — Compactação: rolo pé-de-carneiro, teste de densidade
+3. Ep. 5 — Drenagem: bueiro e galeria antes do asfalto
+4. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
+5. Ep. 7 — Imprimação: caminhão espargidor, a cola
+6. Ep. 8 — Asfalto: vibroacabadora e rolos
+7. Ep. 9 — Sinalização: faixa, tacha, placa
+8. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
 
 ## Camisas já usadas
-cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa
+cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa, azul-petróleo camisa de trabalho manga longa
 Regra do dono (04/12): variar bem o TIPO e a cor — polo, social manga curta, social manga longa, camisa de trabalho. Nunca repetir cor+tipo.
