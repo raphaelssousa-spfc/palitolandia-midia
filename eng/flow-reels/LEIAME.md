@@ -40,6 +40,8 @@ Análise dos números: nos Reels realistas 53–57% pulavam nos 3 primeiros segu
 - Fotos de referência: ref/rosto.jpg (rosto), ref/capacete.jpg (capacete/óculos, braços cruzados), ref/corpo.jpg (corpo inteiro). Suba as 3 e anexe as 3.
 - Cada clipe leva ~2 min. Dá pra mandar vários seguidos (anexar a referência de novo em cada um).
 - Baixar: abra o clipe → ⋮ → Baixar mídia → **720p**. Abre janela "salvar" no PC: o dono salva em `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\CANAL DARK\ENGENHARIA CIVIL\Eng.RaphaelSerra\VIDEO N` (uma pasta VIDEO + próximo número por vídeo/dia). Peça acesso a essa pasta (device_request_folder_access) e pegue de lá com device_stage_files. Sem ninguém no PC, o arquivo fica só como .tmp na Downloads e some.
+- Flow aceita só 2 clipes gerando ao mesmo tempo: o 3º envio some sem aviso. Espere um terminar antes de mandar o próximo (14/12).
+- Download (14/12): botão direito no card → Fazer o download → 720p cai direto na Downloads do PC com nome em inglês (.mp4); pegue com device_stage_files.
 - Sempre **x1** (uma versão por clipe) — pedido do dono.
 - Conta nova do Flow pede "Direitos de uso desta imagem" → só o dono pode clicar Concordo.
 - Tela final: pergunta longa encavala no "Comenta aqui". Se a 2ª linha passar de ~17 letras, no index.html do endcard use `#q` com left:60px; width:960px; font-size:78px.
