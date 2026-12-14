@@ -1,0 +1,128 @@
+<template>
+<style>
+@font-face{font-family:'Anton';src:url('assets/fonts/Anton-Regular.ttf');}
+@font-face{font-family:'Fira Sans Black';src:url('assets/fonts/FiraSans-Black.ttf');}
+#root{position:absolute;inset:0;}
+.fg{position:absolute;left:120px;width:840px;top:230px;}
+.card{position:relative;background:rgba(15,16,22,.84);border-radius:30px;padding:30px 36px 30px 50px;box-shadow:0 18px 50px rgba(0,0,0,.45);overflow:hidden;}
+.bar{position:absolute;left:0;top:0;bottom:0;width:14px;background:#FFC81E;}
+.lbl{font-family:'Fira Sans Black';color:#fff;font-size:44px;line-height:1.1;text-transform:uppercase;}
+.lbl em{font-style:normal;color:#FFC81E;}
+.small{font-family:'Fira Sans Black';color:#cfcfcf;font-size:30px;letter-spacing:2px;text-transform:uppercase;}
+.chip{display:inline-block;font-family:'Anton';font-size:64px;color:#111;background:#FFC81E;border-radius:16px;padding:4px 22px;margin-right:22px;vertical-align:middle;}
+.segs{display:flex;gap:10px;margin-top:22px;}
+.seg{flex:1;height:16px;border-radius:8px;background:rgba(255,255,255,.18);overflow:hidden;}
+.seg i{display:block;height:100%;width:100%;background:#FFC81E;transform-origin:0 50%;}
+.row{display:flex;align-items:center;gap:26px;}
+svg{display:block;}
+</style>
+<div id="root" data-composition-id="figuras" data-width="1080" data-height="1920">
+
+  <!-- 1. Série -->
+  <div id="fg-ep" class="clip fg" data-start="0.3" data-duration="3.0" data-track-index="0">
+    <div id="fg-ep-card" class="card"><div class="bar"></div>
+      <div class="row"><span class="chip">EP. 3</span><span class="lbl">DO MATO<br><em>AO ASFALTO</em></span></div>
+      <div class="segs"><div class="seg"><i></i></div><div class="seg"><i></i></div><div class="seg"><i id="fg-ep-s3"></i></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div>
+    </div>
+  </div>
+
+  <!-- 2. Corte: terra do morro vai pro vale -->
+  <div id="fg-ct" class="clip fg" data-start="9.0" data-duration="4.0" data-track-index="0">
+    <div id="fg-ct-card" class="card"><div class="bar"></div>
+      <div class="lbl"><em>Corte</em> → <em>Aterro</em></div><div class="small" style="margin-top:4px">a terra do morro enche o vale</div>
+      <svg width="760" height="200" viewBox="0 0 760 200" style="margin-top:10px">
+        <path d="M0 180 L0 120 Q60 20 170 20 Q280 20 330 120 L330 180 Z" fill="#b5532a" opacity=".35"/>
+        <path id="fg-ct-hill" d="M0 180 L0 120 Q60 20 170 20 Q280 20 330 120 L330 180 Z" fill="#c8642f"/>
+        <path d="M430 180 L430 120 Q520 180 600 180 Q680 180 760 120 L760 180 Z" fill="#c8642f"/>
+        <rect id="fg-ct-fill" x="430" y="120" width="330" height="60" fill="#c8642f" opacity=".95"/>
+        <line x1="0" y1="120" x2="760" y2="120" stroke="#FFC81E" stroke-width="5" stroke-dasharray="16 12"/>
+        <path id="fg-ct-arrow" d="M200 60 Q380 -10 560 90" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="460" stroke-dashoffset="460"/>
+        <path id="fg-ct-head" d="M538 70 L566 98 L528 102" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="10" y="112" fill="#FFC81E" font-family="Fira Sans Black" font-size="22">NÍVEL DA ESTRADA</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 3. Camadas de 30 cm -->
+  <div id="fg-cm" class="clip fg" data-start="18.8" data-duration="3.4" data-track-index="0">
+    <div id="fg-cm-card" class="card"><div class="bar"></div>
+      <div class="row">
+        <svg width="300" height="230" viewBox="0 0 300 230">
+          <rect id="fg-l1" x="10" y="180" width="280" height="44" rx="6" fill="#a9481f"/>
+          <rect id="fg-l2" x="10" y="132" width="280" height="44" rx="6" fill="#b9552a"/>
+          <rect id="fg-l3" x="10" y="84" width="280" height="44" rx="6" fill="#c8642f"/>
+          <rect id="fg-l4" x="10" y="36" width="280" height="44" rx="6" fill="#d97a3e"/>
+        </svg>
+        <div><div class="small">Aterro em camadas</div><div style="font-family:Anton;font-size:120px;color:#FFC81E;line-height:1">30 cm</div><div class="lbl">cada uma</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Molha + compacta -->
+  <div id="fg-rl" class="clip fg" data-start="25.6" data-duration="4.4" data-track-index="0">
+    <div id="fg-rl-card" class="card"><div class="bar"></div>
+      <div class="lbl">Molha <em>+</em> compacta</div><div class="small" style="margin-top:4px">camada por camada</div>
+      <svg width="760" height="170" viewBox="0 0 760 170" style="margin-top:10px">
+        <rect x="0" y="120" width="760" height="40" fill="#c8642f"/>
+        <rect id="fg-rl-loose" x="0" y="96" width="760" height="24" fill="#d97a3e" opacity=".8"/>
+        <g id="fg-rl-drops" fill="#7fd0ff"><circle cx="120" cy="60" r="7"/><circle cx="170" cy="40" r="7"/><circle cx="220" cy="66" r="7"/><circle cx="270" cy="44" r="7"/></g>
+        <g id="fg-rl-roller"><circle cx="0" cy="80" r="40" fill="#FFC81E" stroke="#111" stroke-width="6"/><g stroke="#111" stroke-width="6"><line x1="-40" y1="80" x2="40" y2="80"/><line x1="0" y1="40" x2="0" y2="120"/></g></g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 5. Conta: corte = aterro -->
+  <div id="fg-bl" class="clip fg" data-start="34.6" data-duration="3.1" data-track-index="0">
+    <div id="fg-bl-card" class="card"><div class="bar"></div>
+      <div class="small">A conta do engenheiro</div>
+      <div class="row" style="margin-top:8px;justify-content:center">
+        <span class="chip">CORTE</span><span id="fg-bl-eq" style="font-family:Anton;font-size:96px;color:#fff">=</span><span class="chip" style="margin:0 0 0 22px">ATERRO</span>
+      </div>
+      <div class="lbl" style="text-align:center;margin-top:10px">Sobra <em>ou</em> falta?</div>
+    </div>
+  </div>
+
+  <!-- 6. Próximo -->
+  <div id="fg-nx" class="clip fg" data-start="37.8" data-duration="2.2" data-track-index="0">
+    <div id="fg-nx-card" class="card"><div class="bar"></div>
+      <div class="small">Próximo episódio</div>
+      <div class="row" style="margin-top:8px"><span class="chip">EP. 4</span><span class="lbl">Compactação<br><em>e teste</em></span></div>
+      <div class="segs"><div class="seg"><i></i></div><div class="seg"><i></i></div><div class="seg"><i></i></div><div class="seg"><i id="fg-nx-s4"></i></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div>
+    </div>
+  </div>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+function card(id, s, e) {
+  tl.fromTo(id, { opacity: 0, x: 140, rotation: 3 }, { opacity: 1, x: 0, rotation: 0, duration: 0.45, ease: "back.out(1.6)" }, s);
+  tl.to(id, { opacity: 0, x: -120, duration: 0.3, ease: "power2.in" }, e - 0.32);
+}
+card("#fg-ep-card", 0.3, 3.3);
+tl.fromTo("#fg-ep-s3", { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power2.inOut" }, 0.9);
+
+card("#fg-ct-card", 9.0, 13.0);
+tl.fromTo("#fg-ct-hill", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.4, duration: 1.4, ease: "power2.inOut" }, 9.6);
+tl.to("#fg-ct-arrow", { strokeDashoffset: 0, duration: 0.8, ease: "power1.inOut" }, 9.7);
+tl.fromTo("#fg-ct-head", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 10.45);
+tl.fromTo("#fg-ct-fill", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.2, ease: "power2.out" }, 10.4);
+
+card("#fg-cm-card", 18.8, 22.2);
+tl.fromTo(["#fg-l1","#fg-l2","#fg-l3","#fg-l4"], { y: -240, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.35, ease: "bounce.out" }, 19.2);
+
+card("#fg-rl-card", 25.6, 30.0);
+tl.fromTo("#fg-rl-drops circle", { y: -30, opacity: 0 }, { y: 50, opacity: 1, duration: 0.5, stagger: 0.12, ease: "power1.in" }, 26.0);
+tl.to("#fg-rl-drops", { opacity: 0, duration: 0.2 }, 26.9);
+tl.fromTo("#fg-rl-roller", { x: 0 }, { x: 760, duration: 2.2, ease: "none" }, 27.0);
+tl.fromTo("#fg-rl-roller", { rotation: 0, transformOrigin: "0px 80px" }, { rotation: 720, duration: 2.2, ease: "none" }, 27.0);
+tl.fromTo("#fg-rl-loose", { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0, duration: 2.2, ease: "none" }, 27.0);
+
+card("#fg-bl-card", 34.6, 37.7);
+tl.fromTo("#fg-bl-eq", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.5)" }, 35.2);
+
+card("#fg-nx-card", 37.8, 40.0);
+tl.fromTo("#fg-nx-s4", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power2.inOut" }, 38.3);
+
+window.__timelines["figuras"] = tl;
+</script>
+</template>
