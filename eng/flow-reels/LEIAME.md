@@ -31,6 +31,7 @@ Análise dos números: nos Reels realistas 53–57% pulavam nos 3 primeiros segu
 - Som das máquinas baixo por baixo da voz. Sem música, sem texto na tela (a legenda é nossa).
 - Tema que **prende e que a pessoa se identifica** (coisa que ela vê na rua/casa). Gancho forte no clipe 1.
 - Mostrar o equipamento de verdade como ele trabalha (ex.: caminhão espargidor na velocidade normal, barra com bicos em leque).
+- **Compactação: falar sempre "compacta/compactada", NUNCA "aperta/apertada"** (dono 14/12). E no prompt da fala: "He says this line exactly once, no repetition" (clipe saiu com fala repetida).
 - **Evitar palavras que a IA pronuncia mal** ("enquanto" saiu "encanto"; "boiam"). Na dúvida, reescreva a frase.
 - Última fala = pergunta pra comentar ligada ao tema. Nada de palavra sensível ("morte" etc.).
 
