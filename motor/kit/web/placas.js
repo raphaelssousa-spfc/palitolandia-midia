@@ -778,3 +778,80 @@ export const medo = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; 
   g.fillStyle = '#7fd0ff'; g.strokeStyle = K; g.lineWidth = 4; for (const [dx, dy, k] of [[-80, 470, 0], [80, 460, 1.3]]) { const yy = dy + ((t * 0.8 + k) % 1) * 30; g.beginPath(); g.moveTo(300 + dx, yy - 16); g.quadraticCurveTo(300 + dx + 12, yy + 4, 300 + dx, yy + 8); g.quadraticCurveTo(300 + dx - 12, yy + 4, 300 + dx, yy - 16); g.fill(); g.stroke(); }
   g.lineWidth = 6; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(300 + sh + sx * 170, 480); g.lineTo(300 + sh + sx * 190, 455); g.moveTo(300 + sh + sx * 170, 540); g.lineTo(300 + sh + sx * 195, 540); g.stroke(); }
   g.restore(); g.lineWidth = 12; g.strokeStyle = K; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); g.restore(); };
+// ---- Verdade ou Mito #5 (meme 67 x Copa, buscas do Google 2026) — projeto motor/meme67 ----
+// palito fazendo o gesto do "6 7" (mãos de palma pra cima, sobe e desce); kind: 'vovo' | 'kid' | 'man'; ph = fase; nums = mostra 6 e 7
+export const fig67 = (g, x, y, s = 1, ph = 0, kind = 'man', nums = true) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = K; g.lineWidth = 12;
+  const col = kind === 'vovo' ? '#b57be0' : kind === 'kid' ? '#2f6fb2' : '#1f9d55';
+  g.beginPath(); g.moveTo(-34, 0); g.lineTo(-14, -120); g.moveTo(34, 0); g.lineTo(14, -120); g.stroke();
+  g.fillStyle = col; g.beginPath(); if (kind === 'vovo') { g.moveTo(-62, -70); g.lineTo(62, -70); g.lineTo(34, -235); g.lineTo(-34, -235); } else g.roundRect(-40, -240, 80, 135, 24); g.closePath(); g.fill(); g.stroke();
+  if (kind === 'man') { g.fillStyle = '#d8322f'; g.lineWidth = 6; g.beginPath(); g.moveTo(0, -232); g.lineTo(12, -200); g.lineTo(0, -150); g.lineTo(-12, -200); g.closePath(); g.fill(); g.stroke(); g.lineWidth = 12; }
+  const sn = Math.sin(ph), yl = -200 - 48 * sn, yr = -200 + 48 * sn;
+  for (const [sx, yh] of [[-1, yl], [1, yr]]) { g.beginPath(); g.moveTo(sx * 34, -222); g.lineTo(sx * 92, -170 + (yh + 200) * 0.4); g.lineTo(sx * 128, yh); g.stroke();
+    g.fillStyle = '#ffe0c0'; g.beginPath(); g.ellipse(sx * 132, yh - 4, 26, 11, 0, 0, 7); g.fill(); g.stroke(); }
+  g.fillStyle = '#ffe0c0'; g.beginPath(); g.arc(0, -300, 56, 0, 7); g.fill(); g.stroke();
+  if (kind === 'vovo') { g.fillStyle = '#e8e8f0'; g.beginPath(); g.arc(0, -372, 26, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.arc(0, -305, 58, Math.PI * 1.05, Math.PI * 1.95); g.lineWidth = 16; g.strokeStyle = '#e8e8f0'; g.stroke(); g.strokeStyle = K; g.lineWidth = 12; }
+  if (kind === 'kid') { g.fillStyle = '#d8322f'; g.beginPath(); g.arc(0, -318, 56, Math.PI, 0); g.closePath(); g.fill(); g.stroke(); g.beginPath(); g.moveTo(40, -322); g.lineTo(100, -318); g.stroke(); }
+  g.fillStyle = K; for (const ex of [-20, 20]) { g.beginPath(); g.arc(ex, -305, 7, 0, 7); g.fill(); }
+  if (kind === 'vovo') { g.lineWidth = 5; for (const ex of [-20, 20]) { g.beginPath(); g.arc(ex, -305, 16, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-4, -305); g.lineTo(4, -305); g.stroke(); g.lineWidth = 12; }
+  g.fillStyle = '#c0304a'; g.beginPath(); g.arc(0, -282, 18, 0, Math.PI); g.closePath(); g.fill(); g.lineWidth = 6; g.stroke();
+  if (nums) { g.font = 'bold 84px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 10;
+    for (const [sx, yh, n] of [[-1, yl, '6'], [1, yr, '7']]) { g.strokeStyle = K; g.strokeText(n, sx * 132, yh - 70); g.fillStyle = '#ffd23f'; g.fillText(n, sx * 132, yh - 70); } }
+  g.restore(); };
+// gancho: vovó fazendo o 6 7 no ônibus; t = tempo
+export const vovo67 = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe08a', '#fff6d0');
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip();
+  g.fillStyle = '#8fd0f5'; for (let k = 0; k < 3; k++) { g.beginPath(); g.roundRect(46 + k * 180, 170, 150, 120, 16); g.fill(); g.stroke(); }
+  g.fillStyle = '#7fbf5a'; for (let k = 0; k < 3; k++) { const x = 46 + k * 180 + ((t * 40) % 150); g.beginPath(); g.arc(x, 270, 26, 0, 7); g.fill(); }
+  g.fillStyle = '#9aa0b0'; g.fillRect(16, 740, 560, 80); g.strokeRect(16, 740, 560, 80);
+  g.fillStyle = '#2f6fb2'; for (const sx of [80, 520]) { g.beginPath(); g.roundRect(sx - 50, 520, 100, 220, 18); g.fill(); g.stroke(); }
+  g.strokeStyle = '#c9c9d2'; g.lineWidth = 14; g.beginPath(); g.moveTo(190, 120); g.lineTo(190, 740); g.stroke(); g.strokeStyle = K; g.lineWidth = 12;
+  g.restore(); fig67(g, 320, 760 + 4 * Math.sin(t * 2), 1.05, t * 3, 'vovo');
+  g.restore(); };
+// "todo mundo": criança, moço e vovó fazendo o 6 7 juntos
+export const crowd67 = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff');
+  g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); g.fillStyle = '#7fbf5a'; g.fillRect(16, 740, 560, 80); g.restore();
+  fig67(g, 112, 760, 0.6, t * 3 + 1, 'kid', false); fig67(g, 300, 740, 0.78, t * 3 + 2, 'man'); fig67(g, 482, 760, 0.6, t * 3, 'vovo', false);
+  g.restore(); };
+// TV com jogo da Copa (bola indo pro gol) + bandeirinhas verde-amarelas; t = tempo
+export const copaTV = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round'; cardBg(g, '#ffd23f', '#fff3b0');
+  g.lineWidth = 4; g.beginPath(); g.moveTo(16, 160); g.quadraticCurveTo(300, 230, 576, 160); g.stroke(); g.lineWidth = 6;
+  for (let k = 0; k < 9; k++) { const x = 40 + k * 64, y = 160 + 70 * Math.sin(Math.PI * (x - 16) / 560) * 0.95; g.fillStyle = k % 2 ? '#1f9d55' : '#ffd23f'; g.beginPath(); g.moveTo(x - 22, y - 4); g.lineTo(x + 22, y - 4); g.lineTo(x, y + 44); g.closePath(); g.fill(); g.stroke(); }
+  g.lineWidth = 12; g.save(); g.translate(300, 500);
+  g.fillStyle = '#3a3f52'; g.beginPath(); g.roundRect(-250, -190, 500, 360, 36); g.fill(); g.stroke();
+  g.fillStyle = '#3fae4a'; g.beginPath(); g.roundRect(-212, -155, 424, 290, 22); g.fill(); g.stroke();
+  g.save(); g.beginPath(); g.roundRect(-212, -155, 424, 290, 22); g.clip();
+  g.strokeStyle = '#fff'; g.lineWidth = 6; g.beginPath(); g.moveTo(0, -155); g.lineTo(0, 135); g.stroke(); g.beginPath(); g.arc(0, -10, 50, 0, 7); g.stroke();
+  g.strokeStyle = '#fff'; g.lineWidth = 8; g.strokeRect(140, -80, 70, 140); g.lineWidth = 2; for (let k = 0; k < 6; k++) { g.beginPath(); g.moveTo(150 + k * 12, -80); g.lineTo(150 + k * 12, 60); g.stroke(); }
+  const u = (t * 0.25) % 1, bx = -150 + u * 330, by = 60 - Math.sin(u * Math.PI) * 120;
+  g.fillStyle = '#fff'; g.strokeStyle = K; g.lineWidth = 6; g.beginPath(); g.arc(bx, by, 20, 0, 7); g.fill(); g.stroke(); g.fillStyle = K; g.beginPath(); g.arc(bx, by, 7, 0, 7); g.fill();
+  g.restore(); g.strokeStyle = K; g.lineWidth = 12; g.beginPath(); g.moveTo(-80, 170); g.lineTo(-120, 230); g.moveTo(80, 170); g.lineTo(120, 230); g.stroke(); g.restore();
+  if (Math.floor(t * 2) % 2 === 0) { g.save(); g.translate(300, 760); g.rotate(-0.06); txt(g, 'GOOOL!', 0, 0, 84, '#1f9d55'); g.restore(); }
+  g.restore(); };
+// ranking das buscas do ano: 1º Copa, 2º-6º borrados, 7º "67"; hi = linha em destaque (1 ou 7); t = pulso
+export const rank67 = (p, hi = 1, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 10; g.lineJoin = 'round'; cardBg(g, '#2a1f5a', '#4a2f8a');
+  txt(g, 'BUSCAS DO ANO', 296, 180, 46, '#ffd23f');
+  for (let k = 1; k <= 7; k++) { const y = 250 + (k - 1) * 78, on = k === hi, pl = on ? 1 + 0.04 * Math.sin(t * 4) : 1;
+    g.save(); g.translate(296, y); g.scale(pl, pl); g.fillStyle = on ? '#ffd23f' : (k === 1 || k === 7 ? '#fff' : '#6a5aa0'); g.beginPath(); g.roundRect(-250, -30, 500, 62, 20); g.fill(); g.stroke();
+    txt(g, k + 'º', -200, 2, 38, K);
+    if (k === 1) { txt(g, 'COPA DO MUNDO', 40, 2, 36, K, 'center'); }
+    else if (k === 7) { txt(g, '67', 40, 2, 44, '#7b3fe4'); }
+    else { g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.roundRect(-110, -10, 300, 22, 11); g.fill(); }
+    g.restore(); }
+  g.restore(); };
+// o 67 de coroa e medalha "MEME Nº 1"; t = brilho
+export const meme1 = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round'; cardBg(g, '#ff8ab0', '#ffe0ec');
+  for (let k = 0; k < 12; k++) { const a = k * 0.5236 + t * 0.3; g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 18; g.beginPath(); g.moveTo(296 + Math.cos(a) * 120, 450 + Math.sin(a) * 120); g.lineTo(296 + Math.cos(a) * 260, 450 + Math.sin(a) * 260); g.stroke(); }
+  g.strokeStyle = K; g.lineWidth = 12; g.font = 'bold 230px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.strokeText('67', 296, 470); g.fillStyle = '#7b3fe4'; g.fillText('67', 296, 470);
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(186, 330); g.lineTo(186, 230); g.lineTo(241, 285); g.lineTo(296, 215); g.lineTo(351, 285); g.lineTo(406, 230); g.lineTo(406, 330); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#d8322f'; g.beginPath(); g.moveTo(250, 600); g.lineTo(230, 700); g.lineTo(296, 670); g.lineTo(362, 700); g.lineTo(342, 600); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(296, 640, 62, 0, 7); g.fill(); g.stroke(); txt(g, 'Nº1', 296, 642, 44, K);
+  txt(g, 'MEME DO ANO', 296, 770, 46, '#7b3fe4'); g.restore(); };
+// conversa no celular: o amigo responde tudo com "6 7"; n = quantas mensagens aparecem (0..6)
+export const chat67 = (p, n = 6) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; g.lineJoin = 'round';
+  g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.roundRect(134, 144, 350, 690, 50); g.fill();
+  g.fillStyle = '#1a1030'; g.beginPath(); g.roundRect(120, 130, 350, 690, 50); g.fill(); g.stroke();
+  g.fillStyle = '#eef2f5'; g.beginPath(); g.roundRect(140, 190, 310, 590, 24); g.fill();
+  const M = [['Que horas são?', 0], ['6 7', 1], ['Bora almoçar?', 0], ['6 7', 1], ['Me empresta 10?', 0], ['6... 7', 1]];
+  g.lineWidth = 5; M.slice(0, n).forEach(([s, me], i) => { const y = 230 + i * 88, w = me ? 120 : 260, x = me ? 430 - w : 160;
+    g.fillStyle = me ? '#7fe08a' : '#fff'; g.beginPath(); g.roundRect(x, y, w, 64, 18); g.fill(); g.stroke(); txt(g, s, x + w / 2, y + 33, me ? 38 : 28, K); });
+  g.restore(); };

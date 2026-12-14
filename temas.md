@@ -24,6 +24,7 @@
 1. "Ladrões cavaram um túnel até dentro de um banco no Brasil." VERDADE (Banco Central de Fortaleza, 2005). — feito: Verdade ou Mito #1, 18/11 (id tunel-banco)
 2. "A Muralha da China dá pra ver do espaço a olho nu." MITO. — feito: Verdade ou Mito #2, 23/11 (id muralha-espaco; 1º astronauta chinês, 2003, não viu; fina e da cor do chão)
 3. "Tem formiga que planta a própria comida." VERDADE (formiga-cortadeira cultiva fungo). — feito: Verdade ou Mito #4, 07/12 (id formiga-planta; novas no kit: PL.ant, PL.antDinner, PL.antTrail, PL.noTools, PL.fungus, PL.sadCactus)
+- TEMA QUENTE (fora da lista): "O meme 67 foi o campeão do Google no Brasil em 2026." MITO (Buscas do Ano 2026 do Google Brasil, divulgado 9/12: 1º Copa do Mundo, 67 em 7º e 1º entre os memes; Fast Company Brasil/SBT News) — feito: Verdade ou Mito #5, 14/12 (id meme67-google; TEMA QUENTE; novas no kit: PL.fig67, PL.vovo67, PL.crowd67, PL.copaTV, PL.rank67, PL.meme1, PL.chat67)
 4. "Peixinho dourado só lembra das coisas por 3 segundos." MITO.
 5. "Existe um animal com 3 corações e sangue azul." VERDADE (polvo).
 6. "Raio nunca cai duas vezes no mesmo lugar." MITO (Empire State leva vários por ano).
@@ -41,6 +42,7 @@ Comentário:
 - "Comenta aí: brigadeiro ou beijinho?" (PM #16)
 - "Comenta aí: cozinha ou delivery?" (VoM #4)
 - "Comenta: Pão de Açúcar ou Corcovado?" (PM #17)
+- "Comenta: time meme ou time Copa?" (VoM #5)
 Manda pra alguém (as duas séries):
 - "Manda pro amigo gamer que se acha das antigas." (PM #14)
 - "Marca o amigo sumido que parece que mora num túnel." (VoM #1 — refeito 18/11; a 1ª versão "Manda pra quem cava na praia pra chegar no Japão" foi recusada pelo dono)
@@ -50,6 +52,7 @@ Manda pra alguém (as duas séries):
 - "Manda pro amigo que come direto da lata." (PM #16)
 - "Marca o amigo que não cuida nem de um cacto." (VoM #4)
 - "Manda pro amigo que tem medo até de escada rolante." (PM #17)
+- "Marca o amigo que responde tudo com 6 7." (VoM #5)
 Legendas/comentários fixados de posts já usados (variar):
 - PM #14 legenda: "Um deles é bem mais velho do que parece... 🎮🌙" / comentário: "Videogame ou homem na Lua: em quem você apostou? 👇"
 - VoM #1 legenda: "Isso parece roteiro de filme... 🎬" + "Verdade ou mito? Crava a sua antes de ver o final 👇" / comentário fixado: "Verdade ou mito? Crava aqui antes de ver o final 👇"
@@ -59,7 +62,9 @@ Legendas/comentários fixados de posts já usados (variar):
 - PM #16 legenda: "O que veio primeiro: o leite condensado ou a lâmpada? 🥫💡 / Tem gente que erra feio essa..." / comentário: "Time brigadeiro ou time beijinho? 👇"
 - PM #17 legenda: "O que veio primeiro: o bondinho do Pão de Açúcar ou o Cristo Redentor? 🚡⛰️ / Carioca nenhum acerta de primeira..." / comentário: "Time Pão de Açúcar ou time Corcovado? 👇"
 - VoM #4 legenda: "Tem formiga que planta a própria comida? 🐜🌱 / O final muda tudo..." / comentário: "Time cozinha ou time delivery? 👇"
+- VoM #5 legenda: "O meme 67 foi o campeão do Google no Brasil em 2026? 🔎🤌 / Tem reviravolta no final..." / comentário: "67 ou Copa: o que você mais pesquisou? 👇"
 
 ## Tema quente (marcar aqui)
 - VoM #3 GTA 6 x Avatar (04/12) — tema quente
-- Depois dele: PM #16, VoM #4 e PM #17 (11/12) sem tema quente → o PRÓXIMO vídeo (VoM #5) DEVE ser tema quente.
+- Depois dele: PM #16, VoM #4 e PM #17 (11/12) sem tema quente.
+- VoM #5 meme 67 x Copa nas buscas do Google 2026 (14/12) — tema quente. Próximos 2 (PM #18 e VoM #6) com tema famoso; o 3º depois dele volta a ser tema quente.

@@ -57,3 +57,4 @@ Texturas pintadas (web/paint.js): linha do tempo (`timeline`), placa (`plaque`),
 2. Copie por cima `kit/web/roman.js`, `toonbase.js`, `paint.js`, `placas.js` (são a versão mais completa) e rode `cat web/toonbase.js web/roman.js > web/toon.js`.
 3. Escreva só o `story.js` novo (cenas, câmeras, atores, placas com PL.*) e ajuste o mundo no `main.js` se precisar.
 4. Peça/roupa/placa nova que sirva para outros temas → acrescente no `kit/` e nesta tabela.
+- VoM #5 (motor/meme67): PL.fig67 (palito fazendo o 6 7: vovo/kid/man), PL.vovo67 (vovó no ônibus), PL.crowd67, PL.copaTV (TV com jogo + bandeirinhas), PL.rank67 (ranking 'BUSCAS DO ANO', destaque 1º/7º), PL.meme1 (67 de coroa e medalha), PL.chat67 (celular, amigo responde tudo com 6 7).

@@ -1,0 +1,108 @@
+{
+ "duration": 27.293625,
+ "frames30": 819,
+ "source": "silence-align (cost 0.34)",
+ "segments": [
+  [
+   0.130042,
+   3.00433
+  ],
+  [
+   3.29542,
+   4.57037
+  ],
+  [
+   4.83462,
+   8.58183
+  ],
+  [
+   8.84479,
+   11.1048
+  ],
+  [
+   11.3653,
+   12.5723
+  ],
+  [
+   12.8258,
+   13.3227
+  ],
+  [
+   13.5877,
+   15.1928
+  ],
+  [
+   15.4754,
+   18.8506
+  ],
+  [
+   19.1442,
+   21.1516
+  ],
+  [
+   21.4266,
+   24.0651
+  ],
+  [
+   24.3549,
+   26.9454
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O seis sete foi o campe\u00e3o do G\u00fagou no Brasil esse ano.",
+   "s": 0.13,
+   "e": 3.004
+  },
+  {
+   "text": "Verdade ou mito?",
+   "s": 3.295,
+   "e": 4.57
+  },
+  {
+   "text": "Dizem que todo mundo fazia o seis sete, at\u00e9 a vov\u00f3 no \u00f4nibus.",
+   "s": 4.835,
+   "e": 8.582
+  },
+  {
+   "text": "Mas teve Copa do Mundo, e o Brasil parou!",
+   "s": 8.845,
+   "e": 11.105
+  },
+  {
+   "text": "E a resposta \u00e9...",
+   "s": 11.365,
+   "e": 12.572
+  },
+  {
+   "text": "Mito!",
+   "s": 12.826,
+   "e": 13.323
+  },
+  {
+   "text": "O primeiro lugar foi a Copa.",
+   "s": 13.588,
+   "e": 15.193
+  },
+  {
+   "text": "O seis sete ficou em s\u00e9timo, mas foi o m\u00e9mi n\u00famero um do ano!",
+   "s": 15.475,
+   "e": 18.851
+  },
+  {
+   "text": "Comenta: time m\u00e9mi ou time Copa?",
+   "s": 19.144,
+   "e": 21.152
+  },
+  {
+   "text": "Marca o amigo que responde tudo com seis sete.",
+   "s": 21.427,
+   "e": 24.065
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 24.355,
+   "e": 26.945
+  }
+ ]
+}

@@ -258,6 +258,18 @@
       "serie": "A",
       "formato": "novo (16/11) + ajustes 19/11 e 24/11",
       "status": "pendente"
+    },
+    {
+      "id": "meme67-google",
+      "video": "videos/meme67-google.mp4",
+      "capa": "videos/meme67-google-capa.jpg",
+      "legenda": "O meme 67 foi o campeão do Google no Brasil em 2026? 🔎🤌\nTem reviravolta no final...\nE você: time meme ou time Copa? 👇\nSegue @palitolandia.ia pra ver o próximo.\n#verdadeoumito #67 #google #copadomundo #curiosidades",
+      "comentario": "67 ou Copa: o que você mais pesquisou? 👇",
+      "episodio": 5,
+      "serie": "B",
+      "tema_quente": true,
+      "formato": "serie B (18/11) + ajustes 24/11",
+      "status": "pendente"
     }
   ]
 }
