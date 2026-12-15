@@ -7,7 +7,14 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 - 2026-12-14 · flow-10 · SÉRIE Do mato ao asfalto Ep. 3 — Corte e aterro (escavadeira corta o morro, caminhão leva a terra pro vale, aterro em camadas de ~30 cm, molha e compacta com rolo pé-de-carneiro, engenheiro calcula pra terra do corte dar no aterro) · original eng/videos/flow-10-ep3-corte-aterro.mp4 · com capa: eng/videos/flow-10-ep3-corte-aterro-bf.mp4 · capa eng/videos/flow-10-ep3-corte-aterro-capa.jpg (padrão minimalista, quadro da escavadeira enchendo o caminhão; quadro cru: flow-10-ep3-corte-aterro-quadro.jpg) · thumbnailOffset 43900 · camisa polo amarelo-mostarda manga curta · Raphael só nos clipes 3 e 5 · tela final "Sobra ou falta terra na obra?" · legenda: "Pra estrada passar, o morro inteiro tem que sumir. Mas essa terra toda não vai embora 👀 Ep. 3 · Do mato ao asfalto 🛣️ Na sua opinião, no fim da obra: A) sobra terra B) falta terra. Comenta aqui 👇 #engenhariacivil #terraplenagem #rodovia #obra #pavimentacao" · obs.: clipe 4 refeito em 14/12 a pedido do dono (fala repetida; agora "compactada" em vez de "apertada"), gerado na conta raphaelserraconta1 · cards animados HyperFrames por cima (Ep. 3/10, corte→aterro, camadas 30 cm, molha+compacta, corte=aterro, próximo Ep. 4), pedido do dono 14/12; projeto em eng/flow-reels/hyperframes-ep3 (base = vídeo já montado pelo montar.py; assets: fonts e sfx.wav do endcard)
 
 ## Pela metade (terminar primeiro)
-(nenhum)
+- 2026-12-15 · flow-11 · SÉRIE Do mato ao asfalto Ep. 4 — Compactação (rolo pé-de-carneiro, umidade certa, teste de densidade frasco de areia) · camisa polo grafite (cinza-chumbo) manga curta · Raphael só nos clipes 3 e 5 · projeto Flow "dez. 15 - 14:16" (conta eng.raphaelserra).
+  - PRONTOS (aprovados na conferência): c3, c4, c5 em eng/flow-reels/pendente/flow-11/ (também na Downloads do PC). Falas dos 5 em pendente/flow-11/falas.json.
+  - FALTA REFAZER c1 e c2: os dois saíram com ROLO LISO (cilindro liso), mas a fala diz "rolo cheio de patas". Crédito acabou (50/50), sem refação hoje.
+  - Dica pra refazer: o Flow não entende "padfoot/sheepsfoot". Antes, subir uma FOTO REAL de rolo pé-de-carneiro como referência (fetch dentro da página de uma imagem do Wikimedia Commons, ex. busca "sheepsfoot roller") e anexar só ela (sem fotos do Raphael). No prompt: "the steel drum is completely covered with dozens of protruding rectangular steel pads (tamping feet), like a knobbed drum, NOT a smooth drum".
+  - c1 (sem ele, drone descendo + speed ramp no rolo): "Esse rolo cheio de patas passa várias vezes no mesmo lugar. Parece exagero, mas sem isso a estrada afunda."
+  - c2 (sem ele, macro rente ao chão nas patas entrando na terra, rack focus): "As patas entram fundo na terra e compactam de baixo pra cima, tirando o ar que fica entre os grãos."
+  - Tela final #q: "O que estraga mais:<br><em>terra fofa ou chuva?</em>" (2ª linha longa: usar left:60px; width:960px; font-size:78px).
+  - Legenda planejada: "Esse rolo passa e volta mil vezes no mesmo lugar. E não é teimosia do operador 👀 Ep. 4 · Do mato ao asfalto 🛣️ Pra você, o que mais estraga a estrada: A) terra mal compactada B) chuva. Manda pra quem acha que asfalto é só jogar piche 😅 Comenta aqui 👇 #engenhariacivil #terraplenagem #compactacao #rodovia #obra"
 
 ## Feitos
 - 2026-12-14 · flow-09 · SÉRIE Do mato ao asfalto Ep. 2 — Limpeza do terreno · camisa azul-petróleo de trabalho manga longa · Buffer post_id 6b204f7a1555530ac5145ef8 · postado (Instagram 14/12, pelo Buffer) · https://www.instagram.com/reel/Dg8TD0WoJtw/ · legenda: "Antes de qualquer estrada, o trator passa raspando o chão. E não é só pra tirar o mato 👀 Ep. 2 · Do mato ao asfalto 🛣️ Por que você acha que tiram essa terra preta? A) atrapalha a máquina B) apodrece embaixo do asfalto. Comenta aqui 👇 #engenhariacivil #pavimentacao #terraplenagem #rodovia #obra"
@@ -22,7 +29,7 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 
 ## Fila (do mais forte pro mais fraco; o dono pode trocar a ordem)
 SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia, do mato até pronta, mostrando o trabalho de cada um. Um episódio por execução, na ordem. Cada episódio tem gancho próprio e funciona sozinho; "Ep. N" só na capa/legenda. Dizer "limpeza do terreno" (nunca "desmatamento") e citar licença ambiental.
-1. Ep. 4 — Compactação: rolo pé-de-carneiro, teste de densidade
+1. (Ep. 4 — Compactação: em andamento, ver "Pela metade")
 2. Ep. 5 — Drenagem: bueiro e galeria antes do asfalto
 3. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
 4. Ep. 7 — Imprimação: caminhão espargidor, a cola
@@ -31,5 +38,5 @@ SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia,
 7. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
 
 ## Camisas já usadas
-cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa, azul-petróleo camisa de trabalho manga longa, polo amarelo-mostarda manga curta
+cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa, azul-petróleo camisa de trabalho manga longa, polo amarelo-mostarda manga curta, polo grafite (cinza-chumbo) manga curta
 Regra do dono (04/12): variar bem o TIPO e a cor — polo, social manga curta, social manga longa, camisa de trabalho. Nunca repetir cor+tipo.
