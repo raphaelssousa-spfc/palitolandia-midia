@@ -1,0 +1,36 @@
+{
+ "num": 11,
+ "titulo": "Quem constrói em silêncio",
+ "estilo": "B",
+ "frases": [
+  "Nem todo plano precisa de plateia.",
+  "Tem coisa que Deus constrói em silêncio.",
+  "Você conta pra todo mundo, e todo mundo opina.",
+  "Aí a vontade vai embora.",
+  "Semente não faz barulho quando cresce.",
+  "Ela trabalha debaixo da terra.",
+  "Teu Pai, que vê em secreto, te recompensará.",
+  "Mateus 6, versículo 6.",
+  "Então guarda esse sonho por enquanto.",
+  "Trabalha quieto, hoje de novo.",
+  "Comenta amém e manda pra quem constrói em silêncio.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": ["plateia","silêncio","opina","vontade","semente","terra","secreto","recompensará","mateus","sonho","quieto","amém","forte","mente"],
+ "clipes": [
+  {"arquivo":"1_plateia.jpg","frases":[0]},
+  {"arquivo":"2_silencio.jpg","frases":[1]},
+  {"arquivo":"3_opina.jpg","frases":[2,3]},
+  {"arquivo":"4_semente.jpg","frases":[4]},
+  {"arquivo":"5_terra.jpg","frases":[5]},
+  {"arquivo":"6_biblia.jpg","frases":[6,7]},
+  {"arquivo":"7_guarda.jpg","frases":[8]},
+  {"arquivo":"8_quieto.jpg","frases":[9]}
+ ],
+ "cta": 2,
+ "efeitos": [
+  {"palavra":"plateia"},{"palavra":"silêncio"},{"palavra":"opina"},{"palavra":"embora"},
+  {"palavra":"semente"},{"palavra":"terra"},{"palavra":"secreto"},{"palavra":"Mateus"},
+  {"palavra":"sonho"},{"palavra":"quieto"},{"palavra":"amém"},{"palavra":"forte"}
+ ]
+}
