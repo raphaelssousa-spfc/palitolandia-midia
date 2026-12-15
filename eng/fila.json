@@ -334,12 +334,15 @@
   },
   {
    "id": "pavimentacao-18-posto-concreto",
-   "status": "pendente",
+   "status": "postado",
    "tipo": "pavimentacao",
    "video": "videos/pavimentacao-18-posto-concreto.mp4",
    "capa": "videos/pavimentacao-18-posto-concreto-capa.jpg",
    "legenda": "Por que o posto de gasolina não usa asfalto? ⛽\nTem um motivo que pinga ali todo dia.\nNo posto da sua rua o chão é CONCRETO ou ASFALTO? 👇\n\n#engenhariacivil #pavimentacao #asfalto #concreto #postodegasolina #obra",
-   "comentario": "No posto da sua rua o chão é CONCRETO ou ASFALTO? Responde aqui 👇"
+   "comentario": "No posto da sua rua o chão é CONCRETO ou ASFALTO? Responde aqui 👇",
+   "postado_em": "2026-12-15T19:43:20-0300",
+   "buffer_instagram_id": "6b21c21a47f497f3275c4dbf",
+   "tiktok_post_id": "6b21c22b7c4af8f7e6aa5e29"
   }
  ],
  "frequencia": "todos os dias, 2 postagens"
