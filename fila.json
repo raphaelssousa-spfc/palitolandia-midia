@@ -246,7 +246,9 @@
       "episodio": 4,
       "serie": "B",
       "formato": "serie B (18/11) + ajustes 24/11",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-15T19:15:21-03:00",
+      "buffer_instagram_id": "6b21bbf947f497f3275a9354"
     },
     {
       "id": "bondinho-cristo",
