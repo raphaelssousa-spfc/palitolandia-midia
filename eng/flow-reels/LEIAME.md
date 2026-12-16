@@ -70,3 +70,6 @@ Molde: eng/flow-reels/hyperframes-ep1 (index.html + compositions/atras|frente|le
 4. Palavra gigante: dá um giro 360° (sai de trás, passa grande pela frente, volta) em ~1,8 s com keyframes (NUNCA onUpdate: o render não chama callbacks), para atrás e sobe/cresce devagar. Contorno preto 8 px. Altura = topo do capacete (meça o alfa do recorte). Em close fechado, não use palavra atrás.
 5. Cards/figuras NUNCA em cima do rosto: na altura do peito (top ~820) ou acima do capacete.
 6. Render: hyperframes render --quality delivery; depois ffmpeg loudnorm -14 LUFS e crf 20.
+
+## Legenda sincronizada (17/12)
+montar.py agora usa o tempo REAL de cada palavra (Whisper) em vez de estimar pelo volume. No PC: pip install faster-whisper (modelo via env WHISPER_MODEL, padrao small). Sem Whisper, cai no metodo antigo e avisa no terminal ("metodo antigo"), que pode divergir no comeco. Conferir sempre os 3 primeiros segundos antes de entregar. Nao testado com audio real ainda.
