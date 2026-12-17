@@ -78,3 +78,9 @@ montar.py agora usa o tempo REAL de cada palavra (Whisper) em vez de estimar pel
 - Download (17/12): botão direito no card → Fazer o download → 720p caiu direto na Downloads de novo (sem janela). Às vezes o 1º clique não pega: repetir passando o mouse no submenu antes.
 - Whisper no container: huggingface.co é bloqueado, então o montar.py cai no método antigo. Conferir o começo pela energia da voz (faixa 300–3000 Hz) e pela folha de quadros.
 - capa.py: corrigido o filtro do ffmpeg (flags=lanczos vai no scale, não no crop).
+- Nome do rolo (dono 17/12): falar "rolo pata de carneiro" (é como chamam na região dele), não "rolo cheio de patas".
+- Palavras com "o" que a IA abre errado: "fofa" saiu "fófa", "solta" saiu "sólta". Preferir "mal compactada".
+- Caminhão-pipa: pedir "drives AWAY from camera, water ONLY from rear spray bar behind the rear wheels, no water from the front" (saiu jogando água pela frente).
+- Ensaio frasco de areia: subir foto real (frasco-de-areia.jpg no projeto) e pedir o frasco de cabeça pra baixo na placa, uma ação só.
+- Download no navegador embutido: às vezes abre janela "Salvar" escondida no app; o dono precisa mostrar o navegador (Ctrl+Shift+B) e clicar Salvar. Há uma tarefa no PC que move arquivos da Downloads pra ...\PROJETOS CLAUDE\TENTATIVAS DE RENDA (ex.: ENGENHARIA\CLONE TAAFT): procurar lá também.
+- montar.py sem internet pro Whisper: rodar com HF_HUB_OFFLINE=1 (senão trava tentando baixar o modelo).
