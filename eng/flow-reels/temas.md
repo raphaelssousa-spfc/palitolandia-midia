@@ -4,19 +4,10 @@
 Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círculos, selos). Leve sombra escura de baixo pra cima. Texto à esquerda, no MEIO da imagem (entre y≈1000 e y≈1520 de 1920, pra não cortar na grade 3:4): palavra-chave do tema em amarelo #f2c14e, MAIÚSCULA, GRANDE (58px, bold) + UMA pergunta curta em branco (Inter Display 800, ~104px, máx. 2 linhas) + @eng.raphaelserra pequeno. Nada mais. Modelo: eng/flow-reels/capa-padrao.html (render 1080x1920 com Playwright). Exemplo: eng/videos/flow-07-ferro-espera-capa-v2.jpg.
 
 ## Prontos, não postados
-(nenhum)
+- 2026-12-17 · flow-11 · SÉRIE Do mato ao asfalto Ep. 4 — Compactação (rolo pé-de-carneiro, umidade certa, teste de densidade) · original eng/videos/flow-11-ep4-compactacao.mp4 · -bf eng/videos/flow-11-ep4-compactacao-bf.mp4 · capa eng/videos/flow-11-ep4-compactacao-capa.jpg (capa.py, sem ninguém no PC pro ChatGPT) · thumbnailOffset 43793 · camisa polo grafite (cinza-chumbo) manga curta · legenda: "Esse rolo passa e volta mil vezes no mesmo lugar. E não é teimosia do operador 👀 Ep. 4 · Do mato ao asfalto 🛣️ Pra você, o que mais estraga a estrada: A) terra mal compactada B) chuva. Manda pra quem acha que asfalto é só jogar piche 😅 Comenta aqui 👇 #engenhariacivil #terraplenagem #compactacao #rodovia #obra" · obs.: legenda pelo método antigo (Whisper bloqueado no container); início conferido, voz começa em ~0,1 s junto da 1ª palavra.
 
 ## Pela metade (terminar primeiro)
 - PEDIDO DO DONO 17/12 · REMONTAR flow-10 (Ep. 3 corte e aterro): a legenda saiu fora de sincronia com a fala no começo do Reel já postado (16/12). No PC, com os clipes c1-c5 e falas.json do flow-10: instalar faster-whisper, rodar o montar.py novo (tempo real das palavras), refazer os cards HyperFrames, conferir os 3 primeiros segundos, gerar o -bf. Salvar como flow-10-ep3-corte-aterro-v2 e colocar numa seção NOVA "## Esperando OK do dono" (NÃO em "Prontos, não postados"), com a mesma legenda. O Reel antigo FICA no ar (dono 17/12: não precisa apagar). SEGURAR o v2 (dono 17/12): só vai pra Prontos quando o dono der OK.
-- 2026-12-15 · flow-11 · SÉRIE Do mato ao asfalto Ep. 4 — Compactação (rolo pé-de-carneiro, umidade certa, teste de densidade frasco de areia) · camisa polo grafite (cinza-chumbo) manga curta · Raphael só nos clipes 3 e 5 · projeto Flow "dez. 15 - 14:16" (conta eng.raphaelserra).
-  - PRONTOS (aprovados na conferência): c3, c4, c5 em eng/flow-reels/pendente/flow-11/ (também na Downloads do PC). Falas dos 5 em pendente/flow-11/falas.json.
-  - 16/12: c1 e c2 REFEITOS e APROVADOS (rolo pé-de-carneiro certo, com foto real de referência rolo-pe-de-carneiro.jpg no projeto). Estão no projeto Flow "dez. 15 - 14:16" (os 2 primeiros cards de "Hoje" 16/12; nomes "Soil compactor rolling on earth"). FALTA SÓ BAIXAR: o download do navegador embutido abriu janela "Salvar" no PC e ninguém clicou. Próxima execução: olhar a Downloads (flow11_c2.mp4 / Soil_compactor_*.mp4); se não tiver, baixar de novo os 2 cards (NÃO gastar crédito refazendo).
-  - (antigo) FALTA REFAZER c1 e c2: os dois saíram com ROLO LISO (cilindro liso), mas a fala diz "rolo cheio de patas". Crédito acabou (50/50), sem refação hoje.
-  - Dica pra refazer: o Flow não entende "padfoot/sheepsfoot". Antes, subir uma FOTO REAL de rolo pé-de-carneiro como referência (fetch dentro da página de uma imagem do Wikimedia Commons, ex. busca "sheepsfoot roller") e anexar só ela (sem fotos do Raphael). No prompt: "the steel drum is completely covered with dozens of protruding rectangular steel pads (tamping feet), like a knobbed drum, NOT a smooth drum".
-  - c1 (sem ele, drone descendo + speed ramp no rolo): "Esse rolo cheio de patas passa várias vezes no mesmo lugar. Parece exagero, mas sem isso a estrada afunda."
-  - c2 (sem ele, macro rente ao chão nas patas entrando na terra, rack focus): "As patas entram fundo na terra e compactam de baixo pra cima, tirando o ar que fica entre os grãos."
-  - Tela final #q: "O que estraga mais:<br><em>terra fofa ou chuva?</em>" (2ª linha longa: usar left:60px; width:960px; font-size:78px).
-  - Legenda planejada: "Esse rolo passa e volta mil vezes no mesmo lugar. E não é teimosia do operador 👀 Ep. 4 · Do mato ao asfalto 🛣️ Pra você, o que mais estraga a estrada: A) terra mal compactada B) chuva. Manda pra quem acha que asfalto é só jogar piche 😅 Comenta aqui 👇 #engenhariacivil #terraplenagem #compactacao #rodovia #obra"
 
 ## Feitos
 - 2026-12-16 · flow-10 · SÉRIE Do mato ao asfalto Ep. 3 — Corte e aterro · camisa polo amarelo-mostarda manga curta · Buffer post_id 6b22f28a34bd0f5efd5bcb70 · postado (Instagram 16/12, pelo Buffer) · https://www.instagram.com/reel/DhBcrQ-B21v/ · legenda: "Pra estrada passar, o morro inteiro tem que sumir. Mas essa terra toda não vai embora 👀 Ep. 3 · Do mato ao asfalto 🛣️ Na sua opinião, no fim da obra: A) sobra terra B) falta terra. Comenta aqui 👇 #engenhariacivil #terraplenagem #rodovia #obra #pavimentacao"
@@ -32,13 +23,12 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 
 ## Fila (do mais forte pro mais fraco; o dono pode trocar a ordem)
 SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia, do mato até pronta, mostrando o trabalho de cada um. Um episódio por execução, na ordem. Cada episódio tem gancho próprio e funciona sozinho; "Ep. N" só na capa/legenda. Dizer "limpeza do terreno" (nunca "desmatamento") e citar licença ambiental.
-1. (Ep. 4 — Compactação: em andamento, ver "Pela metade")
-2. Ep. 5 — Drenagem: bueiro e galeria antes do asfalto
-3. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
-4. Ep. 7 — Imprimação: caminhão espargidor, a cola
-5. Ep. 8 — Asfalto: vibroacabadora e rolos
-6. Ep. 9 — Sinalização: faixa, tacha, placa
-7. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
+1. Ep. 5 — Drenagem: bueiro e galeria antes do asfalto
+2. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
+3. Ep. 7 — Imprimação: caminhão espargidor, a cola
+4. Ep. 8 — Asfalto: vibroacabadora e rolos
+5. Ep. 9 — Sinalização: faixa, tacha, placa
+6. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
 
 ## Camisas já usadas
 cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa, azul-petróleo camisa de trabalho manga longa, polo amarelo-mostarda manga curta, polo grafite (cinza-chumbo) manga curta

@@ -26,7 +26,7 @@ def quadro(src, t):
         return Image.open(src).convert("RGB")
     tmp = tempfile.mktemp(suffix=".png")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-frames:v", "1",
-                    "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:flags=lanczos", tmp], check=True)
+                    "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}", tmp], check=True)
     return Image.open(tmp).convert("RGB")
 
 

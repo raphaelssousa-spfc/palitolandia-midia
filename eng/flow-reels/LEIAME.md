@@ -73,3 +73,8 @@ Molde: eng/flow-reels/hyperframes-ep1 (index.html + compositions/atras|frente|le
 
 ## Legenda sincronizada (17/12)
 montar.py agora usa o tempo REAL de cada palavra (Whisper) em vez de estimar pelo volume. No PC: pip install faster-whisper (modelo via env WHISPER_MODEL, padrao small). Sem Whisper, cai no metodo antigo e avisa no terminal ("metodo antigo"), que pode divergir no comeco. Conferir sempre os 3 primeiros segundos antes de entregar. Nao testado com audio real ainda.
+
+## Notas 17/12
+- Download (17/12): botão direito no card → Fazer o download → 720p caiu direto na Downloads de novo (sem janela). Às vezes o 1º clique não pega: repetir passando o mouse no submenu antes.
+- Whisper no container: huggingface.co é bloqueado, então o montar.py cai no método antigo. Conferir o começo pela energia da voz (faixa 300–3000 Hz) e pela folha de quadros.
+- capa.py: corrigido o filtro do ffmpeg (flags=lanczos vai no scale, não no crop).
