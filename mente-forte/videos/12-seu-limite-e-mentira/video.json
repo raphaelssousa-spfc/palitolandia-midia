@@ -1,0 +1,28 @@
+{
+ "num": 12,
+ "titulo": "Seu limite é mentira",
+ "estilo": "L",
+ "frases": [
+  "Seu limite é mentira.",
+  "Você disse que não aguentava mais.",
+  "E aguentou de novo no outro dia.",
+  "Posso todas as coisas naquele que me fortalece.",
+  "Filipenses 4, versículo 13.",
+  "O limite de hoje é o aquecimento de amanhã.",
+  "Comenta amém e manda pra quem precisa ouvir isso.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": ["limite","mentira","aguentou","fortalece","filipenses","aquecimento","amanhã","amém","forte","mente"],
+ "clipes": [
+  {"arquivo":"1_limite.jpg","frases":[0]},
+  {"arquivo":"2_cansaco.jpg","frases":[1]},
+  {"arquivo":"3_amanhecer.jpg","frases":[2]},
+  {"arquivo":"4_biblia.jpg","frases":[3,4]},
+  {"arquivo":"5_aquecimento.jpg","frases":[5]}
+ ],
+ "cta": 2,
+ "efeitos": [
+  {"palavra":"mentira"},{"palavra":"aguentava"},{"palavra":"aguentou"},{"palavra":"fortalece"},
+  {"palavra":"Filipenses"},{"palavra":"aquecimento"},{"palavra":"amém"},{"palavra":"forte"}
+ ]
+}
