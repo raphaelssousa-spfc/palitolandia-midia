@@ -411,17 +411,17 @@ const StringLine: React.FC<{off: number; o?: number}> = ({off, o = 1}) => (
   </g>
 );
 // caminhão basculante despejando (traseira em x, voltado pra direita)
-const Truck: React.FC<{x: number; f: number; tilt: number}> = ({x, f, tilt}) => (
-  <g transform={`translate(${x},0)`}>
+const Truck: React.FC<{x: number; f: number; tilt: number; sc?: number}> = ({x, f, tilt, sc = 0.85}) => (
+  <g transform={`translate(${x},1003) scale(${sc}) translate(0,-1003)`}>
     <rect x={-360} y={915} width={360} height={30} fill="#333" stroke="#111" strokeWidth={4} />
-    <g transform={`rotate(${-tilt * 32},0,915)`}>
+    <g transform={`rotate(${tilt * 30},0,915)`}>
       <path d="M-330 780 L0 780 L-10 915 L-330 915 Z" fill="#FF6B1A" stroke="#111" strokeWidth={6} strokeLinejoin="round" />
       <path d="M-320 790 Q-160 740 -10 790 L-10 800 L-320 800 Z" fill={HOT} />
     </g>
     <rect x={-470} y={790} width={120} height={155} rx={18} fill="#E63946" stroke="#111" strokeWidth={6} />
     <rect x={-455} y={808} width={70} height={55} rx={8} fill="#BFE3FF" stroke="#111" strokeWidth={4} />
     {[-400, -230, -90].map((wx) => <g key={wx} transform={`translate(${wx},965) rotate(${f * 4})`}><circle r={38} fill="#1B1C1F" stroke="#111" strokeWidth={5} /><circle r={15} fill="#B9BDC2" /></g>)}
-    {tilt > 0.4 && new Array(10).fill(0).map((_, i) => { const p = ((f * 1.5 + i * 7) % 30) / 30; return <circle key={i} cx={10 + p * 70 + (random('tm' + i) - 0.5) * 30} cy={760 + p * 120} r={10 + random('tr' + i) * 8} fill={HOT} stroke="#000" strokeWidth={2} />; })}
+    {tilt > 0.4 && new Array(10).fill(0).map((_, i) => { const p = ((f * 1.5 + i * 7) % 30) / 30; return <circle key={i} cx={-5 + p * 25 + (random('tm' + i) - 0.5) * 30} cy={850 + p * 90} r={10 + random('tr' + i) * 8} fill={HOT} stroke="#000" strokeWidth={2} />; })}
   </g>
 );
 const Roller: React.FC<{x: number; f: number}> = ({x, f}) => (
@@ -449,7 +449,7 @@ const S0: React.FC = () => {
       <Sfx at={0} src="truck.wav" vol={0.45} />
       <Sfx at={tR} src="pop.wav" vol={0.55} />
       <Svg>
-        <CamG s={1.02 + f * 0.004} x={-40} y={80} cx={560} cy={920}>
+        <CamG s={0.84 + f * 0.003} x={140} y={80} cx={540} cy={920}>
           <Ground off={off} />
           <Mat x0={540 + 210} off={off} f={f} />
           <Truck x={540 - 300} f={f} tilt={1} />
@@ -667,8 +667,8 @@ const S7: React.FC = () => {
       <Sfx at={tAte} src="cash.wav" vol={0.3} />
       <AbsoluteFill style={{opacity: 1 - end}}>
         <Bg />
-        <Svg><CamG s={1.0 + f * 0.002} x={0} y={80} cx={540} cy={920}><Ground off={off} /><Mat x0={750} off={off} f={f} /><Truck x={240} f={f} tilt={1} /><Paver x={540} f={f} vib={1} /><SideCar x={((f * 10) % 1100) + 800} y={MAT - 30} f={f} /></CamG></Svg>
-        {f < tQ && <><Shade /><Header /><Big lines={['Manda pra quem', 'passa nessa', 'PISTA 🛣️']} f={f} at={0} size={100} /></>}
+        <Svg><CamG s={0.84 + f * 0.002} x={140} y={80} cx={540} cy={920}><Ground off={off} /><Mat x0={750} off={off} f={f} /><Truck x={240} f={f} tilt={1} /><Paver x={540} f={f} vib={1} /><SideCar x={((f * 10) % 1100) + 800} y={MAT - 30} f={f} /></CamG></Svg>
+        {f < tQ && <><Shade /><Header /><Big lines={['Manda pro amigo', 'que acha que é', 'COM RODO 😂']} f={f} at={0} size={100} /></>}
         {f >= tQ && <>
           <AbsoluteFill style={{background: 'rgba(10,12,16,0.65)'}} />
           <div style={{position: 'absolute', top: 300, left: 60, right: 60, textAlign: 'center', fontFamily: 'InterD', fontWeight: 900, fontSize: 64, color: '#fff', letterSpacing: -2}}>Na sua rua é...</div>
@@ -726,7 +726,7 @@ const CapaPave19: React.FC = () => (
   <AbsoluteFill style={{background: K.bg}}>
     <Bg />
     <Svg>
-      <CamG s={1.2} x={40} y={260} cx={540} cy={950}>
+      <CamG s={0.95} x={150} y={240} cx={540} cy={950}>
         <Ground off={0} />
         <Mat x0={750} off={0} f={20} />
         <Truck x={240} f={0} tilt={1} />
