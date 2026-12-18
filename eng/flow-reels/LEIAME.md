@@ -84,3 +84,9 @@ montar.py agora usa o tempo REAL de cada palavra (Whisper) em vez de estimar pel
 - Ensaio frasco de areia: subir foto real (frasco-de-areia.jpg no projeto) e pedir o frasco de cabeça pra baixo na placa, uma ação só.
 - Download no navegador embutido: às vezes abre janela "Salvar" escondida no app; o dono precisa mostrar o navegador (Ctrl+Shift+B) e clicar Salvar. Há uma tarefa no PC que move arquivos da Downloads pra ...\PROJETOS CLAUDE\TENTATIVAS DE RENDA (ex.: ENGENHARIA\CLONE TAAFT): procurar lá também.
 - montar.py sem internet pro Whisper: rodar com HF_HUB_OFFLINE=1 (senão trava tentando baixar o modelo).
+
+## Notas 18/12 (remontagem flow-10)
+- Whisper no PC: o faster-whisper novo quebra com o "av" instalado no PC ("unexpected keyword argument metadata_errors"). Solução: mandar c1..c5.wav (16 kHz mono) pra pasta e rodar asr_pc.py v2 (lê o wav com numpy, sem av) pelo rodar_whisper.bat; o dono dá os 2 cliques (o controle do computador não deixa rodar .bat).
+- montar.py lê palavras.json da pasta de trabalho (chave = nome do clipe, ex. c4.mp4) e usa esse tempo real; o terminal mostra "tempo real das palavras (Whisper)".
+- Conferir se o clipe fala SÓ a fala dele: o c2 do flow-10 falava também a frase do c4 (por isso a legenda esticou). Se o Whisper mostrar fala a mais, cortar o clipe na pausa.
+- Render HyperFrames em segundo plano é cancelado quando o shell sai: rodar em primeiro plano (timeout ~10 min).

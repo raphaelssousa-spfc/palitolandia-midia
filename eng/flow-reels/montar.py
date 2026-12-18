@@ -48,7 +48,11 @@ def place_words(words, runs):
 # 2b) tempo REAL de cada palavra (Whisper). Se nao tiver Whisper, cai no metodo antigo (place_words).
 #     Instalar no PC: pip install faster-whisper   (modelo via env WHISPER_MODEL, padrao "small")
 _MODEL = {}
-def asr_words(f):
+_PAL = json.load(open("palavras.json", encoding="utf-8")) if os.path.exists("palavras.json") else {}
+def asr_words(f, orig=None):
+    # palavras.json (feito no PC pelo asr_pc.py / rodar_whisper.bat): usa o Whisper ja rodado
+    if orig in _PAL:
+        return [(w[0], w[1], w[2]) for w in _PAL[orig]]
     sh(f"ffmpeg -v error -y -i {f} -ac 1 -ar 16000 asr.wav")
     try:
         from faster_whisper import WhisperModel
@@ -115,7 +119,7 @@ def ass_time(t):
 events = []; off = 0.0
 for i, f in enumerate(FALAS):
     words = f.split()
-    rel = align_words(words, asr_words(f"n{i}.mp4"))
+    rel = align_words(words, asr_words(f"n{i}.mp4", CLIPS[i]))
     if rel is None:
         print(f"clipe {i+1}: sem Whisper/casou pouco -> metodo antigo (pode divergir)", file=sys.stderr)
         rel = place_words(words, speech_runs(f"n{i}.mp4"))

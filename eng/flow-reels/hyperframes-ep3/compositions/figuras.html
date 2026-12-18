@@ -27,7 +27,7 @@ svg{display:block;}
   </div>
 
   <!-- 2. Corte: terra do morro vai pro vale -->
-  <div id="fg-ct" class="clip fg" data-start="9.0" data-duration="4.0" data-track-index="0">
+  <div id="fg-ct" class="clip fg" data-start="8.4" data-duration="3.0" data-track-index="0">
     <div id="fg-ct-card" class="card"><div class="bar"></div>
       <div class="lbl"><em>Corte</em> → <em>Aterro</em></div><div class="small" style="margin-top:4px">a terra do morro enche o vale</div>
       <svg width="760" height="200" viewBox="0 0 760 200" style="margin-top:10px">
@@ -44,7 +44,7 @@ svg{display:block;}
   </div>
 
   <!-- 3. Camadas de 30 cm -->
-  <div id="fg-cm" class="clip fg" data-start="18.8" data-duration="3.4" data-track-index="0">
+  <div id="fg-cm" class="clip fg" data-start="14.3" data-duration="3.4" data-track-index="0">
     <div id="fg-cm-card" class="card"><div class="bar"></div>
       <div class="row">
         <svg width="300" height="230" viewBox="0 0 300 230">
@@ -59,7 +59,7 @@ svg{display:block;}
   </div>
 
   <!-- 4. Molha + compacta -->
-  <div id="fg-rl" class="clip fg" data-start="25.6" data-duration="4.4" data-track-index="0">
+  <div id="fg-rl" class="clip fg" data-start="21.1" data-duration="4.4" data-track-index="0">
     <div id="fg-rl-card" class="card"><div class="bar"></div>
       <div class="lbl">Molha <em>+</em> compacta</div><div class="small" style="margin-top:4px">camada por camada</div>
       <svg width="760" height="170" viewBox="0 0 760 170" style="margin-top:10px">
@@ -72,7 +72,7 @@ svg{display:block;}
   </div>
 
   <!-- 5. Conta: corte = aterro -->
-  <div id="fg-bl" class="clip fg" data-start="34.6" data-duration="3.1" data-track-index="0">
+  <div id="fg-bl" class="clip fg" data-start="30.1" data-duration="3.1" data-track-index="0">
     <div id="fg-bl-card" class="card"><div class="bar"></div>
       <div class="small">A conta do engenheiro</div>
       <div class="row" style="margin-top:8px;justify-content:center">
@@ -83,7 +83,7 @@ svg{display:block;}
   </div>
 
   <!-- 6. Próximo -->
-  <div id="fg-nx" class="clip fg" data-start="37.8" data-duration="2.2" data-track-index="0">
+  <div id="fg-nx" class="clip fg" data-start="33.3" data-duration="2.2" data-track-index="0">
     <div id="fg-nx-card" class="card"><div class="bar"></div>
       <div class="small">Próximo episódio</div>
       <div class="row" style="margin-top:8px"><span class="chip">EP. 4</span><span class="lbl">Compactação<br><em>e teste</em></span></div>
@@ -101,27 +101,27 @@ function card(id, s, e) {
 card("#fg-ep-card", 0.3, 3.3);
 tl.fromTo("#fg-ep-s3", { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power2.inOut" }, 0.9);
 
-card("#fg-ct-card", 9.0, 13.0);
-tl.fromTo("#fg-ct-hill", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.4, duration: 1.4, ease: "power2.inOut" }, 9.6);
-tl.to("#fg-ct-arrow", { strokeDashoffset: 0, duration: 0.8, ease: "power1.inOut" }, 9.7);
-tl.fromTo("#fg-ct-head", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 10.45);
-tl.fromTo("#fg-ct-fill", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.2, ease: "power2.out" }, 10.4);
+card("#fg-ct-card", 8.4, 11.4);
+tl.fromTo("#fg-ct-hill", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.4, duration: 1.4, ease: "power2.inOut" }, 9);
+tl.to("#fg-ct-arrow", { strokeDashoffset: 0, duration: 0.8, ease: "power1.inOut" }, 9.1);
+tl.fromTo("#fg-ct-head", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 9.85);
+tl.fromTo("#fg-ct-fill", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.2, ease: "power2.out" }, 9.8);
 
-card("#fg-cm-card", 18.8, 22.2);
-tl.fromTo(["#fg-l1","#fg-l2","#fg-l3","#fg-l4"], { y: -240, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.35, ease: "bounce.out" }, 19.2);
+card("#fg-cm-card", 14.3, 17.7);
+tl.fromTo(["#fg-l1","#fg-l2","#fg-l3","#fg-l4"], { y: -240, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.35, ease: "bounce.out" }, 14.7);
 
-card("#fg-rl-card", 25.6, 30.0);
-tl.fromTo("#fg-rl-drops circle", { y: -30, opacity: 0 }, { y: 50, opacity: 1, duration: 0.5, stagger: 0.12, ease: "power1.in" }, 26.0);
-tl.to("#fg-rl-drops", { opacity: 0, duration: 0.2 }, 26.9);
-tl.fromTo("#fg-rl-roller", { x: 0 }, { x: 760, duration: 2.2, ease: "none" }, 27.0);
-tl.fromTo("#fg-rl-roller", { rotation: 0, transformOrigin: "0px 80px" }, { rotation: 720, duration: 2.2, ease: "none" }, 27.0);
-tl.fromTo("#fg-rl-loose", { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0, duration: 2.2, ease: "none" }, 27.0);
+card("#fg-rl-card", 21.1, 25.5);
+tl.fromTo("#fg-rl-drops circle", { y: -30, opacity: 0 }, { y: 50, opacity: 1, duration: 0.5, stagger: 0.12, ease: "power1.in" }, 21.5);
+tl.to("#fg-rl-drops", { opacity: 0, duration: 0.2 }, 22.4);
+tl.fromTo("#fg-rl-roller", { x: 0 }, { x: 760, duration: 2.2, ease: "none" }, 22.5);
+tl.fromTo("#fg-rl-roller", { rotation: 0, transformOrigin: "0px 80px" }, { rotation: 720, duration: 2.2, ease: "none" }, 22.5);
+tl.fromTo("#fg-rl-loose", { scaleX: 1, transformOrigin: "100% 50%" }, { scaleX: 0, duration: 2.2, ease: "none" }, 22.5);
 
-card("#fg-bl-card", 34.6, 37.7);
-tl.fromTo("#fg-bl-eq", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.5)" }, 35.2);
+card("#fg-bl-card", 30.1, 33.2);
+tl.fromTo("#fg-bl-eq", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.5)" }, 30.7);
 
-card("#fg-nx-card", 37.8, 40.0);
-tl.fromTo("#fg-nx-s4", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power2.inOut" }, 38.3);
+card("#fg-nx-card", 33.3, 35.5);
+tl.fromTo("#fg-nx-s4", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power2.inOut" }, 33.8);
 
 window.__timelines["figuras"] = tl;
 </script>
