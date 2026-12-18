@@ -1,0 +1,121 @@
+{
+ "duration": 28.79875,
+ "frames30": 864,
+ "source": "silence-align (cost 0.65)",
+ "segments": [
+  [
+   0.130083,
+   3.4045
+  ],
+  [
+   3.67754,
+   4.9525
+  ],
+  [
+   5.21675,
+   6.79696
+  ],
+  [
+   6.92904,
+   8.10192
+  ],
+  [
+   8.38092,
+   10.4993
+  ],
+  [
+   10.7721,
+   11.9791
+  ],
+  [
+   12.2327,
+   12.7295
+  ],
+  [
+   12.9904,
+   16.0954
+  ],
+  [
+   16.4946,
+   17.854
+  ],
+  [
+   18.1202,
+   20.0395
+  ],
+  [
+   20.3145,
+   22.4882
+  ],
+  [
+   22.7822,
+   25.5842
+  ],
+  [
+   25.86,
+   28.4505
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Peixinho dourado s\u00f3 lembra das coisas por tr\u00eas segundos.",
+   "s": 0.13,
+   "e": 3.405
+  },
+  {
+   "text": "Verdade ou mito?",
+   "s": 3.678,
+   "e": 4.952
+  },
+  {
+   "text": "Dizem que ele d\u00e1 uma volta no aqu\u00e1rio e esquece tudo.",
+   "s": 5.217,
+   "e": 8.102
+  },
+  {
+   "text": "Mas na hora da ra\u00e7\u00e3o, ele vem correndo.",
+   "s": 8.381,
+   "e": 10.499
+  },
+  {
+   "text": "E a resposta \u00e9...",
+   "s": 10.772,
+   "e": 11.979
+  },
+  {
+   "text": "Mito!",
+   "s": 12.233,
+   "e": 12.729
+  },
+  {
+   "text": "Peixinhos aprenderam a apertar uma alavanca pra comer.",
+   "s": 12.99,
+   "e": 16.095
+  },
+  {
+   "text": "E lembraram por meses!",
+   "s": 16.495,
+   "e": 17.854
+  },
+  {
+   "text": "Mais que o tio que te deve dinheiro.",
+   "s": 18.12,
+   "e": 20.04
+  },
+  {
+   "text": "Comenta: mem\u00f3ria de peixe ou elefante?",
+   "s": 20.314,
+   "e": 22.488
+  },
+  {
+   "text": "Marca o amigo que esquece o que foi fazer na cozinha.",
+   "s": 22.782,
+   "e": 25.584
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 25.86,
+   "e": 28.451
+  }
+ ]
+}

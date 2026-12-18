@@ -291,6 +291,17 @@
       "serie": "A",
       "formato": "novo (16/11) + ajustes 19/11 e 24/11",
       "status": "pendente"
+    },
+    {
+      "id": "peixe-memoria",
+      "video": "videos/peixe-memoria.mp4",
+      "capa": "videos/peixe-memoria-capa.jpg",
+      "legenda": "Peixinho dourado só lembra das coisas por 3 segundos? 🐠⏱️\nCrava a sua antes da resposta...\nE a sua memória: de peixe ou de elefante? 👇\nSegue @palitolandia.ia pra ver o próximo.\n#verdadeoumito #peixe #curiosidades #vocesabia #memoria",
+      "comentario": "Memória de peixe ou de elefante: qual é a sua? 👇",
+      "episodio": 6,
+      "serie": "B",
+      "formato": "serie B (18/11) + ajustes 24/11",
+      "status": "pendente"
     }
   ]
 }
