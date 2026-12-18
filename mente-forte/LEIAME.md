@@ -4,7 +4,7 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
-- Voz **pm_santa** (já é o padrão do fazer.py). Legenda queimada no vídeo (sempre a versão com legenda).
+- Voz **pf_dora**, velocidade 0.92 (mudança pedida pelo dono em 18/12/2026: voz mais emotiva; já é o padrão do fazer.py; `"voz"` e `"vel"` no video.json mudam). Antes era pm_santa. Legenda queimada no vídeo (sempre a versão com legenda).
 - **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
 - Tamanho (pedido do dono 04/12): vídeos de uns 30 s (28–35 s). Umas 10 frases de conteúdo + 2 de CTA, 7 a 8 fotos (troca de cena a cada 3–5 s).
   Estrutura: gancho forte → a dor (2–3 frases) → a virada com fé (versículo ou frase forte) → o que fazer agora → esperança → CTA. Frases curtas, português simples, nada de clichê de coach.
@@ -26,6 +26,21 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   (vídeo final, roteiro.txt, legenda.txt, fotos/). Uma pasta nova por vídeo. Não apagar nada do PC.
 - Legenda do post: NOVA a cada vídeo, ligada ao tema, jeito de gente falando (sem cara de IA, sem "transforme", sem lista).
   1–2 frases curtas + 1 pedido de comentário + 5 a 7 hashtags (#fe #superacao #reflexao #motivacao + 2–3 do tema). Sem @ de ninguém.
+
+## TOM EMOCIONAL (pedido do dono 18/12/2026 — manda mais que qualquer número de frases acima ou no texto da tarefa)
+O dono achou os vídeos genéricos, fracos e sem gancho. Cada vídeo agora tem que TOCAR O CORAÇÃO: fazer refletir, chorar, pensar e compartilhar.
+- Nada de frase de efeito solta nem clichê de coach ("seu limite é mentira", "o limite de hoje é o aquecimento de amanhã" = exemplo do que NÃO fazer).
+- Conte uma CENA concreta e humana, em 2ª pessoa, com detalhe que a pessoa reconhece e sente na garganta:
+  a mãe que fingiu que já tinha comido, o pai que nunca disse "eu te amo" mas acordava às 4h, ligar pra alguém que não atende mais,
+  o quarto escuro depois de chorar baixinho pra ninguém ouvir, a oração que você faz sem saber o que pedir, a cadeira vazia na mesa.
+- Estrutura: 1) gancho que dá um nó (uma verdade dolorosa ou pergunta que ninguém faz: "Quando foi a última vez que alguém te perguntou se você está bem de verdade?")
+  → 2) a cena específica (3–4 frases curtas, sensoriais) → 3) a virada: Deus estava ali / você não estava sozinho (versículo da Almeida CURTO e certo, com livro e número)
+  → 4) uma frase final que fica ecoando (verdade simples, sem moral de professor) → 5) CTA pessoal: "Manda pra alguém que você ama / pra quem tá passando por isso" + "E segue o Mente Forte."
+- Tamanho: 10 a 12 frases, uns 30–35 s, 7 a 8 fotos (as regras de cima valem). Frases curtas, ritmo de quem fala baixinho, com pausa.
+- Legenda do post: 1–2 frases que continuam a emoção + pergunta que faça a pessoa escrever algo pessoal (não só "comenta amém") + 5 hashtags.
+- Fotos: gente de verdade, mãos, janela, luz fraca, igreja/terço/Bíblia, mesa, estrada. Nada de paisagem genérica de montanha.
+- Antes de renderizar, releia o roteiro e pergunte: "isso faria alguém mandar pra mãe?" Se não, reescreva.
+- Temas da fila que viram cena: troque os abstratos por situações (ex.: "Quem te viu no chão vai te ver de pé" → alguém que levantou depois de perder tudo e a mãe orando na cozinha).
 
 ## Passo a passo
 1. Tema: o 1º de `estado.json` → `fila_temas` (se acabar, invente um novo no mesmo estilo: dor do dia a dia + virada de fé/força).

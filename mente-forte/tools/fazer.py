@@ -11,7 +11,7 @@ A pasta tem:
               - clipes: cada clipe cobre as frases listadas (índices), começando no segundo "inicio" do clipe.
                 Todas as frases antes do CTA precisam de um clipe. O CTA usa o fundo escuro com a logo grande.
   clipes/<arquivo>  os MP4 verticais do Pexels.
-Voz: pm_santa (padrão do dono). Legenda branca com palavras douradas no terço de cima, logo + @mentefortefe fixos
+Voz: pf_dora, mais emotiva (padrão desde 18/12/2026; vel 0.92). Legenda branca com palavras douradas no terço de cima, logo + @mentefortefe fixos
 na zona segura (acima da legenda do TikTok, longe dos botões da direita).
 """
 import json, math, os, random, re, subprocess, sys, wave
@@ -35,7 +35,7 @@ def dur(p):
 # ---------------------------------------------------------------- narração + tempos
 def narracao(d, cfg):
     open(f"{d}/script.txt", "w").write("\n".join(cfg["frases"]) + "\n")
-    run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pm_santa")])
+    run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pf_dora"), "--vel", str(cfg.get("vel", 0.92))])
     run([sys.executable, f"{HERE}/timing.py", f"{d}/voice.wav", f"{d}/script.txt", "--out", f"{d}/work"])
     P = json.load(open(f"{d}/work/phrases.json"))
     if len(P["phrases"]) != len(cfg["frases"]):
