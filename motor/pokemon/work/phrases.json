@@ -1,0 +1,117 @@
+{
+ "duration": 27.647083,
+ "frames30": 829,
+ "source": "silence-align (cost 0.33)",
+ "segments": [
+  [
+   0.130167,
+   2.45887
+  ],
+  [
+   2.70946,
+   6.29979
+  ],
+  [
+   6.60354,
+   9.49971
+  ],
+  [
+   9.78333,
+   10.8406
+  ],
+  [
+   11.1055,
+   11.914
+  ],
+  [
+   12.164,
+   13.9705
+  ],
+  [
+   14.1385,
+   15.824
+  ],
+  [
+   16.1043,
+   17.4853
+  ],
+  [
+   17.7712,
+   18.9264
+  ],
+  [
+   19.2123,
+   21.0203
+  ],
+  [
+   21.3467,
+   24.4435
+  ],
+  [
+   24.7084,
+   27.2989
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O que veio primeiro: o Pok\u00e9mon ou o G\u00fagou?",
+   "s": 0.13,
+   "e": 2.459
+  },
+  {
+   "text": "Parece f\u00e1cil: sem G\u00fagou, como algu\u00e9m ia achar dica de Pok\u00e9mon?",
+   "s": 2.709,
+   "e": 6.3
+  },
+  {
+   "text": "E o Pok\u00e9mon tem cara de coisa de crian\u00e7a de hoje.",
+   "s": 6.604,
+   "e": 9.5
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 9.783,
+   "e": 10.841
+  },
+  {
+   "text": "O Pok\u00e9mon!",
+   "s": 11.105,
+   "e": 11.914
+  },
+  {
+   "text": "Mil novecentos e noventa e seis:",
+   "s": 12.164,
+   "e": 13.97
+  },
+  {
+   "text": "dois anos e meio antes do G\u00fagou.",
+   "s": 14.139,
+   "e": 15.824
+  },
+  {
+   "text": "Quem travava no jogo...",
+   "s": 16.104,
+   "e": 17.485
+  },
+  {
+   "text": "ligava pro primo!",
+   "s": 17.771,
+   "e": 18.926
+  },
+  {
+   "text": "Comenta: Pikatch\u00fa ou Charm\u00e2nder?",
+   "s": 19.212,
+   "e": 21.02
+  },
+  {
+   "text": "Manda pro amigo que joga Pok\u00e9mon G\u00f4u at\u00e9 em casamento.",
+   "s": 21.347,
+   "e": 24.444
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 24.708,
+   "e": 27.299
+  }
+ ]
+}

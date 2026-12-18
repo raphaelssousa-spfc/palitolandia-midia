@@ -1,4 +1,4 @@
 # Próximo episódio (série A — uso interno, sem teaser no vídeo nem na legenda)
-numero: 18
-tema: O Pokémon é mais velho que o Google (Pokémon Red/Green, Japão, 27/02/1996 x Google fundado em 04/09/1998 — 2 anos e meio antes; conferido: Smithsonian, Wikipedia "Pokémon Red, Blue, and Yellow"; Google: data oficial de fundação). Tema famoso (jogo + site que todo mundo usa).
-pergunta_inicial: "O que veio primeiro: o Pokémon ou o Google?"
+numero: 19
+tema: O Pelé foi campeão do mundo antes da TV colorida chegar no Brasil (1ª Copa do Pelé 29/06/1958 x 1ª transmissão oficial em cores no Brasil 19/02/1972, Festa da Uva, Caxias do Sul; sistema oficializado 31/03/1972 — 14 anos; conferido: Agência Brasil, "Primeira transmissão em cores na TV completa 50 anos"). Tema famoso e brasileiro. Obs.: o próximo vídeo da fila deve ser TEMA QUENTE; se o PM #19 cair nessa vez, troque por um tema quente e deixe o Pelé pro seguinte.
+pergunta_inicial: "O que veio primeiro: o Pelé campeão do mundo ou a TV colorida no Brasil?"

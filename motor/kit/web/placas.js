@@ -855,3 +855,190 @@ export const chat67 = (p, n = 6) => { const g = p.g; g.save(); g.strokeStyle = K
   g.lineWidth = 5; M.slice(0, n).forEach(([s, me], i) => { const y = 230 + i * 88, w = me ? 120 : 260, x = me ? 430 - w : 160;
     g.fillStyle = me ? '#7fe08a' : '#fff'; g.beginPath(); g.roundRect(x, y, w, 64, 18); g.fill(); g.stroke(); txt(g, s, x + w / 2, y + 33, me ? 38 : 28, K); });
   g.restore(); };
+// ---- Parece Mentira #18 (Pokémon x Google) e Verdade ou Mito #6 (peixinho dourado) — projetos motor/pokemon e motor/peixe ----
+const clipCard = (g) => { g.save(); g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.clip(); };
+const endCard = (g) => { g.restore(); g.lineWidth = 12; g.strokeStyle = K; g.beginPath(); g.roundRect(16, 120, 560, 700, 40); g.stroke(); };
+const bubble = (g, x, y, w, h, s, sz = 40, tail = -1) => { g.save(); g.lineWidth = 8; g.strokeStyle = K; g.fillStyle = '#fff';
+  g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, 26); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(x + tail * 30, y + h / 2 - 4); g.lineTo(x + tail * 70, y + h / 2 + 40); g.lineTo(x + tail * 0, y + h / 2 - 4); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#fff'; g.fillRect(x + tail * 34 - (tail > 0 ? 34 : 0) + 4, y + h / 2 - 12, 26, 12);
+  String(s).split('\n').forEach((l, i, a) => txt(g, l, x, y + (i - (a.length - 1) / 2) * sz * 1.15, sz, K)); g.restore(); };
+// boneco palito simples: o = {shirt, skin, hat:'cap'|'bow'|'veil'|null, stache, arms:[angL, angR] (rad, 0 = pra baixo), mood:'happy'|'sad'|'shock'|'angry'|'whistle', specs}
+export const guy = (g, x, y, s = 1, o = {}) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = K; g.lineWidth = 12;
+  const sk = o.skin || '#ffe0c0', [aL, aR] = o.arms || [0.3, -0.3];
+  g.beginPath(); g.moveTo(-30, 0); g.lineTo(-14, -110); g.moveTo(30, 0); g.lineTo(14, -110); g.stroke();
+  g.fillStyle = o.shirt || '#2f6fb2'; g.beginPath(); if (o.hat === 'veil') { g.moveTo(-70, -60); g.lineTo(70, -60); g.lineTo(36, -235); g.lineTo(-36, -235); g.closePath(); } else g.roundRect(-40, -235, 80, 135, 24); g.fill(); g.stroke();
+  for (const [sx, a] of [[-1, aL], [1, aR]]) { const hx = sx * 34 + Math.sin(a) * 110 * sx, hy = -215 + Math.cos(a) * 110; g.beginPath(); g.moveTo(sx * 34, -215); g.lineTo(hx, hy); g.stroke();
+    g.fillStyle = sk; g.beginPath(); g.arc(hx, hy, 15, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); g.lineWidth = 12; }
+  if (o.hat === 'bow') { g.fillStyle = K; g.beginPath(); g.moveTo(0, -228); g.lineTo(-24, -244); g.lineTo(-24, -212); g.closePath(); g.moveTo(0, -228); g.lineTo(24, -244); g.lineTo(24, -212); g.closePath(); g.fill(); }
+  g.fillStyle = sk; g.beginPath(); g.arc(0, -295, 55, 0, 7); g.fill(); g.stroke();
+  if (o.hat === 'cap') { g.fillStyle = o.capCol || '#d8322f'; g.beginPath(); g.arc(0, -310, 55, Math.PI, 0); g.closePath(); g.fill(); g.stroke(); g.beginPath(); g.moveTo(40, -314); g.lineTo(104, -310); g.stroke(); }
+  if (o.hat === 'veil') { g.fillStyle = 'rgba(255,255,255,0.85)'; g.beginPath(); g.moveTo(-50, -330); g.quadraticCurveTo(0, -370, 50, -330); g.lineTo(80, -150); g.lineTo(-80, -150); g.closePath(); g.fill(); g.lineWidth = 6; g.stroke(); g.lineWidth = 12;
+    g.fillStyle = sk; g.beginPath(); g.arc(0, -295, 49, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); g.lineWidth = 12; g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(0, -350, 14, 0, 7); g.fill(); g.lineWidth = 5; g.stroke(); g.lineWidth = 12; }
+  const m = o.mood || 'happy'; g.fillStyle = K;
+  if (m === 'angry') { g.lineWidth = 7; g.beginPath(); g.moveTo(-34, -322); g.lineTo(-8, -310); g.moveTo(34, -322); g.lineTo(8, -310); g.stroke(); }
+  for (const ex of [-20, 20]) { g.beginPath(); g.arc(ex, -300, m === 'shock' ? 10 : 7, 0, 7); g.fill(); }
+  if (o.specs) { g.lineWidth = 5; for (const ex of [-20, 20]) { g.beginPath(); g.arc(ex, -300, 16, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-4, -300); g.lineTo(4, -300); g.stroke(); }
+  if (o.stache) { g.fillStyle = '#5a371f'; g.beginPath(); g.ellipse(-14, -276, 18, 8, 0.2, 0, 7); g.ellipse(14, -276, 18, 8, -0.2, 0, 7); g.fill(); }
+  g.lineWidth = 6; g.strokeStyle = K;
+  if (m === 'happy') { g.fillStyle = '#c0304a'; g.beginPath(); g.arc(0, -272, 18, 0, Math.PI); g.closePath(); g.fill(); g.stroke(); }
+  else if (m === 'sad') { g.beginPath(); g.arc(0, -255, 16, Math.PI * 1.15, Math.PI * 1.85); g.stroke(); }
+  else if (m === 'shock') { g.fillStyle = '#c0304a'; g.beginPath(); g.ellipse(0, -266, 12, 16, 0, 0, 7); g.fill(); g.stroke(); }
+  else if (m === 'angry') { g.beginPath(); g.moveTo(-16, -262); g.lineTo(16, -262); g.stroke(); }
+  else if (m === 'whistle') { g.beginPath(); g.arc(8, -266, 8, 0, 7); g.stroke(); }
+  g.restore(); };
+// monstrinho ORIGINAL (bolinha azul-piscina com broto na cabeça, olhão); t = balanço
+export const mon = (g, x, y, s = 1, t = 0, mood = 0) => { g.save(); g.translate(x, y + Math.abs(Math.sin(t * 3)) * -14 * s); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = K; g.lineWidth = 9;
+  g.fillStyle = '#3fc1b0'; g.beginPath(); g.ellipse(-30, 0, 22, 12, 0, 0, 7); g.ellipse(30, 0, 22, 12, 0, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.ellipse(0, -60, 70, 62, 0, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#e8fff8'; g.beginPath(); g.ellipse(0, -44, 40, 32, 0, 0, 7); g.fill();
+  g.strokeStyle = K; g.beginPath(); g.moveTo(0, -122); g.quadraticCurveTo(-6, -150, 6, -162); g.stroke();
+  g.fillStyle = '#6fcf4a'; g.beginPath(); g.ellipse(26, -162, 24, 12, -0.5 + 0.2 * Math.sin(t * 4), 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#fff'; for (const ex of [-24, 24]) { g.beginPath(); g.arc(ex, -76, 19, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); }
+  g.fillStyle = K; for (const ex of [-20, 28]) { g.beginPath(); g.arc(ex, -74, 9, 0, 7); g.fill(); }
+  g.fillStyle = '#fff'; for (const ex of [-17, 31]) { g.beginPath(); g.arc(ex, -78, 3.5, 0, 7); g.fill(); }
+  g.fillStyle = '#ff8ab0'; for (const ex of [-44, 44]) { g.beginPath(); g.ellipse(ex, -54, 10, 6, 0, 0, 7); g.fill(); }
+  g.strokeStyle = K; g.lineWidth = 6; g.beginPath(); if (mood < 0) g.arc(0, -36, 10, Math.PI * 1.15, Math.PI * 1.85); else g.arc(0, -50, 12, 0.2, Math.PI - 0.2); g.stroke();
+  g.restore(); };
+// videogame portátil genérico (cinza) com o monstrinho na tela; t = tempo
+export const handheld = (g, x, y, s = 1, t = 0, withMon = true) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 10;
+  g.fillStyle = '#c9c6c0'; g.beginPath(); g.roundRect(-110, -170, 220, 340, [22, 22, 60, 22]); g.fill(); g.stroke();
+  g.fillStyle = '#5a5a6a'; g.beginPath(); g.roundRect(-90, -150, 180, 140, 14); g.fill(); g.stroke();
+  g.fillStyle = '#a7c46a'; g.beginPath(); g.roundRect(-70, -135, 140, 110, 6); g.fill();
+  if (withMon) { g.save(); g.beginPath(); g.roundRect(-70, -135, 140, 110, 6); g.clip(); mon(g, 0, -32, 0.55, t); g.restore(); }
+  g.fillStyle = K; g.beginPath(); g.roundRect(-80, 40, 60, 20, 4); g.roundRect(-60, 20, 20, 60, 4); g.fill();
+  g.fillStyle = '#a8323a'; for (const [bx, by] of [[40, 60], [76, 36]]) { g.beginPath(); g.arc(bx, by, 17, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); }
+  txt(g, 'GAME', 0, 120, 30, '#5a5a6a'); g.restore(); };
+// barra de busca genérica (sem logotipo): texto digitado até n letras, cursor piscando
+export const searchBar = (g, x, y, w, s, n = 99, t = 0) => { g.save(); g.lineWidth = 8; g.strokeStyle = K; g.fillStyle = '#fff';
+  g.beginPath(); g.roundRect(x - w / 2, y - 38, w, 76, 38); g.fill(); g.stroke();
+  g.lineWidth = 7; g.beginPath(); g.arc(x - w / 2 + 44, y - 6, 15, 0, 7); g.stroke(); g.beginPath(); g.moveTo(x - w / 2 + 55, y + 5); g.lineTo(x - w / 2 + 68, y + 18); g.stroke();
+  const vis = s.slice(0, n); txt(g, vis, x - w / 2 + 84, y + 2, 30, '#333', 'left');
+  if (Math.floor(t * 2) % 2 === 0) { g.font = 'bold 30px DejaVu Sans, sans-serif'; const cw = g.measureText(vis).width; g.fillStyle = '#2f6fb2'; g.fillRect(x - w / 2 + 88 + cw, y - 20, 5, 40); }
+  g.restore(); };
+// GANCHO PM #18: o monstrinho pulou do videogame e está "pesquisando" numa barra de busca com lupa gigante
+export const monSearch = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd36a', '#fff5d8'); clipCard(g);
+  for (let k = 0; k < 10; k++) { const a = k * 0.628 + t * 0.2; g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 22; g.beginPath(); g.moveTo(296 + Math.cos(a) * 90, 640 + Math.sin(a) * 90); g.lineTo(296 + Math.cos(a) * 420, 640 + Math.sin(a) * 420); g.stroke(); }
+  handheld(g, 170, 640, 0.95, t, false);
+  g.fillStyle = '#a7c46a'; g.strokeStyle = K; g.lineWidth = 6;
+  searchBar(g, 300, 450, 500, 'como passar de fase?', Math.floor((t * 6) % 30), t);
+  mon(g, 400, 780, 1.15, t);
+  g.save(); g.translate(470, 640 + 8 * Math.sin(t * 2)); g.rotate(-0.5); g.strokeStyle = K; g.lineWidth = 14; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 110); g.stroke();
+  g.fillStyle = 'rgba(190,230,255,0.55)'; g.beginPath(); g.arc(0, -50, 52, 0, 7); g.fill(); g.lineWidth = 12; g.stroke(); g.restore();
+  endCard(g); g.restore(); };
+// pista 1: criança travada no jogo, sem internet ("SEM SINAL") e suando
+export const stuckKid = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.fillStyle = '#c99a6a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  guy(g, 210, 770, 1.05, { shirt: '#e0453a', hat: 'cap', capCol: '#2f6fb2', arms: [2.3, -2.3], mood: 'sad' });
+  handheld(g, 215, 655, 0.42, t);
+  g.fillStyle = '#7fd0ff'; g.lineWidth = 4; for (const [dx, k] of [[-90, 0], [80, 0.5]]) { const yy = 420 + ((t * 0.8 + k) % 1) * 40; g.beginPath(); g.moveTo(210 + dx, yy - 16); g.quadraticCurveTo(210 + dx + 12, yy + 4, 210 + dx, yy + 8); g.quadraticCurveTo(210 + dx - 12, yy + 4, 210 + dx, yy - 16); g.fill(); g.stroke(); }
+  g.save(); g.translate(440, 560); g.lineWidth = 9; g.fillStyle = '#5a5a6a'; g.beginPath(); g.roundRect(-70, -110, 140, 120, 12); g.fill(); g.stroke(); g.fillStyle = '#d9e4ee'; g.beginPath(); g.roundRect(-58, -98, 116, 84, 6); g.fill();
+  g.fillStyle = '#5a5a6a'; g.fillRect(-90, 10, 180, 20); g.strokeRect(-90, 10, 180, 20); g.lineWidth = 6; g.strokeStyle = '#a8323a'; g.beginPath(); g.moveTo(-24, -80); g.lineTo(24, -32); g.moveTo(24, -80); g.lineTo(-24, -32); g.stroke(); g.restore();
+  txt(g, 'SEM SINAL', 440, 620, 34, '#a8323a');
+  endCard(g); g.restore(); };
+// pista 2: criança de hoje caçando o monstrinho com o celular na rua
+export const modernKid = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#7fc7ff', '#dff2ff'); clipCard(g);
+  g.fillStyle = '#9aa0b0'; g.fillRect(16, 740, 560, 80); g.strokeRect(16, 740, 560, 80); g.fillStyle = '#ffd23f'; for (let k = 0; k < 5; k++) g.fillRect(30 + k * 120, 776, 60, 10);
+  guy(g, 180, 760, 1.0, { shirt: '#7b3fe4', hat: 'cap', capCol: '#1f9d55', arms: [0.4, -2.0], mood: 'happy' });
+  g.save(); g.translate(290, 470); g.rotate(0.15); g.fillStyle = K; g.beginPath(); g.roundRect(-40, -70, 80, 140, 14); g.fill(); g.fillStyle = '#a8e0ff'; g.beginPath(); g.roundRect(-32, -58, 64, 112, 8); g.fill(); mon(g, 0, 40, 0.32, t); g.restore();
+  mon(g, 440, 700, 0.9, t + 1);
+  for (let k = 0; k < 6; k++) { const a = k * 1.05 + t * 2, r = 110 + 10 * Math.sin(t * 5 + k); g.fillStyle = '#ffd23f'; g.save(); g.translate(440 + Math.cos(a) * r, 620 + Math.sin(a) * r * 0.6); g.rotate(a); g.fillRect(-8, -8, 16, 16); g.strokeStyle = K; g.lineWidth = 4; g.strokeRect(-8, -8, 16, 16); g.restore(); }
+  endCard(g); g.restore(); };
+// piada PM #18: criança de 1996 ligando pro primo no telefone de fio pra pedir dica
+export const primo = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffb3c7', '#fff0f4'); clipCard(g);
+  g.fillStyle = '#c99a6a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  g.fillStyle = '#8a5a34'; g.fillRect(380, 620, 170, 140); g.strokeRect(380, 620, 170, 140);
+  g.save(); g.translate(465, 590); g.fillStyle = '#d8322f'; g.beginPath(); g.roundRect(-60, -30, 120, 60, 14); g.fill(); g.lineWidth = 8; g.stroke(); g.fillStyle = '#fff'; g.beginPath(); g.arc(0, 0, 20, 0, 7); g.fill(); g.stroke(); g.restore();
+  g.lineWidth = 5; g.beginPath(); g.moveTo(420, 600); for (let k = 0; k <= 10; k++) g.lineTo(420 - k * 14, 560 - k * 10 + (k % 2 ? 10 : -10)); g.stroke();
+  guy(g, 220, 770, 1.05, { shirt: '#2f6fb2', hat: 'cap', capCol: '#ffd23f', arms: [0.9, -2.6], mood: 'happy' });
+  g.save(); g.translate(290, 430); g.rotate(-0.4); g.fillStyle = '#d8322f'; g.lineWidth = 8; g.beginPath(); g.roundRect(-18, -50, 36, 100, 14); g.fill(); g.stroke(); g.restore();
+  handheld(g, 120, 640, 0.42, t);
+  bubble(g, 296, 225, 500, 130, 'ALÔ, PRIMO?\nCOMO PASSA DE FASE?', 32, -1);
+  endCard(g); g.restore(); };
+// manda PM #18: noivo jogando no celular no altar, noiva brava, monstrinho no bolo
+export const wedding = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#f5e6ff', '#fffaff'); clipCard(g);
+  g.lineWidth = 10; g.strokeStyle = '#ffb3c7'; for (let k = 0; k < 7; k++) { g.beginPath(); g.arc(60 + k * 80, 150, 40, 0, Math.PI); g.stroke(); } g.strokeStyle = K;
+  g.fillStyle = '#e8d6c0'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  guy(g, 170, 780, 1.0, { shirt: '#ffffff', skin: '#ffe0c0', hat: 'veil', arms: [1.4, -1.4], mood: 'angry' });
+  guy(g, 400, 780, 1.0, { shirt: '#2a2a3a', hat: 'bow', arms: [0.3, -2.4], mood: 'happy' });
+  g.save(); g.translate(470, 470); g.fillStyle = K; g.beginPath(); g.roundRect(-34, -60, 68, 120, 12); g.fill(); g.fillStyle = '#a8e0ff'; g.beginPath(); g.roundRect(-27, -50, 54, 96, 6); g.fill(); mon(g, 0, 34, 0.26, t); g.restore();
+  mon(g, 300, 300 + 10 * Math.sin(t * 2), 0.6, t);
+  if (Math.floor(t * 2) % 2 === 0) { g.save(); g.translate(170, 370); g.rotate(-0.1); txt(g, 'SÉRIO?!', 0, 0, 50, '#d8322f'); g.restore(); }
+  endCard(g); g.restore(); };
+// ---- peixinho dourado (VoM #6) ----
+export const fish = (g, x, y, s = 1, t = 0, o = {}) => { g.save(); g.translate(x, y); g.scale(s * (o.dir || 1), s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 9;
+  const w = Math.sin(t * 8) * 0.35;
+  g.fillStyle = '#ff8a1f'; g.save(); g.translate(-70, 0); g.rotate(w); g.beginPath(); g.moveTo(10, 0); g.lineTo(-60, -50); g.quadraticCurveTo(-40, 0, -60, 50); g.closePath(); g.fill(); g.stroke(); g.restore();
+  g.beginPath(); g.moveTo(-10, -50); g.quadraticCurveTo(10, -95, 40, -52); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.ellipse(0, 0, 85, 56, 0, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#ffc46a'; g.beginPath(); g.ellipse(10, 18, 50, 22, 0, 0, 7); g.fill();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(42, -14, 20, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); g.fillStyle = K; g.beginPath(); g.arc(48, -12, 9, 0, 7); g.fill();
+  if (o.specs) { g.lineWidth = 5; g.beginPath(); g.arc(42, -14, 26, 0, 7); g.stroke(); }
+  g.lineWidth = 6; g.beginPath(); if (o.mood === 'o') { g.arc(76, 12, 8, 0, 7); } else g.arc(68, 8, 12, 0.3, Math.PI - 0.6); g.stroke();
+  g.restore(); };
+const bowl = (g, cx, cy, r) => { g.save(); g.lineWidth = 12; g.strokeStyle = K; g.fillStyle = 'rgba(160,220,255,0.55)'; g.beginPath(); g.arc(cx, cy, r, -Math.PI * 0.32, Math.PI * 1.32); g.fill(); g.stroke();
+  g.fillStyle = '#6fcf4a'; for (const dx of [-r * 0.5, -r * 0.3]) { g.beginPath(); g.moveTo(cx + dx, cy + r * 0.9); g.quadraticCurveTo(cx + dx - 30, cy + r * 0.4, cx + dx + 10, cy + r * 0.1); g.quadraticCurveTo(cx + dx + 10, cy + r * 0.5, cx + dx + 20, cy + r * 0.9); g.fill(); g.lineWidth = 6; g.stroke(); }
+  g.restore(); };
+const postit = (g, x, y, rot, s, col = '#fff07a') => { g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = col; g.strokeStyle = K; g.lineWidth = 6; g.fillRect(-70, -50, 140, 100); g.strokeRect(-70, -50, 140, 100);
+  s.split('\n').forEach((l, i, a) => txt(g, l, 0, (i - (a.length - 1) / 2) * 30, 24, K)); g.restore(); };
+// GANCHO VoM #6: aquário cheio de post-its de lembrete, peixe dando voltas
+export const bowlHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe6a6', '#fff8e8'); clipCard(g);
+  g.fillStyle = '#b07a4a'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  bowl(g, 296, 590, 185);
+  const a = t * 1.2, fx = 296 + Math.cos(a) * 95, fy = 600 + Math.sin(a) * 45; fish(g, fx, fy, 0.75, t, { dir: Math.sin(a) > 0 ? -1 : 1 });
+  for (let k = 0; k < 3; k++) { const u = (t * 0.5 + k / 3) % 1; g.strokeStyle = K; g.lineWidth = 4; g.fillStyle = 'rgba(255,255,255,0.7)'; g.beginPath(); g.arc(250 + k * 50, 700 - u * 260, 8 + k * 2, 0, 7); g.fill(); g.stroke(); }
+  postit(g, 120, 470, -0.2, 'VOCÊ É\nUM PEIXE');
+  postit(g, 470, 500, 0.18, 'NOME:\nDOURADO', '#a8f0c0');
+  postit(g, 430, 690, -0.1, 'NÃO\nESQUECE!', '#ffb3c7');
+  endCard(g); g.restore(); };
+// pista 1: dá a volta e diz "OI! PRAZER!" de novo
+export const lap = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.fillStyle = '#b07a4a'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  bowl(g, 296, 590, 185);
+  const a = t * 1.6, fx = 296 + Math.cos(a) * 100, fy = 600 + Math.sin(a) * 50; fish(g, fx, fy, 0.75, t, { dir: Math.sin(a) > 0 ? -1 : 1 });
+  fish(g, 380, 640, 0.45, t + 2, { dir: -1, mood: 'o' });
+  if (Math.cos(a) < -0.3) bubble(g, 220, 300, 300, 100, 'OI! PRAZER!', 40, 1);
+  txt(g, 'VOLTA Nº ' + (1 + Math.floor(a / 6.283 + 0.5)), 296, 800, 30, '#fff');
+  endCard(g); g.restore(); };
+// pista 2: hora da ração — mão joga ração e o peixe vem correndo
+export const racao = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.fillStyle = 'rgba(80,170,230,0.5)'; g.fillRect(16, 430, 560, 390); g.lineWidth = 8; g.beginPath(); for (let x = 16; x <= 576; x += 20) g.lineTo(x, 430 + 6 * Math.sin(x * 0.05 + t * 4)); g.stroke();
+  g.save(); g.translate(330, 230); g.rotate(0.3); g.fillStyle = '#ffe0c0'; g.lineWidth = 10; g.beginPath(); g.roundRect(-40, -140, 80, 160, 30); g.fill(); g.stroke(); g.restore();
+  g.fillStyle = '#a0522d'; g.lineWidth = 4; for (let k = 0; k < 7; k++) { const u = (t * 0.7 + k / 7) % 1; g.beginPath(); g.arc(300 + (k % 3) * 18 - 18, 300 + u * 160, 8, 0, 7); g.fill(); g.stroke(); }
+  const u = (t * 0.6) % 1, fx = 520 - u * 260; fish(g, fx, 520 - u * 50, 0.85, t * 2, { dir: -1, mood: 'o' });
+  g.strokeStyle = '#fff'; g.lineWidth = 8; for (let k = 0; k < 3; k++) { g.beginPath(); g.moveTo(fx + 110, 490 - u * 50 + k * 30); g.lineTo(fx + 180, 490 - u * 50 + k * 30); g.stroke(); }
+  txt(g, 'HORA DA RAÇÃO!', 296, 760, 42, '#1a1030');
+  endCard(g); g.restore(); };
+// virada: peixe aperta a alavanca e cai comida; calendário passando meses (m = 0..3)
+export const lever = (p, t = 0, m = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9f0d8', '#f0fff5'); clipCard(g);
+  g.fillStyle = 'rgba(80,170,230,0.45)'; g.fillRect(16, 470, 560, 350);
+  const push = Math.max(0, Math.sin(t * 3)), lx = 300;
+  g.fillStyle = '#9aa0b0'; g.lineWidth = 10; g.fillRect(lx - 30, 470, 60, 40); g.strokeRect(lx - 30, 470, 60, 40);
+  g.save(); g.translate(lx, 510); g.rotate(-0.3 + push * 0.5); g.lineWidth = 12; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 120); g.stroke(); g.fillStyle = '#d8322f'; g.beginPath(); g.arc(0, 130, 20, 0, 7); g.fill(); g.lineWidth = 8; g.stroke(); g.restore();
+  fish(g, lx - 170 + push * 60, 650, 0.85, t * 2, { dir: 1 });
+  if (push > 0.6) { g.fillStyle = '#a0522d'; g.lineWidth = 4; for (let k = 0; k < 3; k++) { g.beginPath(); g.arc(lx + 50 + k * 16, 520 + (push - 0.6) * 300 + k * 10, 8, 0, 7); g.fill(); g.stroke(); } }
+  g.save(); g.translate(470, 290); g.rotate(0.06); g.fillStyle = '#fff'; g.lineWidth = 8; g.fillRect(-80, -90, 160, 170); g.strokeRect(-80, -90, 160, 170); g.fillStyle = '#d8322f'; g.fillRect(-80, -90, 160, 42); g.strokeRect(-80, -90, 160, 42);
+  txt(g, m <= 1 ? 'MÊS' : 'MESES', 0, -68, 26, '#fff'); txt(g, String(Math.max(1, m)), 0, 10, 80, K); g.restore();
+  txt(g, 'AINDA LEMBRA!', 215, 300, 36, '#1f9d55');
+  endCard(g); g.restore(); };
+// piada VoM #6: o tio que deve dinheiro "esqueceu"; o peixe de óculos com a anotação
+export const tio = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd9a8', '#fff3e0'); clipCard(g);
+  g.fillStyle = '#b07a4a'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  guy(g, 190, 780, 1.05, { shirt: '#1f9d55', stache: true, arms: [0.9 + 0.1 * Math.sin(t * 3), -0.9], mood: 'whistle' });
+  g.fillStyle = '#fff'; g.lineWidth = 6; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(190 + sx * 40, 650); g.lineTo(190 + sx * 62, 690); g.lineTo(190 + sx * 30, 690); g.closePath(); g.fill(); g.stroke(); }
+  g.fillStyle = K; for (let k = 0; k < 2; k++) { const u = (t * 0.6 + k / 2) % 1; g.globalAlpha = 1 - u; txt(g, '♪', 270 + u * 50, 410 - u * 80, 40, K); } g.globalAlpha = 1;
+  bubble(g, 250, 250, 380, 100, 'QUE DINHEIRO?', 36, 1);
+  g.save(); g.lineWidth = 10; g.fillStyle = 'rgba(160,220,255,0.55)'; g.beginPath(); g.arc(450, 680, 95, 0, 7); g.fill(); g.stroke(); g.restore();
+  fish(g, 440, 690, 0.55, t, { dir: -1, specs: true });
+  postit(g, 455, 500, 0.12, 'TIO:\nR$ 50', '#fff07a');
+  endCard(g); g.restore(); };
+// manda VoM #6: amigo na cozinha, geladeira aberta, "O QUE EU VIM FAZER AQUI?"
+export const cozinha = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#e6f2f8', '#ffffff'); clipCard(g);
+  g.fillStyle = '#d9e4ee'; g.fillRect(16, 760, 560, 60); g.lineWidth = 4; for (let x = 16; x < 576; x += 70) { g.beginPath(); g.moveTo(x, 760); g.lineTo(x, 820); g.stroke(); } g.lineWidth = 12;
+  g.fillStyle = '#f5f8fb'; g.fillRect(360, 320, 190, 440); g.strokeRect(360, 320, 190, 440); g.fillStyle = '#fff8c0'; g.fillRect(372, 332, 166, 416);
+  g.lineWidth = 6; for (const y of [470, 600]) { g.beginPath(); g.moveTo(372, y); g.lineTo(538, y); g.stroke(); }
+  g.fillStyle = '#d8322f'; g.beginPath(); g.roundRect(390, 420, 40, 50, 6); g.fill(); g.stroke(); g.fillStyle = '#6fcf4a'; g.beginPath(); g.arc(480, 575, 22, 0, 7); g.fill(); g.stroke();
+  g.lineWidth = 12; g.fillStyle = '#e8eef3'; g.beginPath(); g.moveTo(550, 320); g.lineTo(590, 350); g.lineTo(590, 740); g.lineTo(550, 760); g.closePath(); g.fill(); g.stroke();
+  guy(g, 200, 780, 1.05, { shirt: '#e0453a', arms: [0.3, -2.4 + 0.15 * Math.sin(t * 3)], mood: 'shock' });
+  bubble(g, 230, 260, 400, 130, 'O QUE EU VIM\nFAZER AQUI?', 38, 1);
+  endCard(g); g.restore(); };

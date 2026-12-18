@@ -18,6 +18,7 @@
 - A Coca-Cola é mais velha que a Torre Eiffel (1º copo 8/5/1886, Atlanta x torre aberta 31/3/1889; quase 3 anos; 'a Coca é a vovó da torre') — Parece Mentira #15, 04/12 (id coca-eiffel; novas no kit: PL.sip, PL.eiffelT, PL.sodaB, PL.tvXmas, PL.vovo, PL.breakfast, PL.cardBg)
 - O leite condensado é mais velho que a lâmpada (patente de Gail Borden 19/8/1856 x lâmpada do Edison 1879; 23 anos; 'brigadeiro à luz de vela'; humor brasileiro) — Parece Mentira #16, 07/12 (id leite-lampada; novas no kit: PL.milkCan, PL.bulb, PL.milkBulb, PL.oldBulb, PL.party, PL.candle, PL.spoonCan)
 - O bondinho do Pão de Açúcar é mais velho que o Cristo Redentor (bondinho 27/10/1912 x Cristo 12/10/1931; 19 anos; turistas de 1912 olham o Corcovado vazio 'EM BREVE'; tema brasileiro) — Parece Mentira #17, 11/12 (id bondinho-cristo; novas no kit: PL.sugarloaf, PL.hillC, PL.cristo, PL.cabin, PL.ride, PL.oldCristo, PL.selfie, PL.cade, PL.medo)
+- O Pokémon é mais velho que o Google (Pokémon Red/Green, Japão, 27/02/1996 x Google fundado 04/09/1998; 2 anos e meio; 'travou no jogo? liga pro primo!') — Parece Mentira #18, 18/12 (id pokemon-google; monstrinho ORIGINAL, sem personagem da marca; novas no kit: PL.guy, PL.mon, PL.handheld, PL.searchBar, PL.monSearch, PL.stuckKid, PL.modernKid, PL.primo, PL.wedding)
 
 # SÉRIE B — VERDADE OU MITO? (temas aprovados pelo dono, 18/11 — usar nesta ordem)
 - TEMA QUENTE (fora da lista): "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro." VERDADE (≈US$ 3,8 bi em 24 h, nov/2026, CNN Brasil/Exame; Avatar no cinema ≈US$ 2,9 bi) — feito: Verdade ou Mito #3, 04/12 (id gta6-avatar; TEMA QUENTE; novas no kit: PL.scaleGF, PL.gameBox, PL.cinema, PL.folga)
@@ -25,7 +26,7 @@
 2. "A Muralha da China dá pra ver do espaço a olho nu." MITO. — feito: Verdade ou Mito #2, 23/11 (id muralha-espaco; 1º astronauta chinês, 2003, não viu; fina e da cor do chão)
 3. "Tem formiga que planta a própria comida." VERDADE (formiga-cortadeira cultiva fungo). — feito: Verdade ou Mito #4, 07/12 (id formiga-planta; novas no kit: PL.ant, PL.antDinner, PL.antTrail, PL.noTools, PL.fungus, PL.sadCactus)
 - TEMA QUENTE (fora da lista): "O meme 67 foi o campeão do Google no Brasil em 2026." MITO (Buscas do Ano 2026 do Google Brasil, divulgado 9/12: 1º Copa do Mundo, 67 em 7º e 1º entre os memes; Fast Company Brasil/SBT News) — feito: Verdade ou Mito #5, 14/12 (id meme67-google; TEMA QUENTE; novas no kit: PL.fig67, PL.vovo67, PL.crowd67, PL.copaTV, PL.rank67, PL.meme1, PL.chat67)
-4. "Peixinho dourado só lembra das coisas por 3 segundos." MITO.
+4. "Peixinho dourado só lembra das coisas por 3 segundos." MITO. — feito: Verdade ou Mito #6, 18/12 (id peixe-memoria; peixinhos aprenderam a apertar alavanca pra comer e lembraram por meses; piada do tio que deve dinheiro; novas no kit: PL.fish, PL.bowlHook, PL.lap, PL.racao, PL.lever, PL.tio, PL.cozinha)
 5. "Existe um animal com 3 corações e sangue azul." VERDADE (polvo).
 6. "Raio nunca cai duas vezes no mesmo lugar." MITO (Empire State leva vários por ano).
 7. "Napoleão era baixinho." MITO.
@@ -43,6 +44,8 @@ Comentário:
 - "Comenta aí: cozinha ou delivery?" (VoM #4)
 - "Comenta: Pão de Açúcar ou Corcovado?" (PM #17)
 - "Comenta: time meme ou time Copa?" (VoM #5)
+- "Comenta: Pikachu ou Charmander?" (PM #18)
+- "Comenta: memória de peixe ou elefante?" (VoM #6)
 Manda pra alguém (as duas séries):
 - "Manda pro amigo gamer que se acha das antigas." (PM #14)
 - "Marca o amigo sumido que parece que mora num túnel." (VoM #1 — refeito 18/11; a 1ª versão "Manda pra quem cava na praia pra chegar no Japão" foi recusada pelo dono)
@@ -53,6 +56,8 @@ Manda pra alguém (as duas séries):
 - "Marca o amigo que não cuida nem de um cacto." (VoM #4)
 - "Manda pro amigo que tem medo até de escada rolante." (PM #17)
 - "Marca o amigo que responde tudo com 6 7." (VoM #5)
+- "Manda pro amigo que joga Pokémon GO até em casamento." (PM #18)
+- "Marca o amigo que esquece o que foi fazer na cozinha." (VoM #6)
 Legendas/comentários fixados de posts já usados (variar):
 - PM #14 legenda: "Um deles é bem mais velho do que parece... 🎮🌙" / comentário: "Videogame ou homem na Lua: em quem você apostou? 👇"
 - VoM #1 legenda: "Isso parece roteiro de filme... 🎬" + "Verdade ou mito? Crava a sua antes de ver o final 👇" / comentário fixado: "Verdade ou mito? Crava aqui antes de ver o final 👇"
@@ -63,8 +68,11 @@ Legendas/comentários fixados de posts já usados (variar):
 - PM #17 legenda: "O que veio primeiro: o bondinho do Pão de Açúcar ou o Cristo Redentor? 🚡⛰️ / Carioca nenhum acerta de primeira..." / comentário: "Time Pão de Açúcar ou time Corcovado? 👇"
 - VoM #4 legenda: "Tem formiga que planta a própria comida? 🐜🌱 / O final muda tudo..." / comentário: "Time cozinha ou time delivery? 👇"
 - VoM #5 legenda: "O meme 67 foi o campeão do Google no Brasil em 2026? 🔎🤌 / Tem reviravolta no final..." / comentário: "67 ou Copa: o que você mais pesquisou? 👇"
+- PM #18 legenda: "O que veio primeiro: o Pokémon ou o Google? 🎮🔎 / A ordem pega até quem cresceu jogando..." / comentário: "Seu primeiro inicial: Pikachu ou Charmander? 👇"
+- VoM #6 legenda: "Peixinho dourado só lembra das coisas por 3 segundos? 🐠⏱️ / Crava a sua antes da resposta..." / comentário: "Memória de peixe ou de elefante: qual é a sua? 👇"
 
 ## Tema quente (marcar aqui)
 - VoM #3 GTA 6 x Avatar (04/12) — tema quente
 - Depois dele: PM #16, VoM #4 e PM #17 (11/12) sem tema quente.
 - VoM #5 meme 67 x Copa nas buscas do Google 2026 (14/12) — tema quente. Próximos 2 (PM #18 e VoM #6) com tema famoso; o 3º depois dele volta a ser tema quente.
+- PM #18 Pokémon x Google e VoM #6 peixinho dourado (18/12) — tema famoso (sem tema quente). O PRÓXIMO vídeo (VoM #7 ou PM #19, o que vier primeiro) deve ser TEMA QUENTE.
