@@ -279,7 +279,9 @@
       "serie": "B",
       "tema_quente": true,
       "formato": "serie B (18/11) + ajustes 24/11",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-19T20:42:00-03:00",
+      "buffer_instagram_id": "6b2716318853afb10bf43d26"
     },
     {
       "id": "pokemon-google",
