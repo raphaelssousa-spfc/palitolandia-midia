@@ -9,7 +9,7 @@ ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engen
 ## AJUSTES 08/12 (dono) — valem mais que o resto deste manual onde conflitarem
 - MISTURA em ciclo de 4 vídeos: 2 PAVIMENTAÇÃO, 1 CASA/REFORMA (trinca, infiltração, mofo, reboco estufando, piso soltando, laje com goteira) e 1 MUNDO DA OBRA
   (máquinas, segurança do trabalho, topografia, profissões, coisas da rua: caçamba, tapume, placa de obra, grua, bueiro). Ver o campo "tipo" dos últimos itens de fila.json
-  ("pavimentacao", "casa" ou "obra"). Pavimentação e obra: estilo Pave.tsx (obra: copiar src/Betoneira.tsx, id obra-NN-slug). Casa: molde creme (Verga.tsx/Erros.tsx); se quebrar, Pave.tsx com fundo creme. 3D DO ZERO parado.
+  ("pavimentacao", "casa" ou "obra"). Pavimentação e obra: estilo Pave.tsx (obra: copiar src/Capacete.tsx — tem boneco Worker com capacete de qualquer cor — ou src/Betoneira.tsx, id obra-NN-slug). Casa: molde creme (Verga.tsx/Erros.tsx); se quebrar, Pave.tsx com fundo creme. 3D DO ZERO parado.
 - Segurança do trabalho sem palavras sensíveis (nada de morte, acidente fatal, tragédia, sangue ou queda mostrada): "evita que se machuque", "protege".
 - Avatar como sempre (círculo amarelo no canto inferior esquerdo, grande na tela final acima do @).
 - 1º segundo = imagem do tema ACONTECENDO + pergunta falada e escrita grande. Nunca card parado, logo, lista ou número de itens.
