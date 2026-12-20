@@ -1,0 +1,130 @@
+{
+ "num": 14,
+ "titulo": "O cansaço não é fraqueza",
+ "estilo": "G",
+ "frases": [
+  "Quando foi a última vez que você admitiu que está cansado?",
+  "Você chega em casa e senta na beira da cama.",
+  "Nem tira o sapato.",
+  "Fica ali, olhando pro nada.",
+  "Lá fora ninguém sabe o quanto você carrega.",
+  "Todo mundo diz que você é forte.",
+  "Mas ninguém pergunta se você aguenta.",
+  "Cansar não é fraqueza.",
+  "Deus nunca pediu que você carregasse tudo sozinho.",
+  "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.",
+  "Mateus 11, versículo 28.",
+  "Descansar também é continuar.",
+  "Manda pra alguém forte que anda cansado demais.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": [
+  "cansado",
+  "cama",
+  "sapato",
+  "carrega",
+  "forte",
+  "aguenta",
+  "fraqueza",
+  "deus",
+  "sozinho",
+  "aliviarei",
+  "mateus",
+  "descansar",
+  "mente"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_cama.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_sentado.jpg",
+   "frases": [
+    1,
+    2
+   ]
+  },
+  {
+   "arquivo": "3_janela.jpg",
+   "frases": [
+    3,
+    4
+   ]
+  },
+  {
+   "arquivo": "4_maos.jpg",
+   "frases": [
+    5,
+    6
+   ]
+  },
+  {
+   "arquivo": "5_cansado.jpg",
+   "frases": [
+    7,
+    8
+   ]
+  },
+  {
+   "arquivo": "6_biblia.jpg",
+   "frases": [
+    9,
+    10
+   ]
+  },
+  {
+   "arquivo": "7_descanso.jpg",
+   "frases": [
+    11
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "cansado"
+  },
+  {
+   "palavra": "cama"
+  },
+  {
+   "palavra": "sapato"
+  },
+  {
+   "palavra": "nada"
+  },
+  {
+   "palavra": "carrega"
+  },
+  {
+   "palavra": "forte"
+  },
+  {
+   "palavra": "aguenta"
+  },
+  {
+   "palavra": "fraqueza"
+  },
+  {
+   "palavra": "sozinho"
+  },
+  {
+   "palavra": "aliviarei"
+  },
+  {
+   "palavra": "Mateus"
+  },
+  {
+   "palavra": "Descansar"
+  },
+  {
+   "palavra": "forte"
+  },
+  {
+   "palavra": "forte"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg0.mp4'
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg1.mp4'
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg2.mp4'
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg3.mp4'
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg4.mp4'
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg5.mp4'
+file '/home/claude/palitolandia-midia/mente-forte/videos/14-cansaco-nao-e-fraqueza/work/seg6.mp4'

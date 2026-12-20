@@ -1,0 +1,153 @@
+{
+ "duration": 39.857375,
+ "frames30": 1196,
+ "source": "silence-align (cost 1.19)",
+ "segments": [
+  [
+   0.132333,
+   3.44729
+  ],
+  [
+   3.88054,
+   6.64267
+  ],
+  [
+   7.09183,
+   8.48642
+  ],
+  [
+   8.90846,
+   10.6492
+  ],
+  [
+   11.0598,
+   13.6472
+  ],
+  [
+   14.0702,
+   16.0921
+  ],
+  [
+   16.506,
+   18.9269
+  ],
+  [
+   19.3457,
+   20.9483
+  ],
+  [
+   21.3657,
+   24.3563
+  ],
+  [
+   24.7756,
+   25.4378
+  ],
+  [
+   25.599,
+   27.7974
+  ],
+  [
+   27.986,
+   28.9598
+  ],
+  [
+   29.3947,
+   31.7135
+  ],
+  [
+   32.1328,
+   34.0923
+  ],
+  [
+   34.525,
+   37.5158
+  ],
+  [
+   37.9329,
+   39.5168
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Quando foi a \u00faltima vez que voc\u00ea admitiu que est\u00e1 cansado?",
+   "s": 0.132,
+   "e": 3.447
+  },
+  {
+   "text": "Voc\u00ea chega em casa e senta na beira da cama.",
+   "s": 3.881,
+   "e": 6.643
+  },
+  {
+   "text": "Nem tira o sapato.",
+   "s": 7.092,
+   "e": 8.486
+  },
+  {
+   "text": "Fica ali, olhando pro nada.",
+   "s": 8.908,
+   "e": 10.649
+  },
+  {
+   "text": "L\u00e1 fora ningu\u00e9m sabe o quanto voc\u00ea carrega.",
+   "s": 11.06,
+   "e": 13.647
+  },
+  {
+   "text": "Todo mundo diz que voc\u00ea \u00e9 forte.",
+   "s": 14.07,
+   "e": 16.092
+  },
+  {
+   "text": "Mas ningu\u00e9m pergunta se voc\u00ea aguenta.",
+   "s": 16.506,
+   "e": 18.927
+  },
+  {
+   "text": "Cansar n\u00e3o \u00e9 fraqueza.",
+   "s": 19.346,
+   "e": 20.948
+  },
+  {
+   "text": "Deus nunca pediu que voc\u00ea carregasse tudo sozinho.",
+   "s": 21.366,
+   "e": 24.356
+  },
+  {
+   "text": "Vinde a mim,",
+   "s": 24.776,
+   "e": 25.438
+  },
+  {
+   "text": "todos os que estais cansados e oprimidos,",
+   "s": 25.599,
+   "e": 27.797
+  },
+  {
+   "text": "e eu vos aliviarei.",
+   "s": 27.986,
+   "e": 28.96
+  },
+  {
+   "text": "Mateus 11, vers\u00edculo 28.",
+   "s": 29.395,
+   "e": 31.713
+  },
+  {
+   "text": "Descansar tamb\u00e9m \u00e9 continuar.",
+   "s": 32.133,
+   "e": 34.092
+  },
+  {
+   "text": "Manda pra algu\u00e9m forte que anda cansado demais.",
+   "s": 34.525,
+   "e": 37.516
+  },
+  {
+   "text": "E segue o Mente Forte.",
+   "s": 37.933,
+   "e": 39.517
+  }
+ ]
+}
