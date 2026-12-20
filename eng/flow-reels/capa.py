@@ -1,4 +1,5 @@
 """Capa padrão do @eng.raphaelserra (identidade visual, pedido do dono 11/12/2026).
+# ATENÇÃO (dono 20/12): NÃO usar este script. Capa padrão = eng/flow-reels/capa-padrao.html.
 
 Uso:
   python3 eng/flow-reels/capa.py <video_ou_imagem> <segundo> "<LINHA 1>" "<LINHA 2>" "<SELO>" <saida.jpg>
