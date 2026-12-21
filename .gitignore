@@ -1,2 +1,11 @@
 eng/motor3d/node_modules/
 eng/motor3d/stills/
+motor/*/frames/
+motor/*/stills/
+motor/*/out/
+motor/*/mix.wav
+motor/*/mix_raw.wav
+motor/*/music.wav
+motor/*/sfx.wav
+motor/*/voice_p.wav
+motor/*/vozes_ptbr.npz
