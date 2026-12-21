@@ -1,0 +1,117 @@
+{
+ "duration": 28.334292,
+ "frames30": 850,
+ "source": "silence-align (cost 0.35)",
+ "segments": [
+  [
+   0.13025,
+   1.195
+  ],
+  [
+   1.33092,
+   3.92312
+  ],
+  [
+   4.20721,
+   6.98837
+  ],
+  [
+   7.30975,
+   10.1745
+  ],
+  [
+   10.4456,
+   11.5029
+  ],
+  [
+   11.7682,
+   12.3797
+  ],
+  [
+   12.6795,
+   14.2717
+  ],
+  [
+   14.4117,
+   16.8468
+  ],
+  [
+   17.1684,
+   19.2658
+  ],
+  [
+   19.5281,
+   21.6108
+  ],
+  [
+   21.8789,
+   25.1096
+  ],
+  [
+   25.3956,
+   27.9861
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O que veio primeiro:",
+   "s": 0.13,
+   "e": 1.195
+  },
+  {
+   "text": "o Capit\u00e3o Am\u00e9rica ou os Estados Unidos na guerra?",
+   "s": 1.331,
+   "e": 3.923
+  },
+  {
+   "text": "Claro: her\u00f3i de guerra s\u00f3 aparece com a guerra rolando.",
+   "s": 4.207,
+   "e": 6.988
+  },
+  {
+   "text": "Ningu\u00e9m desenha soco no R\u00edtler antes da briga, n\u00e9?",
+   "s": 7.31,
+   "e": 10.175
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 10.446,
+   "e": 11.503
+  },
+  {
+   "text": "O gibi!",
+   "s": 11.768,
+   "e": 12.38
+  },
+  {
+   "text": "Mil novecentos e quarenta:",
+   "s": 12.68,
+   "e": 14.272
+  },
+  {
+   "text": "quase um ano antes dos Estados Unidos entrarem!",
+   "s": 14.412,
+   "e": 16.847
+  },
+  {
+   "text": "O her\u00f3i chegou antes do pr\u00f3prio pa\u00eds!",
+   "s": 17.168,
+   "e": 19.266
+  },
+  {
+   "text": "Comenta: time gibi ou time cinema?",
+   "s": 19.528,
+   "e": 21.611
+  },
+  {
+   "text": "Manda pro amigo que chega na festa antes do aniversariante.",
+   "s": 21.879,
+   "e": 25.11
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 25.396,
+   "e": 27.986
+  }
+ ]
+}

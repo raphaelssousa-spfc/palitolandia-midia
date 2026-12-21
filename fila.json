@@ -307,6 +307,18 @@
       "serie": "B",
       "formato": "serie B (18/11) + ajustes 24/11",
       "status": "pendente"
+    },
+    {
+      "id": "capitao-guerra",
+      "video": "videos/capitao-guerra.mp4",
+      "capa": "videos/capitao-guerra-capa.jpg",
+      "legenda": "O que veio primeiro: o Capitão América ou os EUA na guerra? 🦸💥\nCom Vingadores lotando o cinema, essa pega muita gente...\nVocê conheceu o herói no gibi ou no cinema? 👇\nSegue @palitolandia.ia pra ver o próximo.\n#curiosidades #vocesabia #capitaoamerica #vingadores #historia",
+      "comentario": "Você conheceu o herói no gibi ou no cinema? 👇",
+      "episodio": 19,
+      "serie": "A",
+      "tema_quente": true,
+      "formato": "novo (16/11) + ajustes 19/11 e 24/11",
+      "status": "pendente"
     }
   ]
 }

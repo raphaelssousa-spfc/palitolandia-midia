@@ -19,6 +19,7 @@
 - O leite condensado é mais velho que a lâmpada (patente de Gail Borden 19/8/1856 x lâmpada do Edison 1879; 23 anos; 'brigadeiro à luz de vela'; humor brasileiro) — Parece Mentira #16, 07/12 (id leite-lampada; novas no kit: PL.milkCan, PL.bulb, PL.milkBulb, PL.oldBulb, PL.party, PL.candle, PL.spoonCan)
 - O bondinho do Pão de Açúcar é mais velho que o Cristo Redentor (bondinho 27/10/1912 x Cristo 12/10/1931; 19 anos; turistas de 1912 olham o Corcovado vazio 'EM BREVE'; tema brasileiro) — Parece Mentira #17, 11/12 (id bondinho-cristo; novas no kit: PL.sugarloaf, PL.hillC, PL.cristo, PL.cabin, PL.ride, PL.oldCristo, PL.selfie, PL.cade, PL.medo)
 - O Pokémon é mais velho que o Google (Pokémon Red/Green, Japão, 27/02/1996 x Google fundado 04/09/1998; 2 anos e meio; 'travou no jogo? liga pro primo!') — Parece Mentira #18, 18/12 (id pokemon-google; monstrinho ORIGINAL, sem personagem da marca; novas no kit: PL.guy, PL.mon, PL.handheld, PL.searchBar, PL.monSearch, PL.stuckKid, PL.modernKid, PL.primo, PL.wedding)
+- O Capitão América é mais velho que a entrada dos EUA na guerra (gibi Captain America Comics #1 nas bancas 20/12/1940, capa com soco no Hitler x EUA na guerra dez/1941, após Pearl Harbor; quase 1 ano; 'o herói chegou antes do país'; TEMA QUENTE: Vingadores: Doutor Destino bateu recorde de estreia no Brasil) — Parece Mentira #19, 21/12 (id capitao-guerra; herói ORIGINAL de capa laranja, nunca o personagem da marca; novas no kit: PL.pow, PL.hero, PL.comic, PL.capHook, PL.capSoldier, PL.capDesk, PL.capEarly, PL.capParty)
 
 # SÉRIE B — VERDADE OU MITO? (temas aprovados pelo dono, 18/11 — usar nesta ordem)
 - TEMA QUENTE (fora da lista): "O GTA 6 ganhou num dia mais que o Avatar no cinema inteiro." VERDADE (≈US$ 3,8 bi em 24 h, nov/2026, CNN Brasil/Exame; Avatar no cinema ≈US$ 2,9 bi) — feito: Verdade ou Mito #3, 04/12 (id gta6-avatar; TEMA QUENTE; novas no kit: PL.scaleGF, PL.gameBox, PL.cinema, PL.folga)
@@ -46,6 +47,7 @@ Comentário:
 - "Comenta: time meme ou time Copa?" (VoM #5)
 - "Comenta: Pikachu ou Charmander?" (PM #18)
 - "Comenta: memória de peixe ou elefante?" (VoM #6)
+- "Comenta: time gibi ou time cinema?" (PM #19)
 Manda pra alguém (as duas séries):
 - "Manda pro amigo gamer que se acha das antigas." (PM #14)
 - "Marca o amigo sumido que parece que mora num túnel." (VoM #1 — refeito 18/11; a 1ª versão "Manda pra quem cava na praia pra chegar no Japão" foi recusada pelo dono)
@@ -58,6 +60,7 @@ Manda pra alguém (as duas séries):
 - "Marca o amigo que responde tudo com 6 7." (VoM #5)
 - "Manda pro amigo que joga Pokémon GO até em casamento." (PM #18)
 - "Marca o amigo que esquece o que foi fazer na cozinha." (VoM #6)
+- "Manda pro amigo que chega na festa antes do aniversariante." (PM #19)
 Legendas/comentários fixados de posts já usados (variar):
 - PM #14 legenda: "Um deles é bem mais velho do que parece... 🎮🌙" / comentário: "Videogame ou homem na Lua: em quem você apostou? 👇"
 - VoM #1 legenda: "Isso parece roteiro de filme... 🎬" + "Verdade ou mito? Crava a sua antes de ver o final 👇" / comentário fixado: "Verdade ou mito? Crava aqui antes de ver o final 👇"
@@ -70,9 +73,11 @@ Legendas/comentários fixados de posts já usados (variar):
 - VoM #5 legenda: "O meme 67 foi o campeão do Google no Brasil em 2026? 🔎🤌 / Tem reviravolta no final..." / comentário: "67 ou Copa: o que você mais pesquisou? 👇"
 - PM #18 legenda: "O que veio primeiro: o Pokémon ou o Google? 🎮🔎 / A ordem pega até quem cresceu jogando..." / comentário: "Seu primeiro inicial: Pikachu ou Charmander? 👇"
 - VoM #6 legenda: "Peixinho dourado só lembra das coisas por 3 segundos? 🐠⏱️ / Crava a sua antes da resposta..." / comentário: "Memória de peixe ou de elefante: qual é a sua? 👇"
+- PM #19 legenda: "O que veio primeiro: o Capitão América ou os EUA na guerra? 🦸💥 / Com Vingadores lotando o cinema, essa pega muita gente..." / comentário: "Você conheceu o herói no gibi ou no cinema? 👇"
 
 ## Tema quente (marcar aqui)
 - VoM #3 GTA 6 x Avatar (04/12) — tema quente
 - Depois dele: PM #16, VoM #4 e PM #17 (11/12) sem tema quente.
 - VoM #5 meme 67 x Copa nas buscas do Google 2026 (14/12) — tema quente. Próximos 2 (PM #18 e VoM #6) com tema famoso; o 3º depois dele volta a ser tema quente.
 - PM #18 Pokémon x Google e VoM #6 peixinho dourado (18/12) — tema famoso (sem tema quente). O PRÓXIMO vídeo (VoM #7 ou PM #19, o que vier primeiro) deve ser TEMA QUENTE.
+- PM #19 Capitão América x EUA na guerra (21/12) — TEMA QUENTE (Vingadores: Doutor Destino no cinema). Próximos 2 com tema famoso; o 3º depois dele volta a ser tema quente.

@@ -1042,3 +1042,80 @@ export const cozinha = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = 
   guy(g, 200, 780, 1.05, { shirt: '#e0453a', arms: [0.3, -2.4 + 0.15 * Math.sin(t * 3)], mood: 'shock' });
   bubble(g, 230, 260, 400, 130, 'O QUE EU VIM\nFAZER AQUI?', 38, 1);
   endCard(g); g.restore(); };
+// ---- PM #19 Capitão América x EUA na guerra (motor/capitao) — herói ORIGINAL, nunca desenhar personagem de marca ----
+// estouro de quadrinho "POW!" (t = pulsar)
+export const pow = (g, x, y, s = 1, t = 0, word = 'POW!') => { g.save(); g.translate(x, y); const k = 1 + 0.06 * Math.sin(t * 9); g.scale(s * k, s * k); g.rotate(-0.08); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 10;
+  g.fillStyle = '#ffd23f'; g.beginPath(); for (let i = 0; i < 24; i++) { const a = i * Math.PI / 12, r = i % 2 ? 95 : 150; g.lineTo(Math.cos(a) * r * 1.25, Math.sin(a) * r); } g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#ff6a3a'; g.beginPath(); for (let i = 0; i < 24; i++) { const a = i * Math.PI / 12 + 0.13, r = i % 2 ? 60 : 92; g.lineTo(Math.cos(a) * r * 1.25, Math.sin(a) * r); } g.closePath(); g.fill();
+  txt(g, word, 0, 8, 64, '#fff'); g.restore(); };
+// herói ORIGINAL de palito: macacão verde, capa laranja, máscara, raio no peito (o = {mood, arms})
+export const hero = (g, x, y, s = 1, t = 0, o = {}) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 12;
+  const fl = Math.sin(t * 6) * 14; g.fillStyle = '#ff8a1f'; g.beginPath(); g.moveTo(-38, -225); g.lineTo(38, -225); g.lineTo(70 + fl, -40); g.lineTo(-90 + fl, -50); g.closePath(); g.fill(); g.stroke(); g.restore();
+  guy(g, x, y, s, { shirt: '#1f9d55', arms: o.arms || [2.6, -0.4], mood: o.mood || 'happy' });
+  g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K;
+  g.fillStyle = '#ffd23f'; g.lineWidth = 5; g.beginPath(); g.moveTo(6, -215); g.lineTo(-14, -170); g.lineTo(2, -170); g.lineTo(-8, -130); g.lineTo(16, -180); g.lineTo(0, -180); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#1f9d55'; g.lineWidth = 6; g.beginPath(); g.roundRect(-52, -316, 104, 34, 14); g.fill(); g.stroke();
+  for (const ex of [-20, 20]) { g.fillStyle = '#fff'; g.beginPath(); g.arc(ex, -300, 11, 0, 7); g.fill(); g.fillStyle = K; g.beginPath(); g.arc(ex + 2, -300, 6, 0, 7); g.fill(); }
+  g.restore(); };
+// gibi genérico (capa com POW! e herói original), sem nome de marca
+export const comic = (g, x, y, s = 1, t = 0, rot = 0) => { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 9;
+  g.fillStyle = '#fff4d6'; g.beginPath(); g.roundRect(-110, -150, 220, 300, 10); g.fill(); g.stroke();
+  g.fillStyle = '#d8322f'; g.fillRect(-110, -150, 220, 56); g.strokeRect(-110, -150, 220, 56); txt(g, 'GIBI', 0, -120, 40, '#fff');
+  pow(g, 30, 10, 0.45, t); hero(g, -40, 140, 0.32, t, { arms: [2.8, -1.6] }); g.restore(); };
+// GANCHO: plateia no cinema (pipoca, óculos 3D) vendo o herói dar um POW! na tela
+export const capHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#2a1f4a', '#46356e'); clipCard(g);
+  g.fillStyle = '#9fd6ff'; g.beginPath(); g.roundRect(56, 160, 480, 330, 18); g.fill(); g.stroke();
+  for (let k = 0; k < 8; k++) { const a = k * 0.785 + t * 0.6; g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 18; g.beginPath(); g.moveTo(330 + Math.cos(a) * 60, 320 + Math.sin(a) * 50); g.lineTo(330 + Math.cos(a) * 260, 320 + Math.sin(a) * 200); g.stroke(); }
+  g.save(); g.beginPath(); g.roundRect(56, 160, 480, 330, 18); g.clip(); hero(g, 170, 480, 0.85, t, { arms: [2.9, -1.57 - 0.25 * Math.sin(t * 9)] }); pow(g, 390, 300, 0.8, t); g.restore();
+  g.strokeStyle = K; g.lineWidth = 12; g.beginPath(); g.roundRect(56, 160, 480, 330, 18); g.stroke();
+  const seat = (sx, sy, sh, jump) => { const yy = sy - Math.abs(Math.sin(t * 7 + sx)) * jump; g.fillStyle = sh; g.lineWidth = 10; g.beginPath(); g.roundRect(sx - 46, yy - 20, 92, 140, 28); g.fill(); g.stroke();
+    g.fillStyle = '#ffe0c0'; g.beginPath(); g.arc(sx, yy - 60, 46, 0, 7); g.fill(); g.stroke();
+    g.fillStyle = '#d8322f'; g.beginPath(); g.rect(sx - 40, yy - 74, 36, 24); g.fill(); g.lineWidth = 5; g.stroke(); g.fillStyle = '#2f9be8'; g.beginPath(); g.rect(sx + 4, yy - 74, 36, 24); g.fill(); g.stroke();
+    g.lineWidth = 6; g.fillStyle = '#c0304a'; g.beginPath(); g.ellipse(sx, yy - 32, 14, 10, 0, 0, 7); g.fill(); g.stroke(); };
+  seat(140, 640, '#e0453a', 20); seat(300, 650, '#2f6fb2', 30); seat(460, 640, '#ffd23f', 20);
+  g.save(); g.translate(330, 760); g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.moveTo(-50, -60); g.lineTo(50, -60); g.lineTo(36, 60); g.lineTo(-36, 60); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#d8322f'; for (const xx of [-34, -4, 26]) g.fillRect(xx, -56, 12, 112);
+  g.fillStyle = '#fff6c0'; g.lineWidth = 5; for (let k = 0; k < 7; k++) { const px = -46 + k * 15, py = -66 - (k % 2) * 12 - Math.abs(Math.sin(t * 5 + k)) * 30 * (k % 3 === 0); g.beginPath(); g.arc(px, py, 13, 0, 7); g.fill(); g.stroke(); } g.restore();
+  endCard(g); g.restore(); };
+// pista 1: soldado batendo continência, e o herói "chegando depois" (seta 1º GUERRA → 2º HERÓI)
+export const capSoldier = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9d9a0', '#f1f6dc'); clipCard(g);
+  g.fillStyle = '#9a8a5a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  g.fillStyle = '#6f7d3a'; g.lineWidth = 10; g.beginPath(); g.moveTo(40, 760); g.lineTo(130, 600); g.lineTo(220, 760); g.closePath(); g.fill(); g.stroke();
+  guy(g, 200, 770, 1.0, { shirt: '#5f7d3a', arms: [0.2, -2.7], mood: 'happy' });
+  g.fillStyle = '#5f7d3a'; g.lineWidth = 9; g.beginPath(); g.arc(200, -315 + 770, 62, Math.PI, 0); g.lineTo(272, 770 - 312); g.lineTo(128, 770 - 312); g.closePath(); g.fill(); g.stroke();
+  const hx = 640 - ((t * 60) % 1) * 0 - Math.min(t * 40, 200); hero(g, Math.max(430, 640 - t * 60), 770, 0.9, t, { arms: [2.6, -0.5] });
+  g.save(); g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.roundRect(60, 170, 470, 150, 24); g.fill(); g.stroke();
+  txt(g, '1º A GUERRA', 295, 215, 44, '#5f7d3a'); txt(g, '2º O HERÓI?', 295, 280, 44, '#1f9d55'); g.restore();
+  endCard(g); g.restore(); };
+// pista 2: desenhista suando na prancheta com um "POW!" desenhado; balão "PODE ISSO?"
+export const capDesk = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe0a0', '#fff8e6'); clipCard(g);
+  g.fillStyle = '#c99a6a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  g.save(); g.translate(400, 560); g.rotate(-0.12); g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(-150, -110, 300, 220); g.strokeRect(-150, -110, 300, 220);
+  g.fillStyle = '#fff'; g.fillRect(-130, -92, 260, 184); g.strokeRect(-130, -92, 260, 184); pow(g, 0, 0, 0.62, t); g.restore();
+  g.strokeStyle = K; g.lineWidth = 10; g.beginPath(); g.moveTo(320, 670); g.lineTo(300, 760); g.moveTo(480, 650); g.lineTo(500, 760); g.stroke();
+  guy(g, 170, 770, 1.0, { shirt: '#7b3fe4', arms: [0.3, -1.9 + 0.15 * Math.sin(t * 12)], mood: 'shock', specs: true });
+  g.save(); g.translate(300, 470 + 6 * Math.sin(t * 12)); g.rotate(0.6); g.fillStyle = '#ffd23f'; g.lineWidth = 6; g.fillRect(-8, -50, 16, 90); g.strokeRect(-8, -50, 16, 90); g.restore();
+  g.fillStyle = '#7fd0ff'; g.lineWidth = 4; for (const [dx, k] of [[-80, 0], [70, 0.5]]) { const yy = 410 + ((t * 0.8 + k) % 1) * 40; g.beginPath(); g.moveTo(170 + dx, yy - 16); g.quadraticCurveTo(170 + dx + 12, yy + 4, 170 + dx, yy + 8); g.quadraticCurveTo(170 + dx - 12, yy + 4, 170 + dx, yy - 16); g.fill(); g.stroke(); }
+  bubble(g, 300, 225, 420, 110, 'PODE ISSO?', 44, -1);
+  endCard(g); g.restore(); };
+// piada: herói sozinho no campo vazio, grilo e "CHEGUEI CEDO?"
+export const capEarly = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#eaf7ff'); clipCard(g);
+  g.fillStyle = '#7fb85a'; g.fillRect(16, 700, 560, 120); g.strokeRect(16, 700, 560, 120);
+  g.strokeStyle = 'rgba(255,255,255,0.8)'; g.lineWidth = 6; for (let k = 0; k < 3; k++) { const xx = 380 + ((t * 80 + k * 200) % 600) - 100; g.beginPath(); g.arc(xx, 640, 30, 0, 7); g.stroke(); }
+  g.strokeStyle = K; hero(g, 220, 760, 1.05, t, { arms: [0.6, -0.6], mood: 'sad' });
+  g.save(); g.translate(470, 730); g.fillStyle = '#3f8a2a'; g.lineWidth = 5; g.beginPath(); g.ellipse(0, 0, 26, 12, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(10, -6); g.lineTo(40, -40); g.lineTo(46, 4); g.stroke(); g.restore();
+  if (Math.floor(t * 3) % 2 === 0) txt(g, 'cri cri', 470, 670, 34, '#2a5a1a');
+  bubble(g, 300, 225, 470, 120, 'CHEGUEI CEDO?', 48, -1);
+  endCard(g); g.restore(); };
+// manda: amigo de chapéu de festa sozinho com bolo e balões "CADÊ O ANIVERSARIANTE?"
+export const capParty = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd0e4', '#fff4f9'); clipCard(g);
+  g.fillStyle = '#e8d6c0'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  for (const [bx, c, k] of [[90, '#e0453a', 0], [160, '#ffd23f', 1], [500, '#2f9be8', 2]]) { const by = 330 + 12 * Math.sin(t * 2 + k); g.lineWidth = 4; g.beginPath(); g.moveTo(bx, by + 50); g.lineTo(bx + 6, by + 200); g.stroke(); g.fillStyle = c; g.lineWidth = 8; g.beginPath(); g.ellipse(bx, by, 38, 48, 0, 0, 7); g.fill(); g.stroke(); }
+  g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(330, 650, 220, 120); g.strokeRect(330, 650, 220, 120);
+  g.fillStyle = '#ffb3c7'; g.beginPath(); g.roundRect(370, 580, 140, 70, 10); g.fill(); g.stroke(); g.fillStyle = '#fff'; g.fillRect(372, 582, 136, 18);
+  g.lineWidth = 6; g.fillStyle = '#ffd23f'; g.fillRect(434, 540, 12, 40); g.strokeRect(434, 540, 12, 40); g.fillStyle = '#ff8a1f'; g.beginPath(); g.ellipse(440, 528 + Math.sin(t * 10) * 2, 9, 14, 0, 0, 7); g.fill();
+  guy(g, 210, 780, 1.0, { shirt: '#2f6fb2', arms: [1.2, -1.2], mood: 'shock' });
+  g.fillStyle = '#7b3fe4'; g.lineWidth = 7; g.beginPath(); g.moveTo(170, 780 - 340); g.lineTo(210, 780 - 440); g.lineTo(250, 780 - 340); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(210, 780 - 440, 12, 0, 7); g.fill(); g.stroke();
+  g.save(); g.translate(500, 440); g.fillStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.arc(0, 0, 48, 0, 7); g.fill(); g.stroke(); g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -32); g.moveTo(0, 0); g.lineTo(26 * Math.cos(t), 26 * Math.sin(t)); g.stroke(); g.restore();
+  bubble(g, 296, 225, 520, 130, 'CADÊ O\nANIVERSARIANTE?', 40, -1);
+  endCard(g); g.restore(); };
