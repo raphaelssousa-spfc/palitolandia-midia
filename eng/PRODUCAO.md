@@ -6,6 +6,16 @@ Tudo do perfil de engenharia fica na pasta `eng/` (não mexer nos arquivos da Pa
 Instagram: @eng.raphaelserra (Windsor.ai, conector `instagram`, conta id `17841404396456793`).
 ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engenharia nela.
 
+## PLANO 30 DIAS (21/12) — aprovado pelo dono; vale mais que todo o resto deste manual e que temas.md onde conflitar
+- Ideias: doc "Engenharia reversa do Instagram" (Claude Docs, id 4a8d75d1-9ec5-42cf-a396-520e0771a105), aba "Banco @eng.raphaelserra" (fatos já conferidos; ver "Regras" no topo e "Fontes da conferência"). Número novo = conferir (máx. 3 buscas).
+- Ordem (vaga k vai ao ar na data k): 1) #6 qua 23/12; 2) #21 sáb 26/12; 3) #10 seg 28/12; 4) #14 qua 30/12; 5) #26 sáb 02/01; 6) #1 seg 04/01; 7) #11 qua 06/01; 8) #22 sex 08/01; 9) #2 seg 11/01; 10) #16 qua 13/01; 11) #25 sex 15/01; 12) #18 seg 18/01; 13) #5 qua 20/01. Fazer a 1ª vaga cuja ideia não está em fila.json (campo "banco"). Depois: ideias livres do Banco, 3/semana, 1 de cada 3 de casa (#21–#30). Tema repetido em temas.md → próxima ideia livre da mesma faixa.
+- "Realistas" (#10, #14, #11, #18): fazer ANIMADAS enquanto o Google Flow estiver desligado.
+- Teste (campo "teste" no item da fila): vagas 1–5 gancho (1,3,5 fato impossível; 2,4 "Por que...?"); 6–8 legenda na tela (6 e 8 grande no centro; 7 atual); 9–11 duração (9 e 11 até 30 s; 10 com 45–60 s); 12–13 CTA (12 envio com destino; 13 A ou B).
+- SEM ROSTO E SEM AVATAR: sem círculo no canto e na tela final. Tela final: @eng.raphaelserra + "Segue pra ver o próximo", fade.
+- Gancho: nunca "#N", episódio, título parado, logo ou lista (nem número de série no cabeçalho). 1º segundo = cena acontecendo + gancho falado e escrito grande.
+- Estilos: rua/estrada e máquinas = Asfalto (molde sem avatar: `src/Buraco.tsx`); casa = creme (`src/Piso.tsx`, tirando o avatar).
+- Fila: campos "banco", "vaga", "data_prevista", "teste". Legenda sem "#N", termina com A/B ou envio da vaga, 3–5 hashtags.
+
 ## AJUSTES 08/12 (dono) — valem mais que o resto deste manual onde conflitarem
 - MISTURA em ciclo de 4 vídeos: 2 PAVIMENTAÇÃO, 1 CASA/REFORMA (trinca, infiltração, mofo, reboco estufando, piso soltando, laje com goteira) e 1 MUNDO DA OBRA
   (máquinas, segurança do trabalho, topografia, profissões, coisas da rua: caçamba, tapume, placa de obra, grua, bueiro). Ver o campo "tipo" dos últimos itens de fila.json
