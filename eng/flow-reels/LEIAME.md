@@ -27,6 +27,10 @@ Análise dos números: nos Reels realistas 53–57% pulavam nos 3 primeiros segu
 - **Download (16/12):** o download do navegador embutido voltou a abrir a janela "Salvar" no PC (sem ninguém, não salva). Dá pra pegar o arquivo dentro da página: antes de clicar 720p, intercepte `URL.createObjectURL` (o Flow cria um Blob video/mp4 de ~9 MB) — mas não há como mandar o blob pro container sem credencial. Sem alguém no PC, o clipe fica só no projeto Flow.
 - Conferência: clipe que era só da obra e saiu com pessoa falando pra câmera, ou voz muito diferente → refazer 1 vez.
 
+## SALVAR NO PC (pedido do dono 21/12 — vale pra toda execução)
+Todo vídeo feito vai também direto pra pasta da conta no PC: `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\CANAL DARK\ENGENHARIA CIVIL\Eng.RaphaelSerra\VIDEO N` (próximo número livre; VIDEO 4 = flow-12 Ep. 5). Dentro: os clipes 1.mp4…5.mp4, "FINAL - <tema>.mp4", "FINAL - <tema> - com capa.mp4" e "capa - <tema>.jpg". Usar device_commit_files (arquivo > 25 MB: mandar antes com SendUserFile e usar o file_uuid). A pasta já tem acesso liberado.
+- Conta extra do Flow: o Chrome do dono (Claude in Chrome) está logado em raphaelssousa@gmail.com, com crédito próprio. O download do Chrome fica como .tmp na Downloads (janela Salvar); dá pra pegar o .tmp com device_stage_files.
+
 ## Regras do dono
 - Clone com a cara dele, **1,93 m** (uma cabeça mais alto que os peões), jeito **calmo**, voz do próprio Flow, boca natural (sem exagero).
 - **Roupa nova a cada tema** (mudar a cor da camisa; anotar em temas usados), sempre com **EPI**: capacete branco, **colete refletivo**, óculos escuros estilo Ray-Ban, botina.
