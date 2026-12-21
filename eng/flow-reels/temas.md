@@ -7,7 +7,7 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 - 2026-12-18 · flow-10 v2 · SÉRIE Do mato ao asfalto Ep. 3 — Corte e aterro (REMONTADO, legenda sincronizada) · original eng/videos/flow-10-ep3-corte-aterro-v2.mp4 · -bf eng/videos/flow-10-ep3-corte-aterro-v2-bf.mp4 · capa eng/videos/flow-10-ep3-corte-aterro-capa-v2.jpg (padrão aprovado com "EP. 3", 20/12; -bf refeito com ela) · thumbnailOffset 39400 · camisa polo amarelo-mostarda manga curta · legenda (a mesma do flow-10): "Pra estrada passar, o morro inteiro tem que sumir. Mas essa terra toda não vai embora 👀 Ep. 3 · Do mato ao asfalto 🛣️ Na sua opinião, no fim da obra: A) sobra terra B) falta terra. Comenta aqui 👇 #engenhariacivil #terraplenagem #rodovia #obra #pavimentacao" · obs.: legenda pelo Whisper (small, rodado no PC: FLOW-10 V2\palavras.json); clipe 4 = c4b ("compactada", refeito 14/12); clipe 2 cortado em 3,5 s (o áudio repetia a frase do clipe 4 com "apertada", era isso que esticava a legenda no v1); tela final "Sobra ou falta terra na obra?"; cards HyperFrames retimed (hyperframes-ep3). SEGURAR: só vai pra "Prontos, não postados" quando o dono disser "pode postar o v2". O Reel antigo fica no ar.
 
 ## Prontos, não postados
-(nenhum)
+- 2026-12-21 · flow-12 · SÉRIE Do mato ao asfalto Ep. 5 — Drenagem (bueiro, sarjeta, valeta) · original eng/videos/flow-12-ep5-drenagem.mp4 · -bf eng/videos/flow-12-ep5-drenagem-bf.mp4 · capa eng/videos/flow-12-ep5-drenagem-capa.jpg (capa-padrao.html, "Ep. 5 · Drenagem", quadro da chuva levando o aterro; sem ChatGPT, ninguém no PC) · thumbnailOffset 43793 · camisa social verde-menta manga curta · legenda: "Uma noite de chuva desfaz meses de obra. O que segura a estrada fica escondido embaixo dela 👀 Ep. 5 · Do mato ao asfalto 🛣️ Na sua rua, quando chove: A) a água some no bueiro B) vira um rio. Manda pra quem vive reclamando da rua alagada 😅 Comenta aqui 👇 #engenhariacivil #drenagem #rodovia #obra #pavimentacao" · obs.: Raphael só nos clipes 3 e 5; legenda pelo método antigo (Whisper bloqueado no container), conferida na folha de quadros; tela final "A água da sua rua corre ou fica parada?"
 
 ## Pela metade (terminar primeiro)
 
@@ -27,13 +27,12 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 
 ## Fila (do mais forte pro mais fraco; o dono pode trocar a ordem)
 SÉRIE "DO MATO AO ASFALTO" (aprovada pelo dono 04/12): como se faz uma rodovia, do mato até pronta, mostrando o trabalho de cada um. Um episódio por execução, na ordem. Cada episódio tem gancho próprio e funciona sozinho; "Ep. N" só na capa/legenda. Dizer "limpeza do terreno" (nunca "desmatamento") e citar licença ambiental.
-1. Ep. 5 — Drenagem: bueiro e galeria antes do asfalto
-2. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
-3. Ep. 7 — Imprimação: caminhão espargidor, a cola
-4. Ep. 8 — Asfalto: vibroacabadora e rolos
-5. Ep. 9 — Sinalização: faixa, tacha, placa
-6. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
+1. Ep. 6 — Sub-base e base: brita graduada, motoniveladora
+2. Ep. 7 — Imprimação: caminhão espargidor, a cola
+3. Ep. 8 — Asfalto: vibroacabadora e rolos
+4. Ep. 9 — Sinalização: faixa, tacha, placa
+5. Ep. 10 — Rodovia pronta: drone mostrando tudo, do mato ao asfalto
 
 ## Camisas já usadas
-cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa, azul-petróleo camisa de trabalho manga longa, polo amarelo-mostarda manga curta, polo grafite (cinza-chumbo) manga curta
+cáqui, azul-marinho, verde-oliva, vinho, polo azul-claro (manga curta), cinza-claro social manga longa, branca social manga curta, terracota camisa de trabalho manga longa, azul-petróleo camisa de trabalho manga longa, polo amarelo-mostarda manga curta, polo grafite (cinza-chumbo) manga curta, social verde-menta manga curta
 Regra do dono (04/12): variar bem o TIPO e a cor — polo, social manga curta, social manga longa, camisa de trabalho. Nunca repetir cor+tipo.

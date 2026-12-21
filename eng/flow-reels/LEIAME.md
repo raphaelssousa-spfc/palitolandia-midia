@@ -90,3 +90,9 @@ montar.py agora usa o tempo REAL de cada palavra (Whisper) em vez de estimar pel
 - montar.py lê palavras.json da pasta de trabalho (chave = nome do clipe, ex. c4.mp4) e usa esse tempo real; o terminal mostra "tempo real das palavras (Whisper)".
 - Conferir se o clipe fala SÓ a fala dele: o c2 do flow-10 falava também a frase do c4 (por isso a legenda esticou). Se o Whisper mostrar fala a mais, cortar o clipe na pausa.
 - Render HyperFrames em segundo plano é cancelado quando o shell sai: rodar em primeiro plano (timeout ~10 min).
+
+## Notas 21/12 (Flow com tela nova)
+- Projeto: botão "Novo projeto" na home; chip "Vídeo · 720p · 8s · x1" abre a config (Vídeo · Elementos · 9:16 · Veo 3.1 Lite · x1).
+- Referência: + abre a "Biblioteca" → "Fazer upload" (interceptar HTMLInputElement.prototype.click funciona, 1 arquivo por clique) → clicar no item → "Incluir no comando". O painel já vem com o 1º item (às vezes um VÍDEO) selecionado: sempre clicar na foto certa antes de incluir; se o chip virar 360p, passar o mouse no vídeo anexado e clicar no X.
+- Download mais garantido: abrir o clipe → ícone de download no topo → 720p (cai direto na Downloads). Pelo botão direito às vezes não baixa.
+- Whisper no container continua bloqueado (cdn do huggingface): legenda pelo método antigo.
