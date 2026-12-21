@@ -81,3 +81,7 @@ Legendas/comentários fixados de posts já usados (variar):
 - VoM #5 meme 67 x Copa nas buscas do Google 2026 (14/12) — tema quente. Próximos 2 (PM #18 e VoM #6) com tema famoso; o 3º depois dele volta a ser tema quente.
 - PM #18 Pokémon x Google e VoM #6 peixinho dourado (18/12) — tema famoso (sem tema quente). O PRÓXIMO vídeo (VoM #7 ou PM #19, o que vier primeiro) deve ser TEMA QUENTE.
 - PM #19 Capitão América x EUA na guerra (21/12) — TEMA QUENTE (Vingadores: Doutor Destino no cinema). Próximos 2 com tema famoso; o 3º depois dele volta a ser tema quente.
+
+# PLANO 30 DIAS (21/12)
+- Rainha Elizabeth e Marilyn Monroe nasceram no mesmo ano (abr/1926 x jun/1926, 2 meses; em 1956 se conheceram em Londres, as duas com 30) — Banco #8 (no lugar do #1 mamutes, já feito; #2 Oxford feito; #3 guilhotina pulado por ser tema sensível; #4 repete o fato da Nintendo), vaga 1, teste gancho = afirmação impossível. id rainha-marilyn, 21/12, rodada manual pedida pelo dono. Vídeo pronto em videos/rainha-marilyn.mp4, FORA da fila.json até o dono liberar. Novas no kit: PL.queenF, PL.divaF, PL.qmHook, PL.qmTea, PL.qmWind, PL.qmMeet, PL.qmAge.
+  Fechamento: "Comenta se você sabia." / "Manda pra amiga que esconde a idade." / legenda: "A Rainha Elizabeth e a Marilyn Monroe nasceram no mesmo ano. 👑🎬 ..." / comentário: "Você achava que eram da mesma época? SIM ou NÃO 👇"

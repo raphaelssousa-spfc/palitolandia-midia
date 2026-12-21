@@ -3,6 +3,15 @@
 Este repositório guarda a fila de postagem (`fila.json`), os vídeos prontos (`videos/`) e o motor de animação (`motor/`).
 Instagram: @palitolandia.ia (conectado via Windsor.ai, conector `instagram`, conta id `17841460341094597`).
 
+## PLANO 30 DIAS (21/12) — aprovado pelo dono; VALE MAIS que tudo abaixo, temas.md, proximo.md e as séries A/B onde conflitar
+- Ideias: doc "Engenharia reversa do Instagram" (Claude Docs id 4a8d75d1-9ec5-42cf-a396-520e0771a105), aba "Banco @palitolandia.ia" (fatos já conferidos; mudou número/data/nome → conferir, até 3 buscas por vídeo).
+- Ordem das vagas: 1) #1; 2) #5; 3) #11; 4) #6; 5) #23; 6) #2; 7) #12; 8) C1; 9) #4; 10) #15; 11) #21; 12) #10. Fazer a 1ª vaga cuja ideia não está em fila.json (campo "banco"). Tema já feito (temas.md) → próxima ideia livre da mesma faixa (#1–10, #11–20, #21–30), mantendo o teste da vaga. Depois da 12ª, ideias do Banco ainda não feitas.
+- Teste (campo "teste"): vagas 1, 3, 5 = gancho AFIRMAÇÃO IMPOSSÍVEL; 2, 4 = PERGUNTA. Vagas 6 e 8 até 15 s; 7 com 25–30 s. Vagas 9–11 = revelação sempre na mesma cor fixa. Vaga 12 = CTA "Manda pra quem vai duvidar"; a seguinte, pergunta A ou B.
+- Formato Cleópatra; resposta só no final (nunca na capa, legenda, placa ou fala antes da virada).
+- SEM "#N", sem "Parece mentira #N"/"Verdade ou mito? #N" e sem selo de série (vídeo, capa, legenda).
+- Fechamento: pedido de interação (o da vaga; senão variar, nunca repetir o anterior; guardar em temas.md) + "E segue a Palitolândia ponto i a pra ver o próximo." (legenda: "Segue @palitolandia.ia pra ver o próximo.").
+- Voz pm_santa --vel 1.08; sem palavras sensíveis; só a versão COM legenda.
+
 ## DUAS SÉRIES, ALTERNADAS (18/11 — pedido do dono)
 - Série A "PARECE MENTIRA #N": formato de sempre (duas datas/fatos que parecem fora de ordem); tema e número em `proximo.md`.
 - Série B "VERDADE OU MITO? #N" (começa no #1).
