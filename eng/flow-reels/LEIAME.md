@@ -96,3 +96,5 @@ montar.py agora usa o tempo REAL de cada palavra (Whisper) em vez de estimar pel
 - Referência: + abre a "Biblioteca" → "Fazer upload" (interceptar HTMLInputElement.prototype.click funciona, 1 arquivo por clique) → clicar no item → "Incluir no comando". O painel já vem com o 1º item (às vezes um VÍDEO) selecionado: sempre clicar na foto certa antes de incluir; se o chip virar 360p, passar o mouse no vídeo anexado e clicar no X.
 - Download mais garantido: abrir o clipe → ícone de download no topo → 720p (cai direto na Downloads). Pelo botão direito às vezes não baixa.
 - Whisper no container continua bloqueado (cdn do huggingface): legenda pelo método antigo.
+- Fala a mais no fim do clipe (21/12): o Veo às vezes começa outra palavra nos últimos 0,5 s e o vídeo corta seco. Conferir a energia da voz no fim de cada clipe e cortar logo depois da última palavra (com afade de 0,25 s).
+- ASR no container: modelo Whisper do sherpa-onnx baixa do GitHub (k2-fsa/sherpa-onnx releases, asr-models/sherpa-onnx-whisper-small.tar.bz2; pip install sherpa-onnx). Dá o texto, mas sem tempo por palavra.
