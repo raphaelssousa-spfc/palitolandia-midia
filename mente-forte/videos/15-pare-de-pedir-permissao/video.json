@@ -1,0 +1,134 @@
+{
+ "num": 15,
+ "titulo": "Pare de pedir permissão pra ser feliz",
+ "estilo": "K",
+ "frases": [
+  "Quando foi a última vez que você riu sem pedir desculpas?",
+  "Você ri alto na cozinha e de repente se cala.",
+  "Como se a alegria precisasse de licença.",
+  "Passou tanto tempo chorando baixinho que sorrir parece traição.",
+  "Você olha pro celular e pensa que não é hora.",
+  "Deus não esperou você merecer pra te dar o dia de hoje.",
+  "Este é o dia que fez o Senhor.",
+  "Regozijemo-nos e alegremo-nos nele.",
+  "Salmo 118, versículo 24.",
+  "Ser feliz não é esquecer a dor.",
+  "É deixar Deus acender a luz de novo na sua casa.",
+  "Manda pra alguém que anda se proibindo de sorrir.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": [
+  "riu",
+  "desculpas",
+  "cozinha",
+  "licença",
+  "chorando",
+  "traição",
+  "hora",
+  "deus",
+  "merecer",
+  "senhor",
+  "alegremo-nos",
+  "salmo",
+  "feliz",
+  "dor",
+  "luz",
+  "sorrir",
+  "mente"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_riso.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_cozinha.jpg",
+   "frases": [
+    1,
+    2
+   ]
+  },
+  {
+   "arquivo": "3_quarto.jpg",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "4_cama.jpg",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "5_terco.jpg",
+   "frases": [
+    5
+   ]
+  },
+  {
+   "arquivo": "6_vela.jpg",
+   "frases": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "arquivo": "7_sorriso.jpg",
+   "frases": [
+    9
+   ]
+  },
+  {
+   "arquivo": "8_luz.jpg",
+   "frases": [
+    10
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "desculpas"
+  },
+  {
+   "palavra": "cala"
+  },
+  {
+   "palavra": "licença"
+  },
+  {
+   "palavra": "traição"
+  },
+  {
+   "palavra": "hora"
+  },
+  {
+   "palavra": "merecer"
+  },
+  {
+   "palavra": "Senhor"
+  },
+  {
+   "palavra": "alegremo-nos"
+  },
+  {
+   "palavra": "Salmo"
+  },
+  {
+   "palavra": "dor"
+  },
+  {
+   "palavra": "luz"
+  },
+  {
+   "palavra": "sorrir"
+  },
+  {
+   "palavra": "forte"
+  }
+ ]
+}
