@@ -101,3 +101,4 @@ Evitar repetir mecanismo de vídeo já feito (ex.: o #16 olho de gato repetiu o 
 7. Pirâmides de Gizé
 8. Cristo Redentor
 - construção · REFORMA · CARROSSEL #04 · 5 erros que dobram o preço da reforma (erros) · ref.: https://idec.org.br/consultas/dicas-e-direitos/vai-reformar-a-casa-conheca-os-seus-direitos
+- casa · Banco #21 (vaga 2, 26/12) · Por que o mais importante da casa fica enterrado? (viga baldrame: viga deitada embaixo das paredes, no chão; recebe o peso de telhado, laje e parede; espalha e entrega pra fundação (sapata ou estaca); amarra as paredes pra casa trabalhar junta; sem ela cada parte afunda de um jeito e a parede racha; ninguém vê, mas segura tudo; A/B: tem trinca, sim ou não)

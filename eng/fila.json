@@ -394,6 +394,19 @@
       "capa": "videos/pavimentacao-20-buraco-embaixo-capa.jpg",
       "legenda": "Todo buraco tem um começo. E não é onde você tá pensando 🕳️\nManda pro vereador da sua cidade.\nNa sua rua: ainda é trinca ou já virou buraco?\n\n#asfalto #buraco #pavimentacao #engenhariacivil",
       "comentario": "Na sua rua: ainda é trinca ou já virou buraco? 👇"
+    },
+    {
+      "id": "casa-03-baldrame",
+      "status": "pendente",
+      "tipo": "casa",
+      "banco": "#21",
+      "vaga": 2,
+      "data_prevista": "2026-12-26",
+      "teste": "gancho-por_que",
+      "video": "videos/casa-03-baldrame.mp4",
+      "capa": "videos/casa-03-baldrame-capa.jpg",
+      "legenda": "Tem uma parte da sua casa que você nunca viu. E é ela que segura tudo 🏠\nManda pra quem vai construir.\nTem trinca na sua casa: sim ou não?\n\n#engenhariacivil #construcao #obra #fundacao #casa",
+      "comentario": "Tem trinca na sua casa: sim ou não? 👇"
     }
   ],
   "frequencia": "todos os dias, 2 postagens"
