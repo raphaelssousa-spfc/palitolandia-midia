@@ -4,7 +4,7 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
-- Voz **pf_dora**, velocidade 0.92 (mudança pedida pelo dono em 18/12/2026: voz mais emotiva; já é o padrão do fazer.py; `"voz"` e `"vel"` no video.json mudam). Antes era pm_santa. Legenda queimada no vídeo (sempre a versão com legenda).
+- Voz **pm_santa**, velocidade 1.0 (dono pediu pra VOLTAR à voz anterior em 22/12/2026; de 18 a 22/12 foi pf_dora 0.92, vídeos 10–15). Já é o padrão do fazer.py; `"voz"` e `"vel"` no video.json mudam. Legenda queimada no vídeo (sempre a versão com legenda).
 - **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
 - Tamanho (pedido do dono 04/12): vídeos de uns 30 s (28–35 s). Umas 10 frases de conteúdo + 2 de CTA, 7 a 8 fotos (troca de cena a cada 3–5 s).
   Estrutura: gancho forte → a dor (2–3 frases) → a virada com fé (versículo ou frase forte) → o que fazer agora → esperança → CTA. Frases curtas, português simples, nada de clichê de coach.
