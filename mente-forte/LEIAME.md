@@ -4,7 +4,7 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
-- Voz **pm_santa**, vel 1.0 (padrão do fazer.py), enquanto o dono escolhe uma voz de homem mais velho BRASILEIRA. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
+- Voz **pm_santa**, vel 1.0 (padrão do fazer.py). DECISÃO FINAL do dono em 24/12/2026, depois de ouvir umas 30 vozes: fica a pm_santa. Não troque nem ofereça outra sem ele pedir. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
   Roteiro de no máximo **90 palavras** no total, com o CTA, pra caber em 35 s. Evite vírgula, ponto e vírgula e dois-pontos no meio das frases (o timing pode cortar a frase em duas).
   Legenda queimada no vídeo (sempre a versão com legenda).
 - **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
