@@ -1,0 +1,285 @@
+{
+ "num": 17,
+ "titulo": "O áudio da sua mãe",
+ "estilo": "P",
+ "audio": "narracao.wav",
+ "tempos": [
+  [
+   0.15,
+   1.19
+  ],
+  [
+   1.21,
+   2.62
+  ],
+  [
+   3.43,
+   4.06
+  ],
+  [
+   4.95,
+   5.78
+  ],
+  [
+   6.4,
+   8.99
+  ],
+  [
+   9.7,
+   12.12
+  ],
+  [
+   13.0,
+   14.51
+  ],
+  [
+   15.4,
+   17.49
+  ],
+  [
+   17.7,
+   20.62
+  ],
+  [
+   21.36,
+   22.3
+  ],
+  [
+   22.34,
+   23.56
+  ],
+  [
+   24.42,
+   25.72
+  ],
+  [
+   26.63,
+   28.3
+  ],
+  [
+   29.14,
+   30.66
+  ],
+  [
+   31.56,
+   32.37
+  ],
+  [
+   33.45,
+   36.67
+  ],
+  [
+   37.56,
+   40.74
+  ],
+  [
+   41.6,
+   43.25
+  ],
+  [
+   44.12,
+   45.33
+  ]
+ ],
+ "frases": [
+  "Um homem perdeu a mãe.",
+  "Ele guardou um áudio dela.",
+  "Quanto tempo?",
+  "Três segundos.",
+  "Sua mãe manda áudio e você bota pra acelerar.",
+  "Ela começa com: \"Oi, filho, é a mãe.\"",
+  "Como se você não soubesse.",
+  "Conta da vizinha, do preço do tomate.",
+  "E termina dizendo: \"Não precisa responder, tá?\"",
+  "Não era conselho.",
+  "Não era despedida.",
+  "Era apenas ela dizendo:",
+  "\"Filho, traz pão quando vier.\"",
+  "Ele escuta quase toda noite.",
+  "Nunca acelerou.",
+  "Se a sua mãe ainda manda áudio, escuta sempre até o final.",
+  "Manda esse vídeo pra ela saber que você ouve tudo que ela manda.",
+  "E pra saber o quanto você a ama.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "perdeu"
+  },
+  {
+   "palavra": "áudio"
+  },
+  {
+   "palavra": "tempo"
+  },
+  {
+   "palavra": "Três"
+  },
+  {
+   "palavra": "acelerar"
+  },
+  {
+   "palavra": "mãe"
+  },
+  {
+   "palavra": "soubesse"
+  },
+  {
+   "palavra": "tomate"
+  },
+  {
+   "palavra": "responder"
+  },
+  {
+   "palavra": "conselho"
+  },
+  {
+   "palavra": "despedida"
+  },
+  {
+   "palavra": "ela"
+  },
+  {
+   "palavra": "pão"
+  },
+  {
+   "palavra": "noite"
+  },
+  {
+   "palavra": "Nunca"
+  },
+  {
+   "palavra": "final"
+  },
+  {
+   "palavra": "tudo"
+  },
+  {
+   "palavra": "ama"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "dourado": [
+  "perdeu",
+  "áudio",
+  "tempo",
+  "três",
+  "acelerar",
+  "mãe",
+  "soubesse",
+  "tomate",
+  "responder",
+  "conselho",
+  "despedida",
+  "ela",
+  "pão",
+  "noite",
+  "nunca",
+  "final",
+  "tudo",
+  "ama",
+  "forte"
+ ],
+ "pausas": {
+  "12": 1.2
+ },
+ "clipes": [
+  {
+   "arquivo": "01.mp4",
+   "frases": [
+    0,
+    1
+   ]
+  },
+  {
+   "arquivo": "02.mp4",
+   "frases": [
+    2,
+    3
+   ]
+  },
+  {
+   "arquivo": "03.mp4",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "04.mp4",
+   "frases": [
+    5
+   ]
+  },
+  {
+   "arquivo": "05.mp4",
+   "frases": [
+    6
+   ]
+  },
+  {
+   "arquivo": "06.mp4",
+   "frases": [
+    7
+   ]
+  },
+  {
+   "arquivo": "07.mp4",
+   "frases": [
+    8
+   ]
+  },
+  {
+   "arquivo": "08.mp4",
+   "frases": [
+    9,
+    10
+   ]
+  },
+  {
+   "arquivo": "09.mp4",
+   "frases": [
+    11
+   ]
+  },
+  {
+   "arquivo": "10.mp4",
+   "frases": [
+    12
+   ]
+  },
+  {
+   "arquivo": "11.mp4",
+   "frases": [
+    13
+   ]
+  },
+  {
+   "arquivo": "12.mp4",
+   "frases": [
+    14
+   ]
+  },
+  {
+   "arquivo": "13.mp4",
+   "frases": [
+    15
+   ]
+  },
+  {
+   "arquivo": "14.mp4",
+   "frases": [
+    16
+   ]
+  },
+  {
+   "arquivo": "15.mp4",
+   "frases": [
+    17
+   ]
+  }
+ ],
+ "cta": 1,
+ "obs": "Vídeo realista (Google Flow, Veo 3.1 Lite) com narração do dono. Já montado: NÃO refazer."
+}

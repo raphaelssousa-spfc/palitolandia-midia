@@ -91,6 +91,18 @@
  ],
  "fila_temas": [
   {
+   "territorio": "Tempo",
+   "titulo": "O áudio da sua mãe",
+   "ideia": "O que mais faz falta depois é a coisa mais boba.",
+   "emocao": "ternura e nó na garganta",
+   "destinatario": "a mãe",
+   "data": "2026-12-26",
+   "pronto": "videos/17-o-audio-da-sua-mae",
+   "num": 17,
+   "estilo": "P",
+   "legenda": "Ela sempre fala \"não precisa responder, tá?\". Hoje responde. Como sua mãe começa os áudios dela? #mae #familia #amor #reflexao #fe"
+  },
+  {
    "territorio": "Cotidiano",
    "titulo": "A briga no chuveiro",
    "ideia": "Você ganha a discussão e o outro nem estava lá.",
@@ -107,20 +119,21 @@
    "roteiro": "roteiros/ser-pobre-sai-caro.json"
   },
   {
+   "territorio": "Tempo",
+   "titulo": "Quem ficou",
+   "ideia": "O ano muda sozinho. Quem ficou do seu lado ficou porque quis.",
+   "emocao": "humor que vira gratidão",
+   "destinatario": "quem ficou do seu lado o ano inteiro",
+   "roteiro": "roteiros/quem-ficou-reveillon.json",
+   "data": "2026-12-31"
+  },
+  {
    "territorio": "Cotidiano",
    "titulo": "Desculpa, mas...",
    "ideia": "Depois do 'mas' o pedido de desculpa vira defesa.",
    "emocao": "teste com o espectador",
    "destinatario": "alguém pra quem você deve desculpa",
    "roteiro": "roteiros/desculpa-mas.json"
-  },
-  {
-   "territorio": "Tempo",
-   "titulo": "O áudio da sua mãe",
-   "ideia": "O que mais faz falta depois é a coisa mais boba.",
-   "emocao": "ternura e nó na garganta",
-   "destinatario": "a mãe",
-   "roteiro": "roteiros/audio-da-sua-mae.json"
   },
   {
    "territorio": "Filosofia",

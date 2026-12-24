@@ -35,6 +35,12 @@ def dur(p):
 
 # ---------------------------------------------------------------- narração + tempos
 def narracao(d, cfg):
+    if cfg.get("audio"):   # narração pronta (outro site/voz): "audio": "narracao.mp3" + "tempos": [[início, fim], ...] por frase
+        run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/{cfg['audio']}", "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", f"{d}/voice.wav"])
+        D = dur(f"{d}/voice.wav"); assert len(cfg["tempos"]) == len(cfg["frases"]), "tempos e frases com tamanhos diferentes"
+        P = {"duration": D, "frames30": int(round(D * 30)), "phrases": [{"text": f, "s": a, "e": b} for f, (a, b) in zip(cfg["frases"], cfg["tempos"])]}
+        pausas(d, cfg, P); json.dump(P, open(f"{d}/work/phrases.json", "w"), indent=1, ensure_ascii=False)
+        return P
     open(f"{d}/script.txt", "w").write("\n".join(cfg["frases"]) + "\n")
     run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pm_santa"), "--vel", str(cfg.get("vel", 1.0))])
     # o alinhador corta em vírgula/dois-pontos: ele recebe o texto sem pontuação no meio (a voz e a legenda usam o texto certo)

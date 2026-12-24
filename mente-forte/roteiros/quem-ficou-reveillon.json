@@ -1,0 +1,117 @@
+{
+ "titulo": "Quem ficou",
+ "territorio": "Tempo",
+ "aprovado": false,
+ "destinatario": "quem ficou do seu lado o ano inteiro",
+ "interpretacao": "começa leve, quase rindo. Desacelera em 'Olha em volta'. 'Quem ficou, ficou porque quis' sai baixo e devagar.",
+ "cenas": [
+  "fogos vistos da janela ou da rua",
+  "louça de festa na pia",
+  "contas em cima da mesa",
+  "família de branco comendo na ceia",
+  "pessoa se olhando no espelho, roupa branca",
+  "rosto pensando no meio da festa",
+  "família brasileira reunida à noite",
+  "alguém consolando outra pessoa",
+  "casal ou amigos conversando na cozinha",
+  "pessoa parada perto da porta de casa",
+  "brinde simples com copo, gente de branco",
+  "fogos no céu",
+  "abraço apertado na virada",
+  "família abraçada",
+  "duas mãos dadas",
+  "abraço demorado"
+ ],
+ "legenda": "Meia-noite e um e a farofa já tava na roupa. Quem vai tá do teu lado na virada? #reveillon #anonovo #familia #gratidao #reflexao",
+ "frases": [
+  "Meia-noite e um: ano novo.",
+  "A louça continua na pia.",
+  "O boleto continua com o mesmo vencimento.",
+  "A roupa branca já tem mancha de farofa.",
+  "E você é a mesma pessoa de dois minutos atrás.",
+  "Então o que mudou?",
+  "Olha em volta.",
+  "Tem alguém aí que te viu no pior dia desse ano.",
+  "Que ouviu a mesma reclamação dez vezes.",
+  "Que podia ter ido embora em março.",
+  "E tá aí, com um copo de plástico na mão, te desejando feliz ano novo.",
+  "O ano vai embora sozinho.",
+  "Quem ficou, ficou porque quis.",
+  "Ciclo novo nem sempre é gente nova.",
+  "Às vezes é a mesma gente, escolhendo você de novo.",
+  "Manda esse vídeo pra quem ficou.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "novo"
+  },
+  {
+   "palavra": "louça"
+  },
+  {
+   "palavra": "boleto"
+  },
+  {
+   "palavra": "farofa"
+  },
+  {
+   "palavra": "mesma"
+  },
+  {
+   "palavra": "mudou"
+  },
+  {
+   "palavra": "volta"
+  },
+  {
+   "palavra": "pior"
+  },
+  {
+   "palavra": "dez"
+  },
+  {
+   "palavra": "março"
+  },
+  {
+   "palavra": "plástico"
+  },
+  {
+   "palavra": "sozinho"
+  },
+  {
+   "palavra": "quis"
+  },
+  {
+   "palavra": "Ciclo"
+  },
+  {
+   "palavra": "escolhendo"
+  },
+  {
+   "palavra": "ficou"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "pausas": {
+  "0": 0.6,
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.4,
+  "4": 0.7,
+  "5": 1.2,
+  "6": 0.8,
+  "7": 0.4,
+  "8": 0.3,
+  "9": 0.8,
+  "10": 1.0,
+  "11": 0.5,
+  "12": 1.4,
+  "13": 0.4,
+  "14": 0.9,
+  "15": 0.3
+ },
+ "cta": 1
+}

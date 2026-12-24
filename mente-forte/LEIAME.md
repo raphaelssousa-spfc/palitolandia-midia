@@ -50,6 +50,10 @@ O dono cansou de vídeo igual: dor escondida → "Deus viu" → versículo → "
 ## Passo a passo
 0. PENDENTE PRIMEIRO: se houver item em `estado.json` → feitos com `postado_em` null, o vídeo já está pronto na pasta dele. NÃO faça outro: poste esse (mp4 + legenda.txt), ponha a data em `postado_em` e encerre.
 1. Tema: o 1º de `estado.json` → `fila_temas` (tem territorio, titulo, ideia, emocao, destinatario e às vezes "roteiro" pronto).
+   **Item com "data" (AAAA-MM-DD, America/Fortaleza):** só vai ao ar nesse dia. Se hoje é a data de algum item, ele passa na frente de todos.
+   Se o 1º da fila tem data futura, pule e pegue o próximo sem data. Se a data já passou e ele não foi postado, volta a ser item normal (menos tema de réveillon: tire da fila).
+   **Item com "pronto":** o vídeo JÁ ESTÁ MONTADO nessa pasta (mp4 + legenda.txt). NÃO refaça nada: pule direto pra postagem com a legenda dele e,
+   no estado.json, passe pra `feitos` com o num, titulo, pasta, legenda e estilo do item. Isso vale mesmo que o item não tenha "roteiro".
    Se a fila acabar, crie ideias novas seguindo as REGRAS DE ROTEIRO e o rodízio.
 2. Roteiro: escreva `video.json` (modelo: `videos/16-a-cadeira-vazia/video.json`): `num`, `titulo`, `estilo`, `frases`, `efeitos`
    (uma {"palavra": ...} por frase), `clipes` (toda frase antes do CTA precisa de cena), `cta`, `pausas`.
