@@ -1,0 +1,100 @@
+{
+ "titulo": "Desculpa, mas...",
+ "territorio": "Cotidiano",
+ "aprovado": false,
+ "destinatario": "alguém pra quem você deve desculpa",
+ "interpretacao": "calmo, como quem propõe um teste. As desculpas com 'mas' saem apressadas. A última sai devagar.",
+ "cenas": [
+  "duas pessoas de costas uma pra outra na sala",
+  "celular com conversa parada, sem texto legível",
+  "casal discutindo na cozinha",
+  "pessoa olhando o celular sem responder",
+  "pessoa sentada longe na cama",
+  "rosto de perto pensando",
+  "mãos separadas na mesa",
+  "mão se aproximando da outra",
+  "duas pessoas frente a frente, em silêncio",
+  "abraço de reconciliação"
+ ],
+ "legenda": "Repara na próxima vez que alguém te pedir desculpa. Quase sempre tem um mas. Qual você ouviu e nunca esqueceu? #desculpa #relacionamento #familia #reflexao #fe",
+ "frases": [
+  "Tem uma palavra que apaga qualquer pedido de desculpa.",
+  "Tenta achar.",
+  "Desculpa ter gritado, mas você também provoca.",
+  "Desculpa ter sumido, mas eu ando cheio de coisa.",
+  "Desculpa, mas você é muito sensível.",
+  "Achou?",
+  "É o mas.",
+  "Antes dele tem um pedido.",
+  "Depois dele tem uma defesa.",
+  "Agora escuta sem ele.",
+  "Desculpa ter gritado.",
+  "Só isso.",
+  "É mais curto e muito mais difícil.",
+  "Se você deve uma dessas, manda esse vídeo e escreve a sua sem o mas.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "apaga"
+  },
+  {
+   "palavra": "achar"
+  },
+  {
+   "palavra": "gritado"
+  },
+  {
+   "palavra": "sumido"
+  },
+  {
+   "palavra": "sensível"
+  },
+  {
+   "palavra": "Achou"
+  },
+  {
+   "palavra": "mas"
+  },
+  {
+   "palavra": "pedido"
+  },
+  {
+   "palavra": "defesa"
+  },
+  {
+   "palavra": "sem"
+  },
+  {
+   "palavra": "gritado"
+  },
+  {
+   "palavra": "isso"
+  },
+  {
+   "palavra": "difícil"
+  },
+  {
+   "palavra": "sem"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "pausas": {
+  "0": 0.5,
+  "1": 0.5,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.7,
+  "5": 1.0,
+  "6": 0.6,
+  "8": 0.6,
+  "9": 0.6,
+  "10": 1.5,
+  "11": 0.6,
+  "12": 0.8,
+  "13": 0.3
+ },
+ "cta": 1
+}

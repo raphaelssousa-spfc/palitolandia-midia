@@ -90,8 +90,198 @@
   }
  ],
  "fila_temas": [
-  "Quem te viu no chão vai te ver de pé",
-  "Gratidão pelo que você já tem enquanto espera o que pediu",
-  "Ninguém vai fazer por você (levanta e começa hoje, do jeito que dá)"
+  {
+   "territorio": "Cotidiano",
+   "titulo": "A briga no chuveiro",
+   "ideia": "Você ganha a discussão e o outro nem estava lá.",
+   "emocao": "humor",
+   "destinatario": "quem discute sozinho no banho",
+   "roteiro": "roteiros/briga-no-chuveiro.json"
+  },
+  {
+   "territorio": "Dinheiro",
+   "titulo": "Ser pobre sai caro",
+   "ideia": "Quem tem pouco paga mais por tudo. Não é falta de organização, é falta de folga.",
+   "emocao": "indignação",
+   "destinatario": "quem fez o pouco render em casa",
+   "roteiro": "roteiros/ser-pobre-sai-caro.json"
+  },
+  {
+   "territorio": "Cotidiano",
+   "titulo": "Desculpa, mas...",
+   "ideia": "Depois do 'mas' o pedido de desculpa vira defesa.",
+   "emocao": "teste com o espectador",
+   "destinatario": "alguém pra quem você deve desculpa",
+   "roteiro": "roteiros/desculpa-mas.json"
+  },
+  {
+   "territorio": "Tempo",
+   "titulo": "O áudio da sua mãe",
+   "ideia": "O que mais faz falta depois é a coisa mais boba.",
+   "emocao": "ternura e nó na garganta",
+   "destinatario": "a mãe",
+   "roteiro": "roteiros/audio-da-sua-mae.json"
+  },
+  {
+   "territorio": "Filosofia",
+   "titulo": "1.024 pessoas",
+   "ideia": "Voltando 10 gerações são 1.024 lugares na sua árvore (2 elevado a 10). Você é o encontro de gente que nem sabe o nome.",
+   "emocao": "admiração, matemática",
+   "destinatario": "alguém da família"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "O vilão da história",
+   "ideia": "Alguém conta de quem o machucou. No fim essa pessoa é você. Você também é o vilão de alguém.",
+   "emocao": "1ª pessoa com reviravolta",
+   "destinatario": "alguém que você machucou"
+  },
+  {
+   "territorio": "Disciplina",
+   "titulo": "A fila sem celular",
+   "ideia": "A mão vai sozinha pro bolso. A gente não foge do tédio, foge da própria companhia.",
+   "emocao": "experimento, inquietação",
+   "destinatario": "o amigo que não larga o celular"
+  },
+  {
+   "territorio": "Provocação",
+   "titulo": "Vou orar por você",
+   "ideia": "Às vezes é amor. Às vezes é um jeito educado de ir embora.",
+   "emocao": "incômodo",
+   "destinatario": "quem ficou de verdade do seu lado"
+  },
+  {
+   "territorio": "Superação",
+   "titulo": "A carta de 30 anos",
+   "ideia": "FICÇÃO. Aos 61 ela aprende a ler só pra abrir o bilhete do marido que morreu. Era lista de compras. No fim: 'e o doce que ela gosta'.",
+   "emocao": "história com reviravolta terna",
+   "destinatario": "a pessoa que lembra do doce que você gosta"
+  },
+  {
+   "territorio": "Tempo",
+   "titulo": "A foto que você odiou",
+   "ideia": "Você se achou feio nela. Dez anos depois acha a pessoa da foto linda.",
+   "emocao": "nostalgia",
+   "destinatario": "a amiga que vive falando mal da própria foto"
+  },
+  {
+   "territorio": "Dinheiro",
+   "titulo": "Quanto custa em horas?",
+   "ideia": "Conta: R$ 2.200 por 220 horas = R$ 10 a hora. Tênis de R$ 400 = 40 horas de vida.",
+   "emocao": "conta, surpresa",
+   "destinatario": "quem trabalhou pra te dar alguma coisa"
+  },
+  {
+   "territorio": "Cotidiano",
+   "titulo": "Até dar o ponto",
+   "ideia": "A receita da vó não tem medida. Tem coisa que só se aprende ficando perto.",
+   "emocao": "humor e saudade",
+   "destinatario": "a vó, ou quem cozinha na família"
+  },
+  {
+   "territorio": "Filosofia",
+   "titulo": "Dois irmãos, o mesmo dia",
+   "ideia": "Um lembra de festa, o outro de medo. Memória é versão, não gravação.",
+   "emocao": "história, dúvida",
+   "destinatario": "seu irmão ou irmã"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "A parede que ninguém pintou",
+   "ideia": "O novo dono pinta a casa toda menos os risquinhos da altura de uma criança. Um estranho pode cuidar da sua memória.",
+   "emocao": "delicadeza",
+   "destinatario": "quem cresceu na mesma casa que você"
+  },
+  {
+   "territorio": "Disciplina",
+   "titulo": "O funcionário Amanhã",
+   "ideia": "Você manda tudo pra ele: dieta, conta, conversa difícil. Ele nunca aceitou o emprego.",
+   "emocao": "humor",
+   "destinatario": "o amigo que começa tudo na segunda"
+  },
+  {
+   "territorio": "Provocação",
+   "titulo": "A ajuda com câmera",
+   "ideia": "Quem recebeu a cesta básica virou cenário (Mateus 6:3).",
+   "emocao": "indignação",
+   "destinatario": "quem te ajudou e nunca contou pra ninguém"
+  },
+  {
+   "territorio": "Superação",
+   "titulo": "O homem de Amazing Grace",
+   "ideia": "FATO CONFERIDO: John Newton se converteu em 1748, foi capitão de navio negreiro até 1754, escreveu o hino em 1772 e só publicou contra o tráfico em 1788. Crer pode ser num dia, enxergar o próprio erro pode levar décadas. NÃO citar a letra do hino.",
+   "emocao": "fato histórico, choque",
+   "destinatario": "alguém que está mudando devagar"
+  },
+  {
+   "territorio": "Tempo",
+   "titulo": "A amizade que acabou sem briga",
+   "ideia": "Ninguém errou, só pararam de ligar. Nem todo fim tem culpado.",
+   "emocao": "melancolia",
+   "destinatario": "aquele amigo que sumiu"
+  },
+  {
+   "territorio": "Dinheiro",
+   "titulo": "O número que anda",
+   "ideia": "O salário que era seu sonho virou o que você reclama hoje. Quanto é o bastante?",
+   "emocao": "pergunta",
+   "destinatario": "quem começou do zero com você"
+  },
+  {
+   "territorio": "Cotidiano",
+   "titulo": "Qual o nome dele?",
+   "ideia": "Ele abre o portão pra você há anos. Dá pra ver alguém todo dia e nunca enxergar.",
+   "emocao": "pergunta desconfortável",
+   "destinatario": "quem trabalha onde ninguém repara"
+  },
+  {
+   "territorio": "Filosofia",
+   "titulo": "Ele sabia o final e chorou",
+   "ideia": "Jesus ia ressuscitar Lázaro e mesmo assim chorou (João 11:35). Esperança não proíbe tristeza.",
+   "emocao": "reflexão",
+   "destinatario": "quem ouviu 'não chora' quando precisava chorar"
+  },
+  {
+   "territorio": "Disciplina",
+   "titulo": "O herói que pediu pra ser amarrado",
+   "ideia": "Odisseia, canto 12: Ulisses manda prendê-lo ao mastro antes de ouvir as sereias. Disciplina é conhecer a fraqueza antes da hora.",
+   "emocao": "analogia inesperada",
+   "destinatario": "quem está tentando largar alguma coisa"
+  },
+  {
+   "territorio": "Provocação",
+   "titulo": "O profeta que ficou com raiva do perdão",
+   "ideia": "Jonas se irrita porque Deus perdoou Nínive (Jonas 4). A gente quer perdão pra si e castigo pro outro.",
+   "emocao": "provocação com humor",
+   "destinatario": "a pessoa que você ainda não perdoou"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "O relojoeiro",
+   "ideia": "O relógio da praça vivia 5 minutos adiantado de propósito e ninguém perdia o trem. O dono achou a história boa mas sem vontade de compartilhar: reescrever com destinatário claro.",
+   "emocao": "parábola, mistério",
+   "destinatario": "quem te ajudou escondido"
+  },
+  {
+   "territorio": "Superação",
+   "titulo": "O fracasso que não ensinou nada",
+   "ideia": "Nem toda queda traz lição. Às vezes só doeu. Seguir também é parar de procurar o motivo.",
+   "emocao": "consolo sem lição de moral",
+   "destinatario": "quem está cansado de ouvir 'tudo tem um motivo'"
+  },
+  {
+   "territorio": "Cotidiano",
+   "titulo": "O elogio que você devolve",
+   "ideia": "'Que nada, é roupa velha.' O elogio dura 2 segundos, a crítica mora anos.",
+   "emocao": "observação",
+   "destinatario": "quem nunca aceita elogio"
+  },
+  {
+   "territorio": "Filosofia",
+   "titulo": "Eu era motorista",
+   "ideia": "Perguntam ao aposentado o que ele faz e ele responde no passado. A gente confunde profissão com nome.",
+   "emocao": "conversa imaginária",
+   "destinatario": "um aposentado da família"
+  }
  ]
 }

@@ -1,0 +1,91 @@
+{
+ "titulo": "Ser pobre sai caro",
+ "territorio": "Dinheiro",
+ "aprovado": false,
+ "destinatario": "quem fez o pouco render na sua casa",
+ "interpretacao": "firme, indignado sem gritar. Amolece em 'tem gente que fez'.",
+ "cenas": [
+  "moedas contadas na mesa",
+  "prateleira de mercado, pacotes grandes, sem marca",
+  "mão pegando pacote pequeno",
+  "capô de carro aberto",
+  "carro parado, pessoa preocupada",
+  "carnê ou boleto e calculadora",
+  "pessoa pensativa na mesa com contas",
+  "mãos arrumando mochila e caderno",
+  "bolo simples com vela, família em volta",
+  "mãos mais velhas segurando mãos mais novas"
+ ],
+ "legenda": "Tem casa em que o dinheiro era pouco e mesmo assim tinha bolo de aniversário. Quem fazia essa mágica na sua? #dinheiro #familia #gratidao #reflexao #fe",
+ "frases": [
+  "Ser pobre sai caro.",
+  "Quem tem dinheiro leva o pacote grande e paga menos no quilo.",
+  "Quem não tem leva o pequeno e paga mais.",
+  "Quem tem conserta o carro na hora.",
+  "Quem não tem espera, e o barulhinho vira motor.",
+  "Quem tem paga à vista com desconto.",
+  "Quem não tem parcela e paga juros.",
+  "Aí vem alguém e diz que é falta de organização.",
+  "Tem gente que fez um salário virar aluguel, comida e caderno novo.",
+  "E ainda sobrou pro seu bolo de aniversário.",
+  "Isso não é falta de organização.",
+  "É a melhor administração que você já viu.",
+  "Manda pra quem fez o pouco render na sua casa.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "caro"
+  },
+  {
+   "palavra": "menos"
+  },
+  {
+   "palavra": "mais"
+  },
+  {
+   "palavra": "hora"
+  },
+  {
+   "palavra": "motor"
+  },
+  {
+   "palavra": "desconto"
+  },
+  {
+   "palavra": "juros"
+  },
+  {
+   "palavra": "organização"
+  },
+  {
+   "palavra": "salário"
+  },
+  {
+   "palavra": "aniversário"
+  },
+  {
+   "palavra": "falta"
+  },
+  {
+   "palavra": "administração"
+  },
+  {
+   "palavra": "render"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "pausas": {
+  "0": 0.7,
+  "2": 0.4,
+  "4": 0.4,
+  "6": 0.5,
+  "7": 1.0,
+  "8": 0.4,
+  "9": 0.8,
+  "11": 0.8
+ },
+ "cta": 1
+}

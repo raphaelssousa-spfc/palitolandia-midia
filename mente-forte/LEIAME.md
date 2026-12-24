@@ -5,14 +5,12 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 
 ## Regras do dono (valem sempre)
 - Voz **pm_santa**, vel 1.0 (padrão do fazer.py). DECISÃO FINAL do dono em 24/12/2026, depois de ouvir umas 30 vozes: fica a pm_santa. Não troque nem ofereça outra sem ele pedir. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
-  Roteiro de no máximo **90 palavras** no total, com o CTA, pra caber em 35 s. Evite vírgula, ponto e vírgula e dois-pontos no meio das frases (o timing pode cortar a frase em duas).
   Legenda queimada no vídeo (sempre a versão com legenda).
-- **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
-- Tamanho (pedido do dono 04/12): vídeos de uns 30 s (28–35 s). Umas 10 frases de conteúdo + 2 de CTA, 7 a 8 fotos (troca de cena a cada 3–5 s).
-  Estrutura: gancho forte → a dor (2–3 frases) → a virada com fé (versículo ou frase forte) → o que fazer agora → esperança → CTA. Frases curtas, português simples, nada de clichê de coach.
-- **Final de verdade**, nunca terminar do nada. As 2 últimas frases são sempre o CTA:
-  penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
-  última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
+- **Roteiro:** veja a seção REGRAS DE ROTEIRO (24/12/2026), que manda em tudo que for texto.
+- Tamanho: 30 a 60 s (uns 80 a 120 palavras). Cena nova a cada 3–5 s, 8 a 11 cenas.
+- **Final de verdade**, nunca terminar do nada. Penúltima parte = UM pedido só, ligado ao tema e com destinatário claro
+  ("Manda esse vídeo pra ela."). Última frase = "E segue o Mente Forte." (tela final com a logo).
+  Use "cta": 1 pra só a última frase ficar na tela da logo; as outras precisam de cena.
 - Logo + @mentefortefe embaixo, na zona segura (o fazer.py já faz).
 - ESTILO DA LEGENDA (escolha do dono em 24/12/2026, ele achou os antigos muito feios): SÓ dois estilos, REVEZANDO a cada vídeo. No video.json, "estilo":
   **O** palavra grande (texto pequeno, palavra forte grande e dourada) · **P** acende (a frase aparece apagada e acende com a voz).
@@ -21,33 +19,40 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   Teste rápido: `python3 tools/fazer.py <pasta> --previa --estilo O`. Barra dourada de progresso no topo vale pra todos.
   SEM emoji e NADA por cima do meio das fotos (não acrescente outros efeitos).
   No video.json, "efeitos": uma entrada por frase com {"palavra": "<a palavra forte da frase>"} (a que mais pesa: "Deus", "noites", "chorou"...).
-- Arquivos de cada vídeo no PC: `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\CANAL DARK\MENTE FORTE\NN - <Título sem acento>\`
+- Arquivos de cada vídeo no PC: `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\PROJETOS CLAUDE\TENTATIVAS DE RENDA\MENTE FORTE\NN - <Título sem acento>\`
   (vídeo final, roteiro.txt, legenda.txt, fotos/). Uma pasta nova por vídeo. Não apagar nada do PC.
 - Legenda do post: NOVA a cada vídeo, ligada ao tema, jeito de gente falando (sem cara de IA, sem "transforme", sem lista).
-  1–2 frases curtas + 1 pedido de comentário + 5 a 7 hashtags (#fe #superacao #reflexao #motivacao + 2–3 do tema). Sem @ de ninguém.
+  1–2 frases curtas + 1 pergunta que a pessoa queira responder + 5 hashtags do tema. Sem @ de ninguém.
+  Não invente história pessoal do dono na legenda ("lá em casa...", "eu fiz...").
 
-## TOM EMOCIONAL (pedido do dono 18/12/2026 — manda mais que qualquer número de frases acima ou no texto da tarefa)
-O dono achou os vídeos genéricos, fracos e sem gancho. Cada vídeo agora tem que TOCAR O CORAÇÃO: fazer refletir, chorar, pensar e compartilhar.
-- Nada de frase de efeito solta nem clichê de coach ("seu limite é mentira", "o limite de hoje é o aquecimento de amanhã" = exemplo do que NÃO fazer).
-- Conte uma CENA concreta e humana, em 2ª pessoa, com detalhe que a pessoa reconhece e sente na garganta:
-  a mãe que fingiu que já tinha comido, o pai que nunca disse "eu te amo" mas acordava às 4h, ligar pra alguém que não atende mais,
-  o quarto escuro depois de chorar baixinho pra ninguém ouvir, a oração que você faz sem saber o que pedir, a cadeira vazia na mesa.
-- Estrutura: 1) gancho que dá um nó (uma verdade dolorosa ou pergunta que ninguém faz: "Quando foi a última vez que alguém te perguntou se você está bem de verdade?")
-  → 2) a cena específica (3–4 frases curtas, sensoriais) → 3) a virada: Deus estava ali / você não estava sozinho (versículo da Almeida CURTO e certo, com livro e número)
-  → 4) uma frase final que fica ecoando (verdade simples, sem moral de professor) → 5) CTA pessoal: "Manda pra alguém que você ama / pra quem tá passando por isso" + "E segue o Mente Forte."
-- Tamanho: 10 a 12 frases, uns 30–35 s, 7 a 8 fotos (as regras de cima valem). Frases curtas, ritmo de quem fala baixinho, com pausa.
-- Legenda do post: 1–2 frases que continuam a emoção + pergunta que faça a pessoa escrever algo pessoal (não só "comenta amém") + 5 hashtags.
-- Fotos: gente de verdade, mãos, janela, luz fraca, igreja/terço/Bíblia, mesa, estrada. Nada de paisagem genérica de montanha.
-- Antes de renderizar, releia o roteiro e pergunte: "isso faria alguém mandar pra mãe?" Se não, reescreva.
-- Temas da fila que viram cena: troque os abstratos por situações (ex.: "Quem te viu no chão vai te ver de pé" → alguém que levantou depois de perder tudo e a mãe orando na cozinha).
+## REGRAS DE ROTEIRO (pedido do dono 24/12/2026 — substituem o molde antigo)
+O dono cansou de vídeo igual: dor escondida → "Deus viu" → versículo → "manda pra alguém". Esse molde está PROIBIDO como padrão.
+1. **Uma ideia central nova por vídeo.** Comece por uma observação, contradição, história ou situação real, não por frase de efeito.
+2. **Não repita** lição, conclusão, conflito, metáfora, estrutura, tipo de personagem nem tipo de gancho. Antes de escrever, leia as `frases` dos
+   últimos 10 `videos/*/video.json` e compare. Já gastos: "sua hora vai chegar", "Deus não esqueceu", semente que cresce quieta, chorar escondido,
+   porta fechada, "você aguentou", abrir com "Quando foi a última vez...". Se a ideia for igual com outras palavras, jogue fora e faça outra.
+3. **VONTADE DE COMPARTILHAR (o mais importante).** Quem assiste tem que pensar numa PESSOA. O campo "destinatario" diz quem é. O vídeo fala o que
+   quem assiste não consegue dizer pra essa pessoa. História bonita sobre um estranho não basta. Detalhe pequeno e concreto emociona mais que discurso
+   (modelo aprovado: `roteiros/audio-da-sua-mae.json`, a frase do pão).
+4. **Varie o formato** (história com reviravolta, parábola, humor, conta, fato histórico, conversa, pergunta, 1ª pessoa) e a **emoção** (humor, nostalgia,
+   indignação, ternura, espanto, melancolia, gratidão). Nem tudo é superação. Siga "emocao" do item da fila.
+5. **Fé** só onde a ideia pede. Não é obrigatório ter versículo. Se tiver, Almeida, curto e certo, com livro e número.
+6. **Não invente** pesquisa, dado nem fato. Fato histórico só conferido em fonte. Caso inventado: "um homem", nunca "um amigo meu".
+7. Não transforme tudo em ordem pra mudar de vida. O final pode ser pergunta, descoberta, riso ou silêncio.
+8. Português bonito: "você a ama", não "ama ela". Sem cacofonia. Frase curta, jeito de gente falando.
+9. **Territórios em rodízio** (nunca dois iguais seguidos): Tempo, Dinheiro, Disciplina, Filosofia, Histórias, Provocação, Superação, Cotidiano.
+10. Teste final: "eu mandaria isso pra alguém? pra quem?" Sem resposta na hora, reescreva.
+- **Roteiro pronto:** item da fila com "roteiro" → use as `frases`, `efeitos`, `pausas`, `cta` e `legenda` desse arquivo PALAVRA POR PALAVRA. Só escolha as cenas (campo "cenas" ajuda).
+- **Pausas:** `"pausas": {"12": 2.0}` no video.json põe 2 s de silêncio depois da frase 12 (começa em 0). Use nas viradas.
+- Vírgula, dois-pontos e aspas no meio da frase podem. Mas só UMA frase (um ponto final) por item.
+- Imagens: gente de verdade, mãos, cozinha, janela, rua. Nada de paisagem genérica. Cena tem que combinar com a frase.
 
 ## Passo a passo
 0. PENDENTE PRIMEIRO: se houver item em `estado.json` → feitos com `postado_em` null, o vídeo já está pronto na pasta dele. NÃO faça outro: poste esse (mp4 + legenda.txt), ponha a data em `postado_em` e encerre.
-1. Tema: o 1º de `estado.json` → `fila_temas` (se acabar, invente um novo no mesmo estilo: dor do dia a dia + virada de fé/força).
-2. Roteiro: escreva `video.json` (modelo: `videos/07-ninguem-viu/video.json`):
-   `num` (próximo número), `titulo`, `frases` (umas 12, cada uma termina com ponto), `dourado` (palavras-chave minúsculas que ficam douradas),
-   `clipes` (7 a 8 fotos; cada uma cobre as frases listadas; todas as frases antes do CTA precisam de foto), `cta`: 2,
-   `efeitos` (uma {"palavra": ...} por frase, a palavra forte que fica gigante).
+1. Tema: o 1º de `estado.json` → `fila_temas` (tem territorio, titulo, ideia, emocao, destinatario e às vezes "roteiro" pronto).
+   Se a fila acabar, crie ideias novas seguindo as REGRAS DE ROTEIRO e o rodízio.
+2. Roteiro: escreva `video.json` (modelo: `videos/16-a-cadeira-vazia/video.json`): `num`, `titulo`, `estilo`, `frases`, `efeitos`
+   (uma {"palavra": ...} por frase), `clipes` (toda frase antes do CTA precisa de cena), `cta`, `pausas`.
 3. Fotos: ache IDs no Pexels com WebSearch (`site:pexels.com/photo <termo em inglês>`) ou pelo navegador embutido do PC
    (`fetch('/search/<termo>/?orientation=portrait')` numa aba do pexels.com e pegue `/photo/...-<ID>/`).
    Baixe pelo servidor: `curl -o clipes/N_nome.jpg "https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2000"`.

@@ -8,7 +8,8 @@ A pasta tem:
   video.json  {"num": 7, "frases": [...], "dourado": [...], "clipes": [{"arquivo": "1_x.mp4", "frases": [0], "inicio": 0}, ...], "cta": 2}
               - frases: uma frase por item, na ordem da narração. As 2 últimas (cta) são o final: "Manda esse vídeo..." e "E segue o Mente Forte."
               - dourado: palavras (minúsculas, sem pontuação) que ficam douradas na legenda.
-              - clipes: cada clipe cobre as frases listadas (índices), começando no segundo "inicio" do clipe.
+              - pausas (opcional): {"12": 2.0} = 2 s de silêncio a mais depois da frase 12 (índice começa em 0).
+      - clipes: cada clipe cobre as frases listadas (índices), começando no segundo "inicio" do clipe.
                 Todas as frases antes do CTA precisam de um clipe. O CTA usa o fundo escuro com a logo grande.
   clipes/<arquivo>  os MP4 verticais do Pexels.
 Voz: pm_santa, vel 1.0 (velho2 saiu em 24/12/2026: sotaque de Portugal). Legenda branca com palavras douradas no terço de cima, logo + @mentefortefe fixos
@@ -36,11 +37,30 @@ def dur(p):
 def narracao(d, cfg):
     open(f"{d}/script.txt", "w").write("\n".join(cfg["frases"]) + "\n")
     run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pm_santa"), "--vel", str(cfg.get("vel", 1.0))])
-    run([sys.executable, f"{HERE}/timing.py", f"{d}/voice.wav", f"{d}/script.txt", "--out", f"{d}/work"])
+    # o alinhador corta em vírgula/dois-pontos: ele recebe o texto sem pontuação no meio (a voz e a legenda usam o texto certo)
+    limpa = lambda f: re.sub(r'[,;:.!?"“”]+', "", f).strip() + "."
+    open(f"{d}/work/script_tempo.txt", "w").write("\n".join(limpa(f) for f in cfg["frases"]) + "\n")
+    run([sys.executable, f"{HERE}/timing.py", f"{d}/voice.wav", f"{d}/work/script_tempo.txt", "--out", f"{d}/work"])
     P = json.load(open(f"{d}/work/phrases.json"))
     if len(P["phrases"]) != len(cfg["frases"]):
         sys.exit(f"timing achou {len(P['phrases'])} frases, roteiro tem {len(cfg['frases'])}: confira a pontuação")
+    for p, f in zip(P["phrases"], cfg["frases"]): p["text"] = f
+    pausas(d, cfg, P)
+    json.dump(P, open(f"{d}/work/phrases.json", "w"), indent=1, ensure_ascii=False)
     return P
+
+def pausas(d, cfg, P):
+    """video.json "pausas": {"12": 2.0} = 2 s de silêncio a mais DEPOIS da frase 12 (índice começa em 0)."""
+    ps = sorted((int(k), float(v)) for k, v in cfg.get("pausas", {}).items())
+    if not ps: return
+    with wave.open(f"{d}/voice.wav") as w: par = w.getparams(); raw = w.readframes(par.nframes)
+    fb = par.sampwidth * par.nchannels; ph = P["phrases"]; out, ant = [], 0
+    cortes = [(int((ph[i]["e"] + ph[i + 1]["s"]) / 2 * par.framerate), v) for i, v in ps]
+    for c, v in cortes: out += [raw[ant * fb:c * fb], bytes(int(v * par.framerate) * fb)]; ant = c
+    with wave.open(f"{d}/voice.wav", "wb") as w: w.setparams(par); w.writeframes(b"".join(out) + raw[ant * fb:])
+    for k, p in enumerate(ph):
+        a = sum(v for i, v in ps if i < k); p["s"] = round(p["s"] + a, 3); p["e"] = round(p["e"] + a, 3)
+    P["duration"] += sum(v for _, v in ps); P["frames30"] = int(round(P["duration"] * 30))
 
 # ---------------------------------------------------------------- trilha + efeitos
 def trilha(d, P):

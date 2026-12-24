@@ -1,0 +1,118 @@
+{
+ "titulo": "O áudio da sua mãe",
+ "territorio": "Tempo",
+ "aprovado": true,
+ "destinatario": "a mãe de quem assiste",
+ "interpretacao": "começa quase rindo. Cai de tom em 'perdeu a mãe'. A frase do pão é leve, sem choro.",
+ "cenas": [
+  "dedo no celular, andando com pressa",
+  "senhora na cozinha sorrindo e falando no celular",
+  "homem sozinho na cama, luz só da tela",
+  "celular no ouvido, olhos fechados",
+  "NA FRASE DO PÃO: pão na mesa, ninguém em volta",
+  "janela à noite",
+  "pessoa ouvindo áudio e sorrindo",
+  "mãe olhando o celular e sorrindo",
+  "mãe e filho adulto se abraçando na porta"
+ ],
+ "legenda": "Ela sempre fala \"não precisa responder, tá?\". Hoje responde. Como sua mãe começa os áudios dela? #mae #familia #amor #reflexao #fe",
+ "frases": [
+  "Sua mãe manda áudio e você bota pra acelerar.",
+  "Ela começa com \"oi, filho, é a mãe\".",
+  "Como se você não soubesse.",
+  "Conta da vizinha.",
+  "Do preço do tomate.",
+  "E termina dizendo: \"não precisa responder, tá?\"",
+  "Um homem perdeu a mãe.",
+  "Ele guardou um áudio dela.",
+  "Nove segundos.",
+  "Não é conselho.",
+  "Não é despedida.",
+  "É ela dizendo:",
+  "\"Filho, traz pão quando vier.\"",
+  "Ele escuta quase toda noite.",
+  "Nunca acelerou.",
+  "Se a sua mãe ainda manda áudio, escuta sempre até o final.",
+  "Manda esse vídeo pra ela.",
+  "Pra ela saber que você ouve tudo que ela manda.",
+  "E pra ela saber o quanto você a ama.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "acelerar"
+  },
+  {
+   "palavra": "filho"
+  },
+  {
+   "palavra": "soubesse"
+  },
+  {
+   "palavra": "vizinha"
+  },
+  {
+   "palavra": "tomate"
+  },
+  {
+   "palavra": "responder"
+  },
+  {
+   "palavra": "perdeu"
+  },
+  {
+   "palavra": "áudio"
+  },
+  {
+   "palavra": "Nove"
+  },
+  {
+   "palavra": "conselho"
+  },
+  {
+   "palavra": "despedida"
+  },
+  {
+   "palavra": "ela"
+  },
+  {
+   "palavra": "pão"
+  },
+  {
+   "palavra": "noite"
+  },
+  {
+   "palavra": "Nunca"
+  },
+  {
+   "palavra": "final"
+  },
+  {
+   "palavra": "ela"
+  },
+  {
+   "palavra": "tudo"
+  },
+  {
+   "palavra": "ama"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "pausas": {
+  "0": 0.3,
+  "1": 0.4,
+  "5": 0.8,
+  "6": 1.2,
+  "8": 0.4,
+  "11": 0.2,
+  "12": 2.0,
+  "13": 0.2,
+  "14": 1.2,
+  "15": 0.5,
+  "17": 0.5,
+  "18": 0.6
+ },
+ "cta": 1
+}

@@ -1,0 +1,85 @@
+{
+ "titulo": "A briga no chuveiro",
+ "territorio": "Cotidiano",
+ "aprovado": false,
+ "destinatario": "aquela pessoa que discute sozinha no banho",
+ "interpretacao": "humor seco, sem rir. Quem ri é quem ouve.",
+ "cenas": [
+  "chuveiro ligado, vapor, só ombro e cabeça",
+  "mão ou azulejo molhado de perto",
+  "espelho embaçado",
+  "água caindo no azulejo",
+  "pessoa falando sozinha no espelho",
+  "pessoa de toalha no ombro, cara brava",
+  "alguém tranquilo comendo bolo na cozinha",
+  "banheiro vazio com vapor",
+  "conta de luz na mesa"
+ ],
+ "legenda": "Tem gente que sai do banho limpa e brava. Com quem você anda discutindo no chuveiro? #humor #reflexao #cotidiano #paz #fe",
+ "frases": [
+  "Você já ganhou uma briga sozinho no chuveiro.",
+  "Shampoo na cabeça e dedo apontado pro azulejo.",
+  "Você fala tudo que devia ter falado na terça.",
+  "O azulejo não responde.",
+  "Você faz a sua voz e faz a voz do outro também.",
+  "E o outro ainda perde feio.",
+  "Você sai do banho vitorioso e com raiva.",
+  "Enquanto isso, a pessoa está em casa comendo bolo.",
+  "Ela nem lembra da terça.",
+  "Você brigou com um fantasma e quem saiu cansado foi você.",
+  "E ainda pagou a conta de luz.",
+  "Manda pra aquela pessoa que discute no banho e nega.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "briga"
+  },
+  {
+   "palavra": "azulejo"
+  },
+  {
+   "palavra": "terça"
+  },
+  {
+   "palavra": "responde"
+  },
+  {
+   "palavra": "outro"
+  },
+  {
+   "palavra": "perde"
+  },
+  {
+   "palavra": "raiva"
+  },
+  {
+   "palavra": "bolo"
+  },
+  {
+   "palavra": "lembra"
+  },
+  {
+   "palavra": "fantasma"
+  },
+  {
+   "palavra": "luz"
+  },
+  {
+   "palavra": "nega"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "pausas": {
+  "0": 0.4,
+  "3": 0.6,
+  "5": 0.4,
+  "7": 0.5,
+  "8": 0.8,
+  "9": 0.5,
+  "10": 0.7
+ },
+ "cta": 1
+}
