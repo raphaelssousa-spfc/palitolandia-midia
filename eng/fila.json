@@ -407,6 +407,20 @@
       "capa": "videos/casa-03-baldrame-capa.jpg",
       "legenda": "Tem uma parte da sua casa que você nunca viu. E é ela que segura tudo 🏠\nManda pra quem vai construir.\nTem trinca na sua casa: sim ou não?\n\n#engenhariacivil #construcao #obra #fundacao #casa",
       "comentario": "Tem trinca na sua casa: sim ou não? 👇"
+    },
+    {
+      "id": "obra-03-jose-tekton",
+      "status": "agendado-natal",
+      "tipo": "obra",
+      "banco": "extra-natal",
+      "data_prevista": "2026-12-25",
+      "horario": "10:00",
+      "teste": "extra-natal (fora do teste)",
+      "video": "videos/obra-03-jose-tekton.mp4",
+      "capa": "videos/obra-03-jose-tekton-capa.jpg",
+      "legenda": "Na Bíblia, a palavra usada pra profissão de José não quer dizer só carpinteiro 👀\nManda pro seu amigo da construção.\nVocê sabia disso: sim ou não?\nFeliz Natal! ⭐\n\n#natal #engenhariacivil #construcao #obra #biblia",
+      "comentario": "Você sabia disso: sim ou não? 👇",
+      "obs": "Pedido do dono em 24/12 (conversa ao vivo). Postado pela própria sessão em 25/12 10:00, não pelas tarefas da fila. Fontes: tékton = artesão/construtor, madeira e pedra (Wikipedia 'Tekton'); Mt 13:55, Mc 6:3; Séforis ~6 km de Nazaré, reconstruída por Herodes Antipas (PBS Frontline)."
     }
   ],
   "frequencia": "todos os dias, 2 postagens"
