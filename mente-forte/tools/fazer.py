@@ -148,8 +148,9 @@ def montar(d, cfg, P, so=None):
     mask = Image.new("L", logo.size, 0); ImageDraw.Draw(mask).ellipse([0, 0, *logo.size], fill=255)
     logo_wm = logo.resize((110, 110), Image.LANCZOS); mwm = mask.resize((110, 110)).point(lambda v: int(v * .92))
     logo_big = logo.resize((420, 420), Image.LANCZOS); mb = mask.resize((420, 420))
+    limpo = cfg.get("estilo", "I").upper() in "MNOPQR"
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
-    for y in range(H): sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(150 * max(0, 1 - abs(y - H * .30) / 520))))
+    for y in range(H): sd.line([(0, y), (W, y)], fill=(0, 0, 0, int((120 if limpo else 150) * max(0, 1 - abs(y - H * (.60 if limpo else .30)) / 520))))
     random.seed(3)
     dust = [(random.uniform(0, W), random.uniform(0, H), random.uniform(1.5, 4.5), random.uniform(10, 40), random.uniform(0, 6.28)) for _ in range(70)]
     BG = BGReader(f"{d}/work/bg.mp4")
@@ -335,6 +336,80 @@ def montar(d, cfg, P, so=None):
             y += int(f.size * 1.18)
         return img
 
+    # ---- estilos novos e limpos (24/12/2026): poucas palavras por vez, letra fina, sombra macia, embaixo do rosto.
+    #      M cinema | N limpa | O duas letras | P acende | Q marca-texto | R filme
+    GG = "/usr/share/fonts/truetype/google-fonts/"
+    def FV(path, sz, wght=None):
+        key = (path, sz, wght)
+        if key not in _fc:
+            try:
+                _fc[key] = ImageFont.truetype(GG + path, sz)
+                if wght: _fc[key].set_variation_by_axes([wght])
+            except Exception: _fc[key] = font(sz)
+        return _fc[key]
+    POP, POPB, LORA, LORAI = "Poppins-Medium.ttf", "Poppins-Bold.ttf", "Lora-Variable.ttf", "Lora-Italic-Variable.ttf"
+    MONTV = "ofl/montserrat/Montserrat[wght].ttf"
+    OURO = (255, 214, 130)
+    LIMPOS = {
+        "M": dict(f=(LORA, 90, 500), kf=(LORAI, 96, 600), key=OURO),
+        "N": dict(f=(POP, 78, None), kf=(POPB, 78, None), key=OURO),
+        "O": dict(f=(POP, 60, None), kf=(LORAI, 136, 600), key=OURO, solo=True),
+        "P": dict(f=(MONTV, 80, 700), kf=(MONTV, 80, 700), acende=True),
+        "Q": dict(f=(POPB, 74, None), kf=(POPB, 74, None), marca=(255, 206, 92)),
+        "R": dict(f=(MONTV, 54, 600), kf=(MONTV, 54, 800), key=OURO, upper=True, esp=7),
+    }
+    def pedacos(p):   # corta a frase em pedaços de 2 a 5 palavras parecidos
+        n = len(p["w"]); q = max(1, math.ceil(n / 5)); cortes = [round(i * n / q) for i in range(q + 1)]
+        solta = {"a", "o", "e", "as", "os", "um", "uma", "de", "da", "do", "na", "no", "que", "pra", "te", "se", "é", "não", "sem", "em"}
+        for i in range(1, q):   # não termina o pedaço numa palavra solta
+            while cortes[i] - cortes[i - 1] > 2 and clean(p["w"][cortes[i] - 1][0]) in solta: cortes[i] -= 1
+        return [list(range(cortes[i], cortes[i + 1])) for i in range(q)]
+    def estilo_limpo(img, k, p, t, st):
+        from PIL import ImageFilter
+        words = p["w"]; ki = key_index(k, p); ped = pedacos(p); c = 0
+        for i, q in enumerate(ped):
+            if t >= words[q[0]][1] - .08: c = i
+        js = ped[c]; f = FV(*st["f"]); kf = FV(*st["kf"]); esp = st.get("esp", 0)
+        txt = lambda j: words[j][0].upper() if st.get("upper") else words[j][0]
+        fo = lambda j: kf if j == ki else f
+        larg = lambda j: fo(j).getlength(txt(j)) + esp * len(txt(j))
+        sp = f.getlength(" ") * (1.5 if st.get("marca") else 1) + esp; maxw = W - 200
+        if st.get("solo") and ki in js:
+            i = js.index(ki); linhas = [x for x in (js[:i], [ki], js[i + 1:]) if x]
+        else:
+            tot = sum(larg(j) + sp for j in js) - sp
+            if tot <= maxw: linhas = [js]
+            else:      # duas linhas equilibradas
+                m = min(range(1, len(js)), key=lambda m: abs(sum(larg(j) for j in js[:m]) - sum(larg(j) for j in js[m:]))) if len(js) > 1 else 0
+                linhas = [x for x in (js[:m], js[m:]) if x]
+        alt = [int(max(fo(j).size for j in ln) * 1.3) for ln in linhas]
+        X0, Y0, HH = 0, 880, 440; y = 230 - sum(alt) // 2    # faixa de y 880 a 1320; centro 1110
+        lay = Image.new("RGBA", (W, HH), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        falada = max([j for j in js if t >= words[j][1] - .05] or [js[0]])
+        t0 = words[js[0]][1]; ent = ease((t - t0 + .08) / .22)
+        for ln, h in zip(linhas, alt):
+            x = (W - (sum(larg(j) + sp for j in ln) - sp - esp)) / 2; yb = y + h * .74
+            for j in ln:
+                w = txt(j); ff = fo(j); vis = ease((t - words[j][1] + .08) / .2) if st.get("acende") else ease((t - t0 + .08 - .06 * js.index(j)) / .25)
+                if st.get("acende"): cor, a = (255, 255, 255), int(255 * ent * (.38 + .62 * vis))
+                elif st.get("marca"):
+                    cor, a = (255, 255, 255), int(255 * ent)
+                    if j == falada:
+                        ld.rounded_rectangle([x - 15, yb - ff.size * .92, x + larg(j) + 15, yb + ff.size * .32], 16, fill=(*st["marca"], a)); cor = (20, 16, 8)
+                else: cor, a = (st["key"] if j == ki else (255, 255, 255)), int(255 * vis)
+                yy = yb + (0 if st.get("acende") or st.get("marca") else 10 * (1 - vis))
+                if esp:
+                    cx = x
+                    for ch in w: ld.text((cx, yy), ch, font=ff, fill=(*cor, a), anchor="ls"); cx += ff.getlength(ch) + esp
+                else: ld.text((x, yy), w, font=ff, fill=(*cor, a), anchor="ls")
+                x += larg(j) + sp
+            y += h
+        al = lay.getchannel("A"); base = img.crop((0, Y0, W, Y0 + HH)).convert("RGBA")
+        for raio, forca in ((26, 1.5), (5, .75)):   # sombra macia, sem contorno duro
+            sh = Image.new("RGBA", (W, HH), (0, 0, 0, 0)); sh.putalpha(al.filter(ImageFilter.GaussianBlur(raio)).point(lambda v: min(215, int(v * forca))))
+            base = Image.alpha_composite(base, sh)
+        img.paste(Image.alpha_composite(base, lay).convert("RGB"), (0, Y0)); return img
+
     def frame(i):
         t = i / FPS; s = 1 + .10 * i / NF; bw, bh = int(W * s), int(H * s)
         img = dark.resize((bw, bh), Image.BILINEAR).crop(((bw - W) // 2, (bh - H) // 2, (bw - W) // 2 + W, (bh - H) // 2 + H))
@@ -362,14 +437,15 @@ def montar(d, cfg, P, so=None):
         if cur:
             k, p = cur
             if k != last:
-                if estilo in EST: img = estilo_geral(img, k, p, t, EST[estilo])
+                if estilo in LIMPOS: img = estilo_limpo(img, k, p, t, LIMPOS[estilo])
+                elif estilo in EST: img = estilo_geral(img, k, p, t, EST[estilo])
                 elif estilo == "C": img = estilo_palavra(img, k, p, t)
                 elif estilo == "L": img = estilo_empilhado(img, k, p, t)
                 else: estilo_mistura(dr, k, p, t)
                 dr = ImageDraw.Draw(img)
             else:
               ws = [w for w, _ in p["w"]]; sz = 84
-              lines = layout(ws, sz); f = font(sz); lh = int(sz * 1.25); y0 = int(H * .56); n = 0
+              lines = layout(ws, sz); f = FV(POPB, 78) if limpo else font(sz); lh = int(sz * 1.25); y0 = int(H * .56); n = 0
               for li, ln in enumerate(lines):
                 x = (W - f.getlength(" ".join(ln))) / 2
                 for w in ln:
