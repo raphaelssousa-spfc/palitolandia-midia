@@ -311,7 +311,9 @@
       "episodio": 6,
       "serie": "B",
       "formato": "serie B (18/11) + ajustes 24/11",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-24 19:12 (America/Fortaleza)",
+      "buffer_instagram_id": "6b2d98a97d6a8c0c2299cd22"
     },
     {
       "id": "capitao-guerra",
