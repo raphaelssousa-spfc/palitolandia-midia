@@ -4,9 +4,9 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
-- Voz **velho2** (homem mais velho), escolha do dono em 24/12/2026. Já é o padrão do fazer.py; não ponha `"voz"` nem `"vel"` no video.json. Antes: pm_santa (e pf_dora nos vídeos 13–15).
-  Ela fala devagar (uns 2,5 palavras por segundo): roteiro de no máximo **85 palavras** no total, com o CTA, pra caber em 35 s. Evite vírgula, ponto e vírgula e dois-pontos no meio das frases (o timing pode cortar a frase em duas).
-  Baixa ~200 MB do npm no 1º uso. Se o download falhar, use `"voz": "pm_santa"` no video.json, poste assim mesmo e avise o dono. Legenda queimada no vídeo (sempre a versão com legenda).
+- Voz **pm_santa**, vel 1.0 (padrão do fazer.py), enquanto o dono escolhe uma voz de homem mais velho BRASILEIRA. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
+  Roteiro de no máximo **90 palavras** no total, com o CTA, pra caber em 35 s. Evite vírgula, ponto e vírgula e dois-pontos no meio das frases (o timing pode cortar a frase em duas).
+  Legenda queimada no vídeo (sempre a versão com legenda).
 - **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
 - Tamanho (pedido do dono 04/12): vídeos de uns 30 s (28–35 s). Umas 10 frases de conteúdo + 2 de CTA, 7 a 8 fotos (troca de cena a cada 3–5 s).
   Estrutura: gancho forte → a dor (2–3 frases) → a virada com fé (versículo ou frase forte) → o que fazer agora → esperança → CTA. Frases curtas, português simples, nada de clichê de coach.
