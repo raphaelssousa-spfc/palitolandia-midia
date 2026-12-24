@@ -42,6 +42,7 @@ O dono achou os vídeos genéricos, fracos e sem gancho. Cada vídeo agora tem q
 - Temas da fila que viram cena: troque os abstratos por situações (ex.: "Quem te viu no chão vai te ver de pé" → alguém que levantou depois de perder tudo e a mãe orando na cozinha).
 
 ## Passo a passo
+0. PENDENTE PRIMEIRO: se houver item em `estado.json` → feitos com `postado_em` null, o vídeo já está pronto na pasta dele. NÃO faça outro: poste esse (mp4 + legenda.txt), ponha a data em `postado_em` e encerre.
 1. Tema: o 1º de `estado.json` → `fila_temas` (se acabar, invente um novo no mesmo estilo: dor do dia a dia + virada de fé/força).
 2. Roteiro: escreva `video.json` (modelo: `videos/07-ninguem-viu/video.json`):
    `num` (próximo número), `titulo`, `frases` (umas 12, cada uma termina com ponto), `dourado` (palavras-chave minúsculas que ficam douradas),
@@ -50,6 +51,11 @@ O dono achou os vídeos genéricos, fracos e sem gancho. Cada vídeo agora tem q
 3. Fotos: ache IDs no Pexels com WebSearch (`site:pexels.com/photo <termo em inglês>`) ou pelo navegador embutido do PC
    (`fetch('/search/<termo>/?orientation=portrait')` numa aba do pexels.com e pegue `/photo/...-<ID>/`).
    Baixe pelo servidor: `curl -o clipes/N_nome.jpg "https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2000"`.
+   **VÍDEOS (pedido do dono em 24/12/2026: usar vídeo também, sempre que achar um bom):** a maior parte das cenas em vídeo; foto só onde não achar vídeo que combine.
+   IDs por WebSearch com allowed_domains ["pexels.com"] e "pexels video <termo em inglês>" (links `/video/...-<ID>/`; as páginas do site dão 403, use só o ID).
+   Baixe com `curl -sL -o ID.mp4 "https://www.pexels.com/download/video/<ID>/"` numa pasta temporária (arquivo grande, NÃO vai pro repositório), tire quadros e OLHE.
+   Corte só o trecho usado (duração da frase + 1 s) pra `clipes/N_nome.mp4`: `ffmpeg -ss X -t Y -i ID.mp4 -an -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30" -c:v libx264 -crf 20 -preset veryfast -pix_fmt yuv420p`.
+   Se o download for bloqueado, faça só com fotos e avise o dono. Modelo pronto: `videos/16-a-cadeira-vazia/`.
    OLHE cada foto (folha de miniaturas): tem que combinar com a frase, vertical ou recortável, sem marca, sem texto, sem famoso. Gente brasileira/latina quando der.
 4. `python3 tools/fazer.py <pasta> --previa` → OLHE `previa.jpg` (texto legível, nada cortado, foto certa em cada frase).
    Depois `python3 tools/fazer.py <pasta>` → `<pasta>/mente_forte_NN.mp4`. O 1º uso baixa o modelo de voz pelo npm (~200 MB).
