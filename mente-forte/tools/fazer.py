@@ -148,7 +148,7 @@ def montar(d, cfg, P, so=None):
     mask = Image.new("L", logo.size, 0); ImageDraw.Draw(mask).ellipse([0, 0, *logo.size], fill=255)
     logo_wm = logo.resize((110, 110), Image.LANCZOS); mwm = mask.resize((110, 110)).point(lambda v: int(v * .92))
     logo_big = logo.resize((420, 420), Image.LANCZOS); mb = mask.resize((420, 420))
-    limpo = cfg.get("estilo", "I").upper() in "MNOPQR"
+    limpo = cfg.get("estilo", "O").upper() in "MNOPQR"
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
     for y in range(H): sd.line([(0, y), (W, y)], fill=(0, 0, 0, int((120 if limpo else 150) * max(0, 1 - abs(y - H * (.60 if limpo else .30)) / 520))))
     random.seed(3)
@@ -253,7 +253,7 @@ def montar(d, cfg, P, so=None):
         "H": dict(font="mont", size=68, upper=False, linebox=(255, 255, 255, 255), col=(0, 0, 0), key=(0, 0, 0)),
         "K": dict(font="anton", size=130, upper=True, stroke=(255, 200, 0), key=(255, 255, 255)),
     }
-    estilo = cfg.get("estilo", "I").upper()
+    estilo = cfg.get("estilo", "O").upper()
 
     def estilo_geral(img, k, p, t, st):
         words = p["w"]; f = F(st["font"], st["size"]); col0 = st.get("col", WHITE); ki = key_index(k, p)

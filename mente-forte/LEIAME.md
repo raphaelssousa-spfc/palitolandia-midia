@@ -14,14 +14,11 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   penúltima = pedido de interação ligado ao tema ("Comenta amém e manda pra quem precisa ouvir isso." / "Manda esse vídeo pra quem precisa ler isso hoje."),
   última = "E segue o Mente Forte." (a tela final mostra a logo grande e @mentefortefe).
 - Logo + @mentefortefe embaixo, na zona segura (o fazer.py já faz).
-- ESTILO DA LEGENDA MUDA A CADA VÍDEO (pedido do dono 03/12: "sempre mudando, sempre visando prender a atenção"). No video.json, "estilo" = uma letra:
-  I mistura (palavra forte gigante em letra de livro dourada, resto pequeno) · A dourado (palavras fortes douradas) · B caixa amarela (maiúsculas, palavra forte num fundo amarelo)
-  C uma palavra por vez (gigante, no ritmo da fala) · D pílula escura (faixa escura atrás) · E livro (itálico entre aspas, ótimo pra versículo)
-  F brilho (letra alta com brilho dourado, cara de cinema) · G karaokê (a palavra falada acende em verde) · H caixa branca (texto preto em faixa branca)
-  K contorno (letra grossa com borda amarela) · L empilhado (pedaços em tamanhos diferentes, palavra forte gigante dourada).
-  Escolha o que COMBINA com o tema: versículo/oração → E ou I; dor, saudade, cansaço → I, D, E ou G; virada, força, desafio → K, F, L, C ou B; reflexão calma → D, H, G ou A.
-  Nunca repita o estilo dos 2 últimos vídeos (veja "estilo" em estado.json → feitos). Gancho forte pede estilo forte (C, K, L, B) quando o tema deixar.
-  Teste rápido: `python3 tools/fazer.py <pasta> --previa --estilo X`. Barra dourada de progresso no topo e logo embaixo valem pra todos.
+- ESTILO DA LEGENDA (escolha do dono em 24/12/2026, ele achou os antigos muito feios): SÓ dois estilos, REVEZANDO a cada vídeo. No video.json, "estilo":
+  **O** palavra grande (texto pequeno, palavra forte grande e dourada) · **P** acende (a frase aparece apagada e acende com a voz).
+  Veja o "estilo" do último item em estado.json → feitos: se foi O, use P; se foi P ou outro, use O. NÃO use mais os outros (A a L, M, N, Q, R).
+  A legenda fica entre y 900 e 1300 (de 1920): escolha fotos com o rosto na METADE DE CIMA, pra legenda não tampar.
+  Teste rápido: `python3 tools/fazer.py <pasta> --previa --estilo O`. Barra dourada de progresso no topo vale pra todos.
   SEM emoji e NADA por cima do meio das fotos (não acrescente outros efeitos).
   No video.json, "efeitos": uma entrada por frase com {"palavra": "<a palavra forte da frase>"} (a que mais pesa: "Deus", "noites", "chorou"...).
 - Arquivos de cada vídeo no PC: `C:\Users\Eng. Raphael Serra\Desktop\RAPHAEL SERRA\CANAL DARK\MENTE FORTE\NN - <Título sem acento>\`
