@@ -9,3 +9,5 @@ motor/*/music.wav
 motor/*/sfx.wav
 motor/*/voice_p.wav
 motor/*/vozes_ptbr.npz
+mente-forte/videos/*/work/
+mente-forte/videos/*/*.wav

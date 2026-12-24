@@ -1,0 +1,135 @@
+{
+ "num": 16,
+ "titulo": "A cadeira vazia",
+ "estilo": "O",
+ "frases": [
+  "Tem uma cadeira vazia na sua mesa hoje?",
+  "Você arruma os pratos e conta um a mais sem querer.",
+  "Ninguém percebe.",
+  "Você vai pra cozinha e enxuga o rosto no pano de prato.",
+  "Depois volta sorrindo.",
+  "Mas Deus viu você na cozinha.",
+  "O Senhor é o meu pastor.",
+  "Nada me faltará.",
+  "Salmo 23, versículo 1.",
+  "Saudade é o amor que ficou sem lugar pra sentar.",
+  "Deixa Deus sentar nessa cadeira com você.",
+  "Manda pra alguém que também sente falta de alguém hoje.",
+  "E segue o Mente Forte."
+ ],
+ "dourado": [
+  "vazia",
+  "pratos",
+  "ninguém",
+  "rosto",
+  "sorrindo",
+  "deus",
+  "pastor",
+  "faltará",
+  "salmo",
+  "amor",
+  "deus",
+  "falta",
+  "forte"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_cadeira.jpg",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_pratos.jpg",
+   "frases": [
+    1
+   ]
+  },
+  {
+   "arquivo": "3_festa.jpg",
+   "frases": [
+    2
+   ]
+  },
+  {
+   "arquivo": "4_choro.jpg",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "5_sorriso.jpg",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "6_sozinha.jpg",
+   "frases": [
+    5
+   ]
+  },
+  {
+   "arquivo": "7_biblia.jpg",
+   "frases": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "arquivo": "8_retrato.jpg",
+   "frases": [
+    9
+   ]
+  },
+  {
+   "arquivo": "9_luz.jpg",
+   "frases": [
+    10
+   ]
+  }
+ ],
+ "cta": 2,
+ "efeitos": [
+  {
+   "palavra": "vazia"
+  },
+  {
+   "palavra": "pratos"
+  },
+  {
+   "palavra": "Ninguém"
+  },
+  {
+   "palavra": "rosto"
+  },
+  {
+   "palavra": "sorrindo"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "pastor"
+  },
+  {
+   "palavra": "faltará"
+  },
+  {
+   "palavra": "Salmo"
+  },
+  {
+   "palavra": "amor"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "falta"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ]
+}
