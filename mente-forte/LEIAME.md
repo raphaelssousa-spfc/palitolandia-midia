@@ -4,7 +4,9 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
-- Voz **pm_santa**, velocidade 1.0 (dono pediu pra VOLTAR à voz anterior em 22/12/2026; de 18 a 22/12 foi pf_dora 0.92, vídeos 13–15). Já é o padrão do fazer.py; `"voz"` e `"vel"` no video.json mudam. Legenda queimada no vídeo (sempre a versão com legenda).
+- Voz **velho2** (homem mais velho), escolha do dono em 24/12/2026. Já é o padrão do fazer.py; não ponha `"voz"` nem `"vel"` no video.json. Antes: pm_santa (e pf_dora nos vídeos 13–15).
+  Ela fala devagar (uns 2,5 palavras por segundo): roteiro de no máximo **85 palavras** no total, com o CTA, pra caber em 35 s. Evite vírgula, ponto e vírgula e dois-pontos no meio das frases (o timing pode cortar a frase em duas).
+  Baixa ~200 MB do npm no 1º uso. Se o download falhar, use `"voz": "pm_santa"` no video.json, poste assim mesmo e avise o dono. Legenda queimada no vídeo (sempre a versão com legenda).
 - **Gancho forte** na 1ª frase (frase curta que prende: "Ninguém viu o que você aguentou.", "Antes de desistir, escuta isso.").
 - Tamanho (pedido do dono 04/12): vídeos de uns 30 s (28–35 s). Umas 10 frases de conteúdo + 2 de CTA, 7 a 8 fotos (troca de cena a cada 3–5 s).
   Estrutura: gancho forte → a dor (2–3 frases) → a virada com fé (versículo ou frase forte) → o que fazer agora → esperança → CTA. Frases curtas, português simples, nada de clichê de coach.
@@ -53,7 +55,7 @@ O dono achou os vídeos genéricos, fracos e sem gancho. Cada vídeo agora tem q
    Baixe pelo servidor: `curl -o clipes/N_nome.jpg "https://images.pexels.com/photos/<ID>/pexels-photo-<ID>.jpeg?auto=compress&cs=tinysrgb&w=2000"`.
    OLHE cada foto (folha de miniaturas): tem que combinar com a frase, vertical ou recortável, sem marca, sem texto, sem famoso. Gente brasileira/latina quando der.
 4. `python3 tools/fazer.py <pasta> --previa` → OLHE `previa.jpg` (texto legível, nada cortado, foto certa em cada frase).
-   Depois `python3 tools/fazer.py <pasta>` → `<pasta>/mente_forte_NN.mp4`. O 1º uso baixa o modelo de voz pelo npm (~92 MB).
+   Depois `python3 tools/fazer.py <pasta>` → `<pasta>/mente_forte_NN.mp4`. O 1º uso baixa o modelo de voz pelo npm (~200 MB).
 5. Salve `videos/NN-slug/` (mp4 + video.json + legenda.txt), commit e `git -c push.negotiate=true push` (pull --rebase antes).
    URL pública: `https://raw.githubusercontent.com/raphaelssousa-spfc/palitolandia-midia/<sha>/mente-forte/videos/NN-slug/mente_forte_NN.mp4` (confira 200 com curl).
 6. Copie pro PC (device_commit_files; arquivo em /mnt/user-data/outputs/ primeiro; mp4 até 25 MB).
