@@ -410,7 +410,7 @@
     },
     {
       "id": "obra-03-jose-tekton",
-      "status": "agendado-natal",
+      "status": "postado",
       "tipo": "obra",
       "banco": "extra-natal",
       "data_prevista": "2026-12-25",
@@ -420,7 +420,10 @@
       "capa": "videos/obra-03-jose-tekton-capa.jpg",
       "legenda": "Na Bíblia, a palavra usada pra profissão de José não quer dizer só carpinteiro 👀\nManda pro seu amigo da construção.\nVocê sabia disso: sim ou não?\nFeliz Natal! ⭐\n\n#natal #engenhariacivil #construcao #obra #biblia",
       "comentario": "Você sabia disso: sim ou não? 👇",
-      "obs": "Pedido do dono em 24/12 (conversa ao vivo). Postado pela própria sessão em 25/12 10:00, não pelas tarefas da fila. Fontes: tékton = artesão/construtor, madeira e pedra (Wikipedia 'Tekton'); Mt 13:55, Mc 6:3; Séforis ~6 km de Nazaré, reconstruída por Herodes Antipas (PBS Frontline)."
+      "obs": "Pedido do dono em 24/12 (conversa ao vivo). Postado pela própria sessão em 25/12 10:00, não pelas tarefas da fila. Fontes: tékton = artesão/construtor, madeira e pedra (Wikipedia 'Tekton'); Mt 13:55, Mc 6:3; Séforis ~6 km de Nazaré, reconstruída por Herodes Antipas (PBS Frontline). Saiu às 18h, não às 10h: o lembrete de 10h atrasou.",
+      "postado_em": "2026-12-25 18:01",
+      "media_id": "18089893985650898",
+      "tiktok_post_id": "6b2eda0773b72b98a4d5115f"
     }
   ],
   "frequencia": "todos os dias, 2 postagens"
