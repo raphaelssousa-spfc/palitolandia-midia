@@ -1,0 +1,126 @@
+{
+ "duration": 30.643042,
+ "frames30": 919,
+ "source": "silence-align (cost 0.15)",
+ "segments": [
+  [
+   0.130125,
+   4.18396
+  ],
+  [
+   4.50229,
+   5.44904
+  ],
+  [
+   5.62996,
+   6.98821
+  ],
+  [
+   7.30558,
+   8.59329
+  ],
+  [
+   8.85204,
+   10.017
+  ],
+  [
+   10.2678,
+   12.731
+  ],
+  [
+   13.0243,
+   15.5889
+  ],
+  [
+   15.8626,
+   17.5257
+  ],
+  [
+   17.7858,
+   19.1797
+  ],
+  [
+   19.4794,
+   22.816
+  ],
+  [
+   23.1065,
+   25.056
+  ],
+  [
+   25.3355,
+   27.3972
+  ],
+  [
+   27.7043,
+   30.2948
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O Hino Nacional passou setenta e oito anos sem a letra que a gente canta.",
+   "s": 0.13,
+   "e": 4.184
+  },
+  {
+   "text": "Parece mentira:",
+   "s": 4.502,
+   "e": 5.449
+  },
+  {
+   "text": "todo mundo sabe o come\u00e7o.",
+   "s": 5.63,
+   "e": 6.988
+  },
+  {
+   "text": "Ouviram do Ipiranga...",
+   "s": 7.306,
+   "e": 8.593
+  },
+  {
+   "text": "Mas faz a conta.",
+   "s": 8.852,
+   "e": 10.017
+  },
+  {
+   "text": "A m\u00fasica \u00e9 de mil oitocentos e trinta e um.",
+   "s": 10.268,
+   "e": 12.731
+  },
+  {
+   "text": "A letra de hoje, s\u00f3 de mil novecentos e nove!",
+   "s": 13.024,
+   "e": 15.589
+  },
+  {
+   "text": "Nesse tempo, era s\u00f3 a banda...",
+   "s": 15.863,
+   "e": 17.526
+  },
+  {
+   "text": "e o povo no l\u00e1, l\u00e1, l\u00e1.",
+   "s": 17.786,
+   "e": 19.18
+  },
+  {
+   "text": "E a letra s\u00f3 virou oficial em mil novecentos e vinte e dois.",
+   "s": 19.479,
+   "e": 22.816
+  },
+  {
+   "text": "Comenta se voc\u00ea sabe o hino inteiro.",
+   "s": 23.107,
+   "e": 25.056
+  },
+  {
+   "text": "Manda pro amigo que s\u00f3 sabe o come\u00e7o.",
+   "s": 25.335,
+   "e": 27.397
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 27.704,
+   "e": 30.295
+  }
+ ]
+}
