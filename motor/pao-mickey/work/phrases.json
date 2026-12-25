@@ -1,0 +1,117 @@
+{
+ "duration": 29.596083,
+ "frames30": 888,
+ "source": "silence-align (cost 0.57)",
+ "segments": [
+  [
+   0.130167,
+   3.18463
+  ],
+  [
+   3.46942,
+   6.35883
+  ],
+  [
+   6.62758,
+   8.87983
+  ],
+  [
+   9.2235,
+   10.2808
+  ],
+  [
+   10.5457,
+   13.1811
+  ],
+  [
+   13.4593,
+   15.8445
+  ],
+  [
+   16.1149,
+   17.4651
+  ],
+  [
+   17.729,
+   19.9508
+  ],
+  [
+   20.209,
+   21.8005
+  ],
+  [
+   22.0894,
+   24.0096
+  ],
+  [
+   24.2962,
+   26.3902
+  ],
+  [
+   26.6574,
+   29.2479
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O que veio primeiro: o M\u00edqui ou o p\u00e3o de forma fatiado?",
+   "s": 0.13,
+   "e": 3.185
+  },
+  {
+   "text": "Parece \u00f3bvio: p\u00e3o de forma existe desde sempre.",
+   "s": 3.469,
+   "e": 6.359
+  },
+  {
+   "text": "E desenho animado \u00e9 bem mais moderno, n\u00e9?",
+   "s": 6.628,
+   "e": 8.88
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 9.223,
+   "e": 10.281
+  },
+  {
+   "text": "Os dois s\u00e3o de mil novecentos e vinte e oito!",
+   "s": 10.546,
+   "e": 13.181
+  },
+  {
+   "text": "O p\u00e3o fatiado chegou \u00e0s lojas em julho.",
+   "s": 13.459,
+   "e": 15.845
+  },
+  {
+   "text": "O M\u00edqui, s\u00f3 em novembro.",
+   "s": 16.115,
+   "e": 17.465
+  },
+  {
+   "text": "Antes, todo mundo cortava o p\u00e3o na faca.",
+   "s": 17.729,
+   "e": 19.951
+  },
+  {
+   "text": "Cada fatia de um tamanho!",
+   "s": 20.209,
+   "e": 21.8
+  },
+  {
+   "text": "Comenta: voc\u00ea chutou M\u00edqui ou p\u00e3o?",
+   "s": 22.089,
+   "e": 24.01
+  },
+  {
+   "text": "Manda pro amigo que corta o p\u00e3o torto.",
+   "s": 24.296,
+   "e": 26.39
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 26.657,
+   "e": 29.248
+  }
+ ]
+}

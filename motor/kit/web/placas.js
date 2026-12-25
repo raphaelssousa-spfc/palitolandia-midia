@@ -1119,3 +1119,223 @@ export const capParty = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle =
   g.save(); g.translate(500, 440); g.fillStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.arc(0, 0, 48, 0, 7); g.fill(); g.stroke(); g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -32); g.moveTo(0, 0); g.lineTo(26 * Math.cos(t), 26 * Math.sin(t)); g.stroke(); g.restore();
   bubble(g, 296, 225, 520, 130, 'CADÊ O\nANIVERSARIANTE?', 40, -1);
   endCard(g); g.restore(); };
+// ===== Rainha x Marilyn (21/12) — bonecos genéricos, sem foto nem marca =====
+const curls = (g, col, r = 19, n = 9, R = 54, from = Math.PI * 1.05, to = Math.PI * 1.95, cy = -295) => { g.save(); g.fillStyle = col; g.strokeStyle = K; g.lineWidth = 5;
+  for (let i = 0; i < n; i++) { const a = from + (to - from) * i / (n - 1); g.beginPath(); g.arc(Math.cos(a) * R, cy + Math.sin(a) * R, r, 0, 7); g.fill(); g.stroke(); } g.restore(); };
+const skirt = (g, col, w = 95, flare = 0, top = -150, bot = -25) => { g.save(); g.fillStyle = col; g.strokeStyle = K; g.lineWidth = 9; g.beginPath(); g.moveTo(-38, top);
+  g.lineTo(-w - flare, bot - flare * 1.3); for (let k = 0; k <= 6; k++) { const xx = -w - flare + (2 * (w + flare)) * k / 6; g.lineTo(xx, bot - flare * 1.3 + (k % 2 ? 14 : -4) * (flare > 0 ? 1 : 0.3)); } g.lineTo(38, top); g.closePath(); g.fill(); g.stroke(); g.restore(); };
+const crownD = (g, y = -350, s = 1, col = '#ffd23f') => { g.save(); g.translate(0, y); g.scale(s, s); g.fillStyle = col; g.strokeStyle = K; g.lineWidth = 6; g.beginPath();
+  g.moveTo(-40, 14); g.lineTo(-44, -26); g.lineTo(-22, -6); g.lineTo(0, -34); g.lineTo(22, -6); g.lineTo(44, -26); g.lineTo(40, 14); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#e0453a'; g.beginPath(); g.arc(0, 2, 7, 0, 7); g.fill(); g.stroke(); g.restore(); };
+// rainha: o.old = velhinha (cabelo branco, casaco azul, bolsa); senão jovem (cabelo castanho, vestido de baile)
+export const queenF = (g, x, y, s = 1, t = 0, o = {}) => { const old = o.old !== false;
+  g.save(); g.translate(x, y); g.scale(s, s); if (!old) skirt(g, '#f3a6c8', 105, 0, -160, -8); g.restore();
+  guy(g, x, y, s, { shirt: old ? '#6fa8dc' : '#f3a6c8', arms: o.arms || [0.5, -0.5], mood: o.mood || 'happy' });
+  g.save(); g.translate(x, y); g.scale(s, s);
+  curls(g, old ? '#f2f2f2' : '#6a3f22', 19, 9); crownD(g, -352, old ? 0.9 : 0.7, old ? '#ffd23f' : '#e8e8f0');
+  g.fillStyle = '#fff'; g.strokeStyle = K; g.lineWidth = 3; for (let k = -3; k <= 3; k++) { g.beginPath(); g.arc(k * 11, -228 + Math.abs(k) * -2, 6, 0, 7); g.fill(); g.stroke(); }
+  if (old) { g.lineWidth = 3; g.strokeStyle = 'rgba(26,16,48,0.5)'; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 38, -306); g.lineTo(sx * 46, -300); g.moveTo(sx * 38, -296); g.lineTo(sx * 46, -294); g.stroke(); } }
+  g.restore(); };
+// estrela loira de cinema (genérica): cachos loiros, vestido branco, batom; o.flare = vestido voando
+export const divaF = (g, x, y, s = 1, t = 0, o = {}) => { const fl = o.flare || 0;
+  guy(g, x, y, s, { shirt: o.col || '#ffffff', arms: o.arms || [0.9, -0.9], mood: o.mood || 'happy' });
+  g.save(); g.translate(x, y); g.scale(s, s); skirt(g, o.col || '#ffffff', 85, fl, -150, -35);
+  curls(g, '#ffe066', 22, 9, 54); curls(g, '#ffe066', 18, 2, 60, Math.PI * 0.95, Math.PI * 0.05 + Math.PI * 2, -268);
+  g.fillStyle = K; g.beginPath(); g.arc(22, -280, 3.5, 0, 7); g.fill(); g.restore(); };
+const sparkle = (g, x, y, r, t) => { const k = 0.6 + 0.4 * Math.sin(t * 8 + x); g.save(); g.translate(x, y); g.scale(k, k); g.fillStyle = '#fff6a0'; g.strokeStyle = K; g.lineWidth = 4; g.beginPath();
+  for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * 0.35 : r; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.closePath(); g.fill(); g.stroke(); g.restore(); };
+const teacup = (g, x, y, s = 1, t = 0) => { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 7; g.fillStyle = '#fff';
+  g.beginPath(); g.ellipse(0, 26, 48, 10, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(-32, -20); g.lineTo(32, -20); g.lineTo(24, 20); g.lineTo(-24, 20); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.arc(38, -2, 12, -1.3, 1.3); g.stroke(); g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 6;
+  for (const dx of [-12, 10]) { g.beginPath(); for (let k = 0; k < 6; k++) g.lineTo(dx + 8 * Math.sin(t * 4 + k + dx), -30 - k * 12); g.stroke(); } g.restore(); };
+// GANCHO: rainha velhinha com chá (esq.) e estrela loira com microfone e flashes (dir.), "?" pulando no meio
+export const qmHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9b8f0', '#f3eeff'); clipCard(g);
+  g.fillStyle = '#7b3fe4'; g.fillRect(296, 120, 280, 700); g.fillStyle = '#e0453a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  for (let k = 0; k < 4; k++) sparkle(g, 340 + (k * 67) % 220, 300 + (k * 131) % 300, 26, t + k);
+  queenF(g, 160, 770, 0.95, t, { old: true, arms: [0.4, -1.9 + 0.1 * Math.sin(t * 5)] }); teacup(g, 245, 520 + 6 * Math.sin(t * 5), 0.8, t);
+  divaF(g, 430, 770, 0.95, t, { arms: [0.9, -2.6 + 0.15 * Math.sin(t * 6)], flare: 8 + 8 * Math.sin(t * 6) });
+  g.save(); g.translate(480, 395 + 4 * Math.sin(t * 6)); g.fillStyle = '#333'; g.lineWidth = 6; g.beginPath(); g.arc(0, 0, 18, 0, 7); g.fill(); g.stroke(); g.fillRect(-6, 16, 12, 50); g.strokeRect(-6, 16, 12, 50); g.restore();
+  const j = Math.abs(Math.sin(t * 5)) * 30; txt(g, '?', 296, 330 - j, 130, '#ffd23f'); g.lineWidth = 6; g.strokeStyle = K; g.font = 'bold 130px DejaVu Sans, sans-serif'; g.strokeText('?', 296, 330 - j);
+  endCard(g); g.restore(); };
+// pista 1: rainha velhinha tomando chá, relógio e cachorrinho abanando o rabo
+export const qmTea = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe0b0', '#fff8ec'); clipCard(g);
+  g.fillStyle = '#b07a4a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  g.save(); g.translate(470, 330); g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 60, 0, 7); g.fill(); g.stroke(); g.lineWidth = 7; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -40); g.moveTo(0, 0); g.lineTo(34, 0); g.stroke(); txt(g, '5', 0, 42, 26); g.restore();
+  g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(330, 610, 200, 24); g.strokeRect(330, 610, 200, 24); g.beginPath(); g.moveTo(350, 634); g.lineTo(350, 760); g.moveTo(510, 634); g.lineTo(510, 760); g.stroke();
+  g.fillStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.ellipse(470, 580, 40, 30, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(510, 570); g.lineTo(545, 545); g.stroke();
+  queenF(g, 200, 770, 1.05, t, { old: true, arms: [0.3, -1.5 + 0.35 * Math.sin(t * 3)] });
+  teacup(g, 200 + 34 + Math.sin(-1.5 + 0.35 * Math.sin(t * 3)) * 115, 770 - 225 * 1.05 + Math.cos(-1.5 + 0.35 * Math.sin(t * 3)) * 115 - 30, 0.75, t);
+  g.save(); g.translate(395, 735); g.fillStyle = '#e8a35a'; g.lineWidth = 7; g.beginPath(); g.ellipse(0, 0, 48, 24, 0, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.arc(-50, -18, 22, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(-60, -36); g.lineTo(-66, -58); g.lineTo(-48, -40); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = K; g.beginPath(); g.arc(-56, -20, 4, 0, 7); g.fill(); const w = Math.sin(t * 14) * 0.6; g.lineWidth = 8; g.beginPath(); g.moveTo(46, -6); g.lineTo(46 + 30 * Math.cos(-0.8 + w), -6 + 30 * Math.sin(-0.8 + w)); g.stroke(); g.restore();
+  bubble(g, 300, 225, 400, 110, 'CHÁ DAS 5!', 46, -1);
+  endCard(g); g.restore(); };
+// pista 2: estrela loira em cima da grade, vestido voando, flashes de fotógrafo
+export const qmWind = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#2a2440', '#5a4a80'); clipCard(g);
+  g.fillStyle = '#8a8a96'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  g.fillStyle = '#444'; g.lineWidth = 6; g.fillRect(200, 765, 200, 30); g.strokeRect(200, 765, 200, 30); for (let k = 0; k < 7; k++) { g.beginPath(); g.moveTo(215 + k * 28, 765); g.lineTo(215 + k * 28, 795); g.stroke(); }
+  g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 5; for (let k = 0; k < 5; k++) { const yy = 760 - ((t * 300 + k * 80) % 400); g.beginPath(); g.moveTo(230 + k * 35, yy); g.quadraticCurveTo(240 + k * 35, yy - 20, 230 + k * 35, yy - 40); g.stroke(); }
+  g.strokeStyle = K; divaF(g, 300, 770, 1.05, t, { arms: [2.2 + 0.1 * Math.sin(t * 7), -2.2 - 0.1 * Math.sin(t * 7)], flare: 26 + 14 * Math.sin(t * 9), mood: 'shock' });
+  for (const [cx, cy, k] of [[80, 470, 0], [520, 520, 1], [95, 640, 2]]) { const on = Math.floor(t * 4 + k * 1.3) % 3 === 0;
+    g.fillStyle = '#333'; g.lineWidth = 6; g.beginPath(); g.roundRect(cx - 34, cy - 22, 68, 44, 8); g.fill(); g.stroke(); g.fillStyle = '#9fd6ff'; g.beginPath(); g.arc(cx, cy, 13, 0, 7); g.fill(); g.stroke();
+    if (on) { sparkle(g, cx, cy - 40, 50, 0); txt(g, 'FLASH!', cx + (cx < 300 ? 40 : -40), cy - 95, 30, '#fff'); } }
+  bubble(g, 300, 225, 400, 110, 'QUE VENTO!', 46, -1);
+  endCard(g); g.restore(); };
+// virada 2: as duas jovens se conhecendo no tapete vermelho em Londres (1956)
+export const qmMeet = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#4a3a7a', '#a08ad0'); clipCard(g);
+  g.fillStyle = '#c8282b'; g.beginPath(); g.moveTo(200, 820); g.lineTo(260, 640); g.lineTo(340, 640); g.lineTo(400, 820); g.closePath(); g.fill(); g.stroke();
+  g.save(); g.translate(470, 330); g.lineWidth = 8; g.fillStyle = '#d8d0c0'; g.fillRect(-14, -10, 28, 190); g.strokeRect(-14, -10, 28, 190); g.fillStyle = '#f4ecd8'; g.beginPath(); g.arc(0, -40, 46, 0, 7); g.fill(); g.stroke();
+  g.lineWidth = 5; g.beginPath(); g.moveTo(0, -40); g.lineTo(0, -70); g.moveTo(0, -40); g.lineTo(22, -40); g.stroke(); g.restore();
+  for (let k = 0; k < 5; k++) sparkle(g, 60 + k * 120, 300 + (k % 2) * 60, 22, t + k);
+  const hs = Math.sin(t * 10) * 0.12;
+  queenF(g, 190, 780, 0.98, t, { old: false, arms: [0.4, -1.45 + hs] });
+  divaF(g, 410, 780, 0.98, t, { col: '#ffd86a', arms: [1.45 - hs, -0.5] });
+  endCard(g); g.restore(); };
+// manda: amiga diante de um bolo cheio de velas, mostrando placa "25" e escondendo o RG
+export const qmAge = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd0e4', '#fff4f9'); clipCard(g);
+  g.fillStyle = '#e8d6c0'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(320, 660, 240, 110); g.strokeRect(320, 660, 240, 110);
+  g.fillStyle = '#ffb3c7'; g.beginPath(); g.roundRect(345, 590, 190, 70, 10); g.fill(); g.stroke();
+  for (let k = 0; k < 11; k++) { const cx = 355 + k * 17, cy = 560 - (k % 3) * 8; g.fillStyle = ['#2f9be8', '#ffd23f', '#7fe08a'][k % 3]; g.lineWidth = 4; g.fillRect(cx - 4, cy, 9, 32); g.strokeRect(cx - 4, cy, 9, 32);
+    g.fillStyle = '#ff8a1f'; g.beginPath(); g.ellipse(cx, cy - 10 + Math.sin(t * 12 + k) * 2, 6, 10, 0, 0, 7); g.fill(); }
+  guy(g, 190, 780, 1.0, { shirt: '#e0453a', arms: [0.4, -2.5 + 0.1 * Math.sin(t * 6)], mood: 'whistle' });
+  g.save(); g.translate(190, 780); curls(g, '#6a3f22', 18, 9); g.restore();
+  g.save(); g.translate(190 + Math.sin(-2.5) * -110 + 34, 780 - 215 + Math.cos(-2.5) * 110 - 70); g.rotate(0.1 * Math.sin(t * 6)); g.fillStyle = '#fff'; g.lineWidth = 7; g.fillRect(-70, -50, 140, 100); g.strokeRect(-70, -50, 140, 100); txt(g, '25', 0, 4, 70, '#e0453a'); g.restore();
+  bubble(g, 300, 225, 460, 110, '25 ANINHOS!', 46, -1);
+  endCard(g); g.restore(); };
+
+// ===== PM pão x Mickey (25/12): pão de forma e cinema antigo — SEM desenhar o personagem =====
+export const loaf = (g, x, y, s = 1, o = {}) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 10;
+  g.fillStyle = '#c98a3e'; g.beginPath(); g.moveTo(-120, 0); g.lineTo(-120, -90); g.quadraticCurveTo(-120, -150, -60, -150); g.lineTo(60, -150); g.quadraticCurveTo(120, -150, 120, -90); g.lineTo(120, 0); g.closePath(); g.fill(); g.stroke();
+  if (o.sliced) { g.lineWidth = 6; for (let k = -2; k <= 2; k++) { g.beginPath(); g.moveTo(k * 40, -148); g.lineTo(k * 40, 0); g.stroke(); } g.lineWidth = 10; }
+  if (o.face !== false) { g.fillStyle = K; const sh = o.mood === 'shock'; for (const ex of [-34, 34]) { g.beginPath(); g.arc(ex, -90, sh ? 11 : 8, 0, 7); g.fill(); }
+    g.lineWidth = 6; if (sh) { g.fillStyle = '#c0304a'; g.beginPath(); g.ellipse(0, -55, 13, 17, 0, 0, 7); g.fill(); g.stroke(); } else { g.fillStyle = '#c0304a'; g.beginPath(); g.arc(0, -62, 18, 0, Math.PI); g.closePath(); g.fill(); g.stroke(); }
+    g.fillStyle = '#ff9a8a'; for (const ex of [-62, 62]) { g.beginPath(); g.ellipse(ex, -70, 12, 7, 0, 0, 7); g.fill(); } }
+  g.restore(); };
+const slice = (g, x, y, s = 1, w = 1, rot = 0, wedge = 0) => { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 8;
+  g.fillStyle = '#c98a3e'; g.beginPath(); g.moveTo(-60 * w, 50); g.lineTo(-60 * w - wedge, -30); g.quadraticCurveTo(-60 * w - wedge, -70, -25, -70); g.lineTo(25, -70); g.quadraticCurveTo(60 * w, -70, 60 * w, -30); g.lineTo(60 * w, 50); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#fbe6b8'; g.beginPath(); g.moveTo(-46 * w, 38); g.lineTo(-46 * w - wedge * 0.8, -28); g.quadraticCurveTo(-46 * w - wedge * 0.8, -56, -20, -56); g.lineTo(20, -56); g.quadraticCurveTo(46 * w, -56, 46 * w, -28); g.lineTo(46 * w, 38); g.closePath(); g.fill();
+  g.restore(); };
+const thinSlab = (g, x, y, h, wd, rot = 0) => { g.save(); g.translate(x, y); g.rotate(rot); g.strokeStyle = K; g.lineWidth = 7; g.fillStyle = '#fbe6b8'; g.beginPath(); g.roundRect(-wd / 2, -h / 2, wd, h, 8); g.fill(); g.stroke();
+  g.fillStyle = '#c98a3e'; g.fillRect(-wd / 2, -h / 2, wd, 10); g.restore(); };
+// telão de cinema antigo com cortina; notas musicais e barquinho a vapor GENÉRICO (sem personagem)
+export const screen1928 = (g, x, y, s = 1, t = 0, q = false) => { g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = K; g.lineWidth = 10;
+  g.fillStyle = '#f4f0e6'; g.beginPath(); g.rect(-150, -110, 300, 200); g.fill(); g.stroke();
+  if (q) { txt(g, '?', 0, -10 - Math.abs(Math.sin(t * 5)) * 20, 150, '#7b3fe4'); }
+  else { g.save(); g.beginPath(); g.rect(-150, -110, 300, 200); g.clip(); g.strokeStyle = '#555'; g.lineWidth = 5; g.beginPath(); for (let k = 0; k < 7; k++) { const xx = -150 + k * 50; g.moveTo(xx, 60); g.quadraticCurveTo(xx + 12, 50 + 6 * Math.sin(t * 4 + k), xx + 25, 60); g.quadraticCurveTo(xx + 37, 70, xx + 50, 60); } g.stroke();
+    const bx = -60 + ((t * 18) % 200) - 40; g.fillStyle = '#666'; g.strokeStyle = K; g.lineWidth = 6; g.beginPath(); g.moveTo(bx - 50, 30); g.lineTo(bx + 50, 30); g.lineTo(bx + 35, 55); g.lineTo(bx - 35, 55); g.closePath(); g.fill(); g.stroke();
+    g.fillRect(bx - 10, -10, 20, 40); g.strokeRect(bx - 10, -10, 20, 40); g.fillStyle = '#aaa'; for (let k = 0; k < 3; k++) { g.beginPath(); g.arc(bx + 6 + k * 14, -24 - k * 16 - (t * 8 % 10), 9 + k * 3, 0, 7); g.fill(); } g.restore(); }
+  g.fillStyle = '#c8282b'; g.lineWidth = 8; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 175, -130); g.lineTo(sx * 125, -130); g.quadraticCurveTo(sx * 150, -20, sx * 135, 110); g.lineTo(sx * 175, 110); g.closePath(); g.fill(); g.stroke(); }
+  g.fillStyle = '#a01e22'; g.fillRect(-180, -150, 360, 30); g.strokeRect(-180, -150, 360, 30);
+  if (!q) for (let k = 0; k < 3; k++) { const yy = -40 - ((t * 25 + k * 40) % 120); txt(g, '♪', -100 + k * 100, yy, 44, '#1a1030'); }
+  g.restore(); };
+export const pmHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#2a1f5a', '#7b5fd0'); clipCard(g);
+  g.fillStyle = '#e8c890'; g.fillRect(16, 740, 560, 80); g.strokeRect(16, 740, 560, 80);
+  screen1928(g, 380, 420, 0.95, t, false);
+  loaf(g, 170, 750, 0.95, { sliced: true, mood: 'shock' });
+  for (let k = 0; k < 3; k++) { const j = Math.abs(Math.sin(t * 4 + k * 1.2)); slice(g, 90 + k * 70, 620 - j * 70, 0.5, 1, (k - 1) * 0.3 + Math.sin(t * 3 + k) * 0.2); }
+  for (let k = 0; k < 4; k++) sparkle(g, 60 + k * 150, 220 + (k % 2) * 40, 22, t + k);
+  const j = Math.abs(Math.sin(t * 5)) * 24; txt(g, '?', 300, 600 - j, 120, '#ffd23f'); g.lineWidth = 6; g.strokeStyle = K; g.font = 'bold 120px DejaVu Sans, sans-serif'; g.strokeText('?', 300, 600 - j);
+  endCard(g); g.restore(); };
+// pista 1: café da manhã do vovô com torradeira soltando fatias
+export const pmBreak = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe0b0', '#fff8ec'); clipCard(g);
+  g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(250, 600, 320, 26); g.strokeRect(250, 600, 320, 26); g.beginPath(); g.moveTo(280, 626); g.lineTo(280, 820); g.moveTo(540, 626); g.lineTo(540, 820); g.stroke();
+  g.fillStyle = '#c9ccd2'; g.beginPath(); g.roundRect(330, 490, 170, 110, 26); g.fill(); g.stroke(); g.fillStyle = K; g.fillRect(360, 488, 40, 10); g.fillRect(430, 488, 40, 10);
+  const j = Math.max(0, Math.sin(t * 2.2)); slice(g, 380, 470 - j * 130, 0.45, 1, -0.2 * j); slice(g, 450, 470 - j * 150, 0.45, 1, 0.25 * j);
+  guy(g, 160, 790, 1.0, { shirt: '#6a8a5a', stache: true, specs: true, arms: [0.4, -1.3 + 0.3 * Math.sin(t * 3)], mood: 'happy' });
+  bubble(g, 300, 220, 470, 110, 'DESDE SEMPRE!', 42, -1);
+  endCard(g); g.restore(); };
+// pista 2: criança vidrada no tablet com desenho colorido
+export const pmModern = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.fillStyle = '#7fb85a'; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  g.fillStyle = '#e0453a'; g.lineWidth = 10; g.beginPath(); g.roundRect(60, 640, 300, 110, 30); g.fill(); g.stroke();
+  guy(g, 200, 700, 0.95, { shirt: '#ffd23f', hat: 'cap', capCol: '#2f6fb2', arms: [-1.1, 1.1], mood: 'shock' });
+  g.save(); g.translate(210, 470); g.rotate(-0.08); g.fillStyle = '#222'; g.lineWidth = 8; g.beginPath(); g.roundRect(-95, -65, 190, 130, 16); g.fill(); g.stroke();
+  const cs = ['#ff5fa0', '#3fc1b0', '#ffd23f', '#7b3fe4']; for (let k = 0; k < 4; k++) { g.fillStyle = cs[k]; g.beginPath(); g.arc(-50 + k * 33, Math.sin(t * 6 + k) * 22, 16, 0, 7); g.fill(); } g.restore();
+  for (let k = 0; k < 3; k++) { const yy = 400 - ((t * 30 + k * 50) % 150); sparkle(g, 330 + k * 40, yy, 20, t + k); }
+  g.save(); g.translate(470, 520); g.fillStyle = '#ffd23f'; g.lineWidth = 8; for (let k = 0; k < 2; k++) { g.beginPath(); g.ellipse(0, 0, 70 - k * 30, 70 - k * 30, 0, 0, 7); if (!k) { g.fill(); g.stroke(); } }
+  txt(g, 'HD', 0, 0, 52, K); g.restore();
+  bubble(g, 300, 220, 420, 110, 'NOVIDADE!', 50, -1);
+  endCard(g); g.restore(); };
+// virada: calendário de 1928, julho (fatia) -> novembro (telão)
+export const pmCal = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#fff0b0', '#fffaf0'); clipCard(g);
+  g.fillStyle = '#e0453a'; g.fillRect(16, 120, 560, 130); g.lineWidth = 10; g.strokeRect(16, 120, 560, 130); txt(g, '1928', 296, 188, 96, '#fff');
+  for (const [cx, lab, k] of [[160, 'JUL', 0], [432, 'NOV', 1]]) { const on = t > k * 7.8; g.fillStyle = on ? '#fff' : '#eee'; g.lineWidth = 10; g.beginPath(); g.roundRect(cx - 115, 300, 230, 330, 24); g.fill(); g.stroke();
+    txt(g, lab, cx, 350, 56, K); if (on) { const sc = Math.min(1, (t - k * 7.8) / 1.2); if (!k) slice(g, cx, 500, 0.9 * sc, 1, Math.sin(t * 3) * 0.1); else screen1928(g, cx, 500, 0.5 * sc, t, false); } }
+  const a = Math.min(1, Math.max(0, (t - 8.4) / 1.5)); g.strokeStyle = '#1f9d55'; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(230, 700); g.lineTo(230 + 140 * a, 700); g.stroke();
+  if (a >= 1) { g.beginPath(); g.moveTo(370, 700); g.lineTo(345, 680); g.moveTo(370, 700); g.lineTo(345, 720); g.stroke(); }
+  txt(g, 'PRIMEIRO O PÃO!', 296, 770, 44, a >= 1 ? '#1f9d55' : 'rgba(0,0,0,0)');
+  endCard(g); g.restore(); };
+// imagem engraçada: cortando na faca, uma fatia gigante e uma fininha
+export const pmKnife = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9ab7a', '#f3e6cc'); clipCard(g);
+  g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(16, 650, 560, 170); g.strokeRect(16, 650, 560, 170);
+  g.fillStyle = '#d9a86a'; g.beginPath(); g.roundRect(230, 600, 320, 50, 12); g.fill(); g.stroke();
+  loaf(g, 330, 610, 0.75, { face: true, mood: 'shock' });
+  const ka = 2.0 + 0.25 * Math.sin(t * 7), gs = 0.85, gx = 150, gy = 650;
+  guy(g, gx, gy, gs, { shirt: '#e0453a', arms: [0.3, ka], mood: 'angry', stache: true });
+  const hx = gx + gs * (34 + Math.sin(ka) * 110), hy = gy + gs * (-215 + Math.cos(ka) * 110);
+  g.save(); g.translate(hx, hy); g.rotate(0.9); g.fillStyle = '#d8dde6'; g.strokeStyle = K; g.lineWidth = 7; g.beginPath(); g.moveTo(10, -12); g.lineTo(150, -12); g.lineTo(175, 4); g.lineTo(10, 12); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#6a3a1a'; g.beginPath(); g.roundRect(-40, -14, 52, 28, 10); g.fill(); g.stroke(); g.restore();
+  const fl = Math.min(1, (t % 6) / 2);
+  g.save(); g.translate(500, 330); g.rotate(0.2); slice(g, 0, 0, 1.0, 1.15, 0); txt(g, 'GIGANTE', 0, 95, 30, K); g.restore();
+  thinSlab(g, 80, 260 + Math.sin(t * 4) * 10, 120, 10, -0.3); txt(g, 'FININHA', 100, 345, 28, K);
+  bubble(g, 330, 210, 320, 90, 'SÓ NA FACA!', 40, -1);
+  endCard(g); g.restore(); };
+// manda: amigo orgulhoso com a fatia torta
+export const pmTorto = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd0e4', '#fff4f9'); clipCard(g);
+  g.fillStyle = '#e8d6c0'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  guy(g, 200, 780, 1.0, { shirt: '#3fa86a', arms: [0.3, -2.4 + 0.1 * Math.sin(t * 5)], mood: 'happy' });
+  g.save(); g.translate(330, 380 + Math.sin(t * 5) * 6); slice(g, 0, 0, 1.0, 1, -0.35, 70); g.restore();
+  g.save(); g.translate(470, 640); g.rotate(Math.sin(t * 3) * 0.05); g.fillStyle = '#e8a35a'; g.lineWidth = 8; g.beginPath(); g.ellipse(0, 0, 60, 40, 0, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = K; g.beginPath(); g.arc(-18, -6, 6, 0, 7); g.arc(18, -6, 6, 0, 7); g.fill(); g.lineWidth = 5; g.beginPath(); g.arc(0, 16, 10, Math.PI * 1.15, Math.PI * 1.85); g.stroke(); g.restore();
+  bubble(g, 300, 210, 420, 100, 'FICOU RETINHO!', 42, -1);
+  endCard(g); g.restore(); };
+
+// ===== Hino: 78 anos sem a letra (25/12) =====
+const staff = (g, x, y, w, t = 0, n = 6, lyric = null) => { g.save(); g.strokeStyle = K; g.lineWidth = 4; for (let k = 0; k < 5; k++) { g.beginPath(); g.moveTo(x, y + k * 18); g.lineTo(x + w, y + k * 18); g.stroke(); }
+  for (let k = 0; k < n; k++) { const nx = x + 40 + k * (w - 60) / n, ny = y + 36 + Math.round(Math.sin(k * 1.7) * 2) * 18 - Math.abs(Math.sin(t * 5 + k)) * 12; g.fillStyle = K; g.beginPath(); g.ellipse(nx, ny, 13, 10, -0.4, 0, 7); g.fill(); g.lineWidth = 5; g.beginPath(); g.moveTo(nx + 12, ny); g.lineTo(nx + 12, ny - 56); g.stroke(); }
+  if (lyric !== null) { g.lineWidth = 5; g.setLineDash([16, 14]); g.beginPath(); g.moveTo(x + 20, y + 130); g.lineTo(x + w - 20, y + 130); g.stroke(); g.setLineDash([]); if (lyric) txt(g, lyric, x + w / 2, y + 112, 34, '#e0453a'); }
+  g.restore(); };
+export const hnHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#1f8a4a', '#7fd08a'); clipCard(g);
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(296, 150); g.lineTo(560, 330); g.lineTo(296, 510); g.lineTo(32, 330); g.closePath(); g.fill(); g.lineWidth = 8; g.stroke();
+  g.fillStyle = '#fffaf0'; g.lineWidth = 10; g.beginPath(); g.roundRect(70, 200, 452, 250, 18); g.fill(); g.stroke();
+  staff(g, 95, 230, 400, t, 7, '???');
+  guy(g, 296, 800, 0.95, { shirt: '#2f6fb2', arms: [-1.0, 1.0 + 0.1 * Math.sin(t * 6)], mood: 'shock' });
+  for (let k = 0; k < 3; k++) { const yy = 520 - ((t * 25 + k * 40) % 110); txt(g, '♪', 140 + k * 150, yy, 56, '#fff'); }
+  endCard(g); g.restore(); };
+// pista: torcida de mão no peito cantando o começo
+export const hnCrowd = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#4f9fe6', '#d4ecfb'); clipCard(g);
+  g.fillStyle = '#3fa85a'; g.fillRect(16, 700, 560, 120); g.lineWidth = 10; g.strokeRect(16, 700, 560, 120); g.strokeStyle = '#fff'; g.lineWidth = 6; g.beginPath(); g.arc(296, 820, 90, Math.PI, 0); g.stroke(); g.strokeStyle = K;
+  for (let k = 0; k < 4; k++) { const x = 90 + k * 138; guy(g, x, 760, 0.62, { shirt: k % 2 ? '#1f9d55' : '#ffd23f', arms: [0.25, -1.2], mood: 'happy' }); }
+  for (const [fx, ph] of [[60, 0], [540, 1]]) { g.save(); g.translate(fx, 330); g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 160); g.stroke(); const w = Math.sin(t * 6 + ph) * 10; g.fillStyle = '#1f9d55'; g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(30, -10 + w, 70 * (fx < 300 ? 1 : -1), 0); g.lineTo(70 * (fx < 300 ? 1 : -1), 50); g.quadraticCurveTo(30, 40 + w, 0, 50); g.closePath(); g.fill(); g.stroke(); g.restore(); }
+  bubble(g, 296, 260, 470, 140, 'OUVIRAM DO\nIPIRANGA...', 44, -1);
+  for (let k = 0; k < 3; k++) { const yy = 520 - ((t * 25 + k * 40) % 110); txt(g, '♪', 150 + k * 140, yy, 48, '#1a1030'); }
+  endCard(g); g.restore(); };
+// imagem engraçada: banda antiga tocando e o povo no lá lá lá
+export const hnBand = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9ab7a', '#f3e6cc'); clipCard(g);
+  g.fillStyle = '#a8865a'; g.fillRect(16, 740, 560, 80); g.lineWidth = 10; g.strokeRect(16, 740, 560, 80);
+  guy(g, 150, 780, 0.85, { shirt: '#2a3a7a', stache: true, arms: [-1.3, 1.2], mood: 'whistle' });
+  g.fillStyle = K; g.fillRect(150 - 40, 780 - 0.85 * 380, 80, 70 * 0.85 + 20); g.fillRect(150 - 58, 780 - 0.85 * 340 + 40, 116, 12);
+  g.save(); g.translate(225, 600); g.fillStyle = '#ffd23f'; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 52 + Math.sin(t * 8) * 4, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#c89a1f'; g.beginPath(); g.arc(0, 0, 30, 0, 7); g.fill(); g.stroke(); g.restore();
+  g.save(); g.translate(320, 690); g.fillStyle = '#e0453a'; g.lineWidth = 8; g.beginPath(); g.ellipse(0, 0, 55, 18, 0, 0, 7); g.fill(); g.stroke(); g.fillRect(-55, 0, 110, 50); g.strokeRect(-55, 0, 110, 50); const d = Math.sin(t * 10) * 0.4; g.lineWidth = 6; g.beginPath(); g.moveTo(-30, -10); g.lineTo(-60, -60 + d * 30); g.moveTo(30, -10); g.lineTo(60, -60 - d * 30); g.stroke(); g.restore();
+  for (let k = 0; k < 2; k++) guy(g, 420 + k * 95, 780, 0.7, { shirt: k ? '#6a4a8a' : '#3a7a5a', arms: [0.3 + 0.2 * Math.sin(t * 4 + k), -0.3 - 0.2 * Math.sin(t * 4 + k)], mood: 'happy', hat: k ? 'bow' : null });
+  const b = Math.floor(t * 1.5) % 2; bubble(g, 440, 280 + b * 10, 250, 120, 'LÁ, LÁ,\nLÁ...', 42, 1);
+  for (let k = 0; k < 3; k++) { const yy = 470 - ((t * 25 + k * 40) % 120); txt(g, '♪', 220 + k * 60, yy, 46, '#1a1030'); }
+  endCard(g); g.restore(); };
+// virada final: a letra vira oficial em 1922 (carimbo)
+export const hnDecree = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.save(); g.translate(296, 470); g.rotate(-0.04); g.fillStyle = '#fffaf0'; g.lineWidth = 10; g.beginPath(); g.roundRect(-200, -270, 400, 540, 14); g.fill(); g.stroke();
+  txt(g, 'LETRA DO HINO', 0, -220, 38, K); g.strokeStyle = '#999'; g.lineWidth = 6; for (let k = 0; k < 7; k++) { g.beginPath(); g.moveTo(-160, -150 + k * 45); g.lineTo(160 - (k % 3) * 30, -150 + k * 45); g.stroke(); }
+  const sc = t < 2 ? 2.4 - 0.7 * t : 1; if (t > 0.6) { g.save(); g.translate(60, 140); g.rotate(-0.18); g.scale(sc, sc); g.strokeStyle = '#1f9d55'; g.lineWidth = 10; g.beginPath(); g.roundRect(-140, -60, 280, 120, 18); g.stroke();
+    txt(g, 'OFICIAL', 0, -18, 52, '#1f9d55'); txt(g, '1922', 0, 34, 44, '#1f9d55'); g.restore(); }
+  g.restore();
+  if (t > 2) for (let k = 0; k < 4; k++) sparkle(g, 80 + k * 140, 760 - (k % 2) * 30, 24, t + k);
+  endCard(g); g.restore(); };
+// manda: amigo que só sabe o começo, suando
+export const hnFriend = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd0e4', '#fff4f9'); clipCard(g);
+  g.fillStyle = '#e8d6c0'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  const ph = Math.floor(t / 4) % 2;
+  guy(g, 220, 790, 1.05, { shirt: '#ffd23f', arms: [0.25, -1.2], mood: ph ? 'shock' : 'happy' });
+  if (ph) for (let k = 0; k < 3; k++) { const yy = 440 + ((t * 40 + k * 30) % 90); g.fillStyle = '#6fc3f0'; g.lineWidth = 4; g.beginPath(); g.moveTo(280 + k * 18, yy - 18); g.quadraticCurveTo(292 + k * 18, yy, 280 + k * 18, yy + 6); g.quadraticCurveTo(268 + k * 18, yy, 280 + k * 18, yy - 18); g.fill(); g.stroke(); }
+  bubble(g, 330, 250, 460, 140, ph ? 'LÁ, LÁ, LÁ...' : 'OUVIRAM DO\nIPIRANGA...', 44, -1);
+  endCard(g); g.restore(); };
