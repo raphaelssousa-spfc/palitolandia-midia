@@ -45,6 +45,7 @@ O dono cansou de vídeo igual: dor escondida → "Deus viu" → versículo → "
 - **Roteiro pronto:** item da fila com "roteiro" → use as `frases`, `efeitos`, `pausas`, `cta` e `legenda` desse arquivo PALAVRA POR PALAVRA. Só escolha as cenas (campo "cenas" ajuda).
 - **Pausas:** `"pausas": {"12": 2.0}` no video.json põe 2 s de silêncio depois da frase 12 (começa em 0). Use nas viradas.
 - Vírgula, dois-pontos e aspas no meio da frase podem. Mas só UMA frase (um ponto final) por item.
+- **IMAGENS SÓ DO PEXELS (decisão do dono em 26/12/2026):** vídeos e fotos do Pexels em todos os vídeos novos. Nada de Google Flow/Veo/IA. O 17 (feito em Veo) ficou no ar, mas é exceção. Item "pronto" que não seja Pexels: não poste, refaça com Pexels.
 - Imagens: gente de verdade, mãos, cozinha, janela, rua. Nada de paisagem genérica. Cena tem que combinar com a frase.
 
 ## Passo a passo
