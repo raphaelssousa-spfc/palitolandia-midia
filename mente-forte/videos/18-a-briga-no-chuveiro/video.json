@@ -1,0 +1,155 @@
+{
+ "num": 18,
+ "titulo": "A briga no chuveiro",
+ "estilo": "O",
+ "frases": [
+  "Você já ganhou uma briga sozinho no chuveiro.",
+  "Shampoo na cabeça e dedo apontado pro azulejo.",
+  "Você fala tudo que devia ter falado na terça.",
+  "O azulejo não responde.",
+  "Você faz a sua voz e faz a voz do outro também.",
+  "E o outro ainda perde feio.",
+  "Você sai do banho vitorioso e com raiva.",
+  "Enquanto isso, a pessoa está em casa comendo bolo.",
+  "Ela nem lembra da terça.",
+  "Você brigou com um fantasma e quem saiu cansado foi você.",
+  "E ainda pagou a conta de luz.",
+  "Manda pra aquela pessoa que discute no banho e nega.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "briga"
+  },
+  {
+   "palavra": "azulejo"
+  },
+  {
+   "palavra": "terça"
+  },
+  {
+   "palavra": "responde"
+  },
+  {
+   "palavra": "outro"
+  },
+  {
+   "palavra": "perde"
+  },
+  {
+   "palavra": "raiva"
+  },
+  {
+   "palavra": "bolo"
+  },
+  {
+   "palavra": "lembra"
+  },
+  {
+   "palavra": "fantasma"
+  },
+  {
+   "palavra": "luz"
+  },
+  {
+   "palavra": "nega"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "dourado": [
+  "briga",
+  "azulejo",
+  "terça",
+  "responde",
+  "outro",
+  "perde",
+  "raiva",
+  "bolo",
+  "lembra",
+  "fantasma",
+  "luz",
+  "nega",
+  "forte"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_chuveiro.mp4",
+   "frases": [
+    0,
+    1
+   ]
+  },
+  {
+   "arquivo": "2_espelho.mp4",
+   "frases": [
+    2
+   ]
+  },
+  {
+   "arquivo": "3_azulejo.mp4",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "4_duas_vozes.mp4",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "5_rosto.mp4",
+   "frases": [
+    5
+   ]
+  },
+  {
+   "arquivo": "6_vidro.mp4",
+   "frases": [
+    6
+   ]
+  },
+  {
+   "arquivo": "7_comendo.mp4",
+   "frases": [
+    7
+   ]
+  },
+  {
+   "arquivo": "8_bolo.mp4",
+   "frases": [
+    8
+   ]
+  },
+  {
+   "arquivo": "9_sozinha.mp4",
+   "frases": [
+    9
+   ]
+  },
+  {
+   "arquivo": "10_conta.mp4",
+   "frases": [
+    10
+   ]
+  },
+  {
+   "arquivo": "11_espelho2.mp4",
+   "frases": [
+    11
+   ]
+  }
+ ],
+ "pausas": {
+  "0": 0.4,
+  "3": 0.6,
+  "5": 0.4,
+  "7": 0.5,
+  "8": 0.8,
+  "9": 0.5,
+  "10": 0.7
+ },
+ "cta": 1
+}
