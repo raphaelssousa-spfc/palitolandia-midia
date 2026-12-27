@@ -95,17 +95,17 @@
    "postado_em": "2026-12-26T20:18-03:00",
    "legenda": "Ela sempre fala \"não precisa responder, tá?\". Hoje responde. Como sua mãe começa os áudios dela? #mae #familia #amor #reflexao #fe",
    "estilo": "P"
+  },
+  {
+   "num": 18,
+   "titulo": "A briga no chuveiro",
+   "pasta": "videos/18-a-briga-no-chuveiro",
+   "postado_em": "2026-12-27T20:20-03:00",
+   "legenda": "Tem gente que sai do banho limpa e brava. Com quem você anda discutindo no chuveiro? #humor #reflexao #cotidiano #paz #fe",
+   "estilo": "O"
   }
  ],
  "fila_temas": [
-  {
-   "territorio": "Cotidiano",
-   "titulo": "A briga no chuveiro",
-   "ideia": "Você ganha a discussão e o outro nem estava lá.",
-   "emocao": "humor",
-   "destinatario": "quem discute sozinho no banho",
-   "roteiro": "roteiros/briga-no-chuveiro.json"
-  },
   {
    "territorio": "Dinheiro",
    "titulo": "Ser pobre sai caro",
