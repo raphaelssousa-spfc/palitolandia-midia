@@ -384,7 +384,7 @@
     },
     {
       "id": "pavimentacao-20-buraco-embaixo",
-      "status": "pendente",
+      "status": "postado",
       "tipo": "pavimentacao",
       "banco": "#6",
       "vaga": 1,
@@ -393,7 +393,10 @@
       "video": "videos/pavimentacao-20-buraco-embaixo.mp4",
       "capa": "videos/pavimentacao-20-buraco-embaixo-capa.jpg",
       "legenda": "Todo buraco tem um começo. E não é onde você tá pensando 🕳️\nManda pro vereador da sua cidade.\nNa sua rua: ainda é trinca ou já virou buraco?\n\n#asfalto #buraco #pavimentacao #engenhariacivil",
-      "comentario": "Na sua rua: ainda é trinca ou já virou buraco? 👇"
+      "comentario": "Na sua rua: ainda é trinca ou já virou buraco? 👇",
+      "postado_em": "2026-12-26T21:12:00-03:00",
+      "media_id": "18102744167687998",
+      "tiktok_post_id": "6b3057d5b240e18b872d00df"
     },
     {
       "id": "casa-03-baldrame",
