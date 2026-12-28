@@ -414,7 +414,7 @@
     },
     {
       "id": "casa-03-baldrame",
-      "status": "pendente",
+      "status": "postado",
       "tipo": "casa",
       "banco": "#21",
       "vaga": 2,
@@ -423,7 +423,10 @@
       "video": "videos/casa-03-baldrame.mp4",
       "capa": "videos/casa-03-baldrame-capa.jpg",
       "legenda": "Tem uma parte da sua casa que você nunca viu. E é ela que segura tudo 🏠\nManda pra quem vai construir.\nTem trinca na sua casa: sim ou não?\n\n#engenhariacivil #construcao #obra #fundacao #casa",
-      "comentario": "Tem trinca na sua casa: sim ou não? 👇"
+      "comentario": "Tem trinca na sua casa: sim ou não? 👇",
+      "postado_em": "2026-12-28T19:42:00-03:00",
+      "media_id": "18121504832622659",
+      "tiktok_post_id": "6b32e5bb5a6ad1030a018128"
     },
     {
       "id": "obra-03-jose-tekton",
