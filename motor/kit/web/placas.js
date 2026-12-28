@@ -1339,3 +1339,116 @@ export const hnFriend = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle =
   if (ph) for (let k = 0; k < 3; k++) { const yy = 440 + ((t * 40 + k * 30) % 90); g.fillStyle = '#6fc3f0'; g.lineWidth = 4; g.beginPath(); g.moveTo(280 + k * 18, yy - 18); g.quadraticCurveTo(292 + k * 18, yy, 280 + k * 18, yy + 6); g.quadraticCurveTo(268 + k * 18, yy, 280 + k * 18, yy - 18); g.fill(); g.stroke(); }
   bubble(g, 330, 250, 460, 140, ph ? 'LÁ, LÁ, LÁ...' : 'OUVIRAM DO\nIPIRANGA...', 44, -1);
   endCard(g); g.restore(); };
+
+// ===== Lincoln x Darwin: nasceram no mesmo dia (28/12) =====
+// ldMan: boneco palito famoso. kind 'lin' = cartola alta + barba preta no queixo (terno preto); 'dar' = careca, cabelo branco dos lados, barbona branca
+// o = {arms, mood, baby (cabeça grande/corpinho), wag (balanço da barba), tip (cartola levantando)}
+export const ldMan = (g, x, y, s = 1, kind = 'lin', o = {}) => {
+  const lin = kind === 'lin';
+  guy(g, x, y, s, { shirt: lin ? '#1a1a22' : '#7a5a3a', arms: o.arms, mood: lin ? (o.mood || 'happy') : (o.mood === 'shock' ? 'shock' : 'whistle'), skin: o.skin });
+  g.save(); g.translate(x, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = K; g.lineWidth = 8;
+  if (lin) {
+    g.fillStyle = '#1a1a22'; g.beginPath(); g.moveTo(-55, -300); g.quadraticCurveTo(-58, -232, 0, -224); g.quadraticCurveTo(58, -232, 55, -300); g.quadraticCurveTo(40, -248, 0, -244); g.quadraticCurveTo(-40, -248, -55, -300); g.closePath(); g.fill(); g.stroke();
+    g.beginPath(); g.moveTo(-10, -232); g.lineTo(0, -206); g.lineTo(10, -232); g.fill();
+    g.fillStyle = '#fff'; g.beginPath(); g.moveTo(-22, -235); g.lineTo(0, -205); g.lineTo(22, -235); g.closePath(); g.fill(); g.lineWidth = 5; g.stroke(); g.lineWidth = 8;
+    const tp = o.tip || 0; g.save(); g.translate(0, -340 - tp * 40); g.rotate(-tp * 0.25);
+    g.fillStyle = '#1a1a22'; g.beginPath(); g.roundRect(-72, -6, 144, 20, 8); g.fill(); g.stroke(); g.beginPath(); g.roundRect(-44, -128, 88, 126, 6); g.fill(); g.stroke();
+    g.fillStyle = '#5a5a6a'; g.fillRect(-44, -30, 88, 16); g.restore();
+  } else {
+    g.fillStyle = '#f4f4f4'; for (const sx of [-1, 1]) { g.beginPath(); g.ellipse(sx * 54, -312, 18, 26, sx * 0.3, 0, 7); g.fill(); g.stroke(); }
+    g.lineWidth = 8; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 8, -318); g.lineTo(sx * 36, -326); g.stroke(); g.strokeStyle = '#fff'; g.lineWidth = 6; g.stroke(); g.strokeStyle = K; g.lineWidth = 8; }
+    const w = o.wag || 0, L = o.baby ? 70 : 150;
+    g.fillStyle = '#f4f4f4'; g.beginPath(); g.moveTo(-56, -292); g.quadraticCurveTo(-60, -282 + L * 0.3, -30 + w * 10, -275 + L); g.quadraticCurveTo(w * 14, -262 + L * 1.15, 30 + w * 10, -275 + L); g.quadraticCurveTo(60, -282 + L * 0.3, 56, -292);
+    g.quadraticCurveTo(30, -278, 0, -282); g.quadraticCurveTo(-30, -278, -56, -292); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = '#c0304a'; g.beginPath(); g.ellipse(0, -268, 10, o.mood === 'shock' ? 12 : 6, 0, 0, 7); g.fill(); g.lineWidth = 5; g.stroke();
+    g.strokeStyle = '#bbb'; g.lineWidth = 4; for (let k = -2; k <= 2; k++) { g.beginPath(); g.moveTo(k * 14, -250); g.quadraticCurveTo(k * 16 + w * 6, -250 + L * 0.5, k * 10 + w * 10, -280 + L); g.stroke(); }
+  }
+  g.restore(); };
+// bebê no berço (kind 'lin' com cartolinha, 'dar' com barbinha branca)
+const ldBaby = (g, x, y, s, kind, t = 0) => { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 9; g.lineJoin = 'round';
+  g.fillStyle = '#c98a4a'; g.beginPath(); g.roundRect(-110, -40, 220, 70, 14); g.fill(); g.stroke();
+  for (let k = -3; k <= 3; k++) { g.beginPath(); g.moveTo(k * 30, -40); g.lineTo(k * 30, -110); g.stroke(); } g.beginPath(); g.moveTo(-110, -110); g.lineTo(110, -110); g.stroke();
+  g.fillStyle = '#9fd0f0'; g.beginPath(); g.roundRect(-90, -70, 180, 40, 14); g.fill(); g.stroke();
+  const by = -100 + Math.sin(t * 4 + (kind === 'lin' ? 0 : 1.5)) * 6;
+  g.fillStyle = '#ffe0c0'; g.beginPath(); g.arc(0, by, 46, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = K; for (const ex of [-16, 16]) { g.beginPath(); g.arc(ex, by - 6, 6, 0, 7); g.fill(); }
+  g.fillStyle = '#ff8ab0'; for (const ex of [-30, 30]) { g.beginPath(); g.ellipse(ex, by + 8, 8, 5, 0, 0, 7); g.fill(); }
+  if (kind === 'lin') { g.fillStyle = K; g.lineWidth = 6; g.beginPath(); g.arc(0, by + 14, 9, 0, Math.PI); g.fill();
+    g.fillStyle = '#1a1a22'; g.lineWidth = 7; g.beginPath(); g.roundRect(-40, by - 50, 80, 12, 5); g.fill(); g.stroke(); g.beginPath(); g.roundRect(-24, by - 110, 48, 62, 4); g.fill(); g.stroke();
+    g.beginPath(); g.moveTo(-36, by + 12); g.quadraticCurveTo(0, by + 52, 36, by + 12); g.quadraticCurveTo(0, by + 36, -36, by + 12); g.fill(); g.stroke(); }
+  else { g.fillStyle = '#f4f4f4'; g.lineWidth = 6; g.beginPath(); g.moveTo(-40, by + 8); g.quadraticCurveTo(-30, by + 60, 0, by + 74); g.quadraticCurveTo(30, by + 60, 40, by + 8); g.quadraticCurveTo(0, by + 26, -40, by + 8); g.fill(); g.stroke();
+    g.fillStyle = '#f4f4f4'; for (const sx of [-1, 1]) { g.beginPath(); g.ellipse(sx * 44, by - 14, 10, 16, 0, 0, 7); g.fill(); g.stroke(); } }
+  g.restore(); };
+const ldCake = (g, x, y, s, t = 0) => { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 9; g.lineJoin = 'round';
+  g.fillStyle = '#e8d6c0'; g.beginPath(); g.ellipse(0, 10, 200, 30, 0, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#2a2a36'; g.beginPath(); g.moveTo(-160, 0); g.lineTo(-160, -150); g.lineTo(0, -150); g.lineTo(0, 0); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#fafafa'; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -150); g.lineTo(160, -150); g.lineTo(160, 0); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#f4f4f4'; g.beginPath(); g.moveTo(0, -150); for (let k = 0; k <= 4; k++) { const xx = k * 40; g.quadraticCurveTo(xx - 20, -150, xx, -70 - (k % 2) * 30 - Math.sin(t * 3 + k) * 6); } g.lineTo(160, -150); g.fill(); g.lineWidth = 5; g.stroke(); g.lineWidth = 9;
+  g.fillStyle = '#1a1a22'; g.beginPath(); g.roundRect(-130, -166, 110, 16, 6); g.fill(); g.stroke(); g.beginPath(); g.roundRect(-110, -260, 70, 96, 5); g.fill(); g.stroke();
+  for (const cx of [-40, 60]) { g.fillStyle = '#ff8ab0'; g.fillRect(cx - 9, -230, 18, 80); g.strokeRect(cx - 9, -230, 18, 80);
+    const fl = 1 + 0.15 * Math.sin(t * 12 + cx); g.fillStyle = '#ffb02e'; g.beginPath(); g.ellipse(cx, -252, 11 * fl, 20 * fl, 0, 0, 7); g.fill(); g.lineWidth = 5; g.stroke(); g.lineWidth = 9; }
+  txt(g, '1809', 80, -40, 40, K); g.restore(); };
+// gancho: os dois disputando o pódio do "1º"
+export const ldHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#2a1f5a', '#7b5fd0'); clipCard(g);
+  g.fillStyle = '#ffd23f'; g.lineWidth = 10; g.beginPath(); g.roundRect(216, 640, 160, 180, 10); g.fill(); g.stroke(); txt(g, '1º', 296, 715, 80, K);
+  g.fillStyle = '#c9ccd2'; g.beginPath(); g.roundRect(40, 720, 176, 100, 10); g.fill(); g.stroke(); g.beginPath(); g.roundRect(376, 720, 176, 100, 10); g.fill(); g.stroke();
+  const a = Math.sin(t * 3);
+  ldMan(g, 128, 720, 0.82, 'lin', { arms: [-1.9 - 0.3 * a, 0.5 + 0.6 * Math.max(0, a)], mood: 'happy', tip: Math.max(0, a) * 0.5 });
+  ldMan(g, 464, 720, 0.82, 'dar', { arms: [-0.5 - 0.6 * Math.max(0, -a), 1.9 - 0.3 * a], wag: Math.sin(t * 5) });
+  for (let k = 0; k < 4; k++) sparkle(g, 60 + k * 150, 200 + (k % 2) * 40, 22, t + k);
+  const j = Math.abs(Math.sin(t * 5)) * 24; txt(g, '?', 296, 560 - j, 120, '#ffd23f'); g.lineWidth = 6; g.strokeStyle = K; g.font = 'bold 120px DejaVu Sans, sans-serif'; g.strokeText('?', 296, 560 - j);
+  endCard(g); g.restore(); };
+// pista 1: Darwin vovô, barbona balançando, bengala e livro
+export const ldOld = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9ab7a', '#f3e6cc'); clipCard(g);
+  g.fillStyle = '#8a5a34'; g.lineWidth = 10; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  ldMan(g, 230, 790, 1.08, 'dar', { arms: [0.25, -0.9 + 0.15 * Math.sin(t * 4)], wag: Math.sin(t * 3) });
+  g.strokeStyle = '#6a3a1a'; g.lineWidth = 12; g.beginPath(); g.moveTo(140, 560); g.lineTo(128, 790); g.stroke(); g.strokeStyle = K;
+  g.save(); g.translate(440, 640); g.rotate(-0.1); g.fillStyle = '#2f8a5a'; g.lineWidth = 8; g.beginPath(); g.roundRect(-70, -90, 140, 180, 10); g.fill(); g.stroke(); txt(g, 'A ORIGEM', 0, -30, 24, '#fff'); txt(g, 'DAS', 0, 2, 24, '#fff'); txt(g, 'ESPÉCIES', 0, 34, 24, '#fff'); g.restore();
+  bubble(g, 330, 220, 360, 100, 'COF, COF...', 46, -1);
+  endCard(g); g.restore(); };
+// pista 2: Lincoln jovem e estiloso levantando a cartola
+export const ldYoung = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.fillStyle = '#7fb85a'; g.fillRect(16, 760, 560, 60); g.lineWidth = 10; g.strokeRect(16, 760, 560, 60);
+  const tp = Math.max(0, Math.sin(t * 2.5));
+  ldMan(g, 260, 790, 1.0, 'lin', { arms: [0.4, -2.6 + 0.2 * tp], mood: 'happy', tip: tp });
+  for (let k = 0; k < 4; k++) sparkle(g, 420 + (k % 2) * 80, 400 + k * 70, 22, t + k);
+  bubble(g, 300, 220, 420, 100, 'TÔ NOVINHO!', 46, -1);
+  endCard(g); g.restore(); };
+// virada: calendário 12 FEV 1809 + dois berços
+export const ldCal = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#fff0b0', '#fffaf0'); clipCard(g);
+  g.save(); g.translate(296, 330); g.rotate(-0.03); g.fillStyle = '#fff'; g.lineWidth = 10; g.beginPath(); g.roundRect(-150, -170, 300, 300, 22); g.fill(); g.stroke();
+  g.fillStyle = '#e0453a'; g.beginPath(); g.roundRect(-150, -170, 300, 80, [22, 22, 0, 0]); g.fill(); g.stroke(); txt(g, 'FEV 1809', 0, -128, 46, '#fff');
+  const sc = t < 1.2 ? 0.4 + 0.5 * t : 1; g.save(); g.scale(sc, sc); txt(g, '12', 0, 20, 150, K); g.restore(); g.restore();
+  ldBaby(g, 160, 760, 0.95, 'lin', t); ldBaby(g, 432, 760, 0.95, 'dar', t);
+  for (let k = 0; k < 3; k++) sparkle(g, 100 + k * 200, 540 + (k % 2) * 20, 20, t + k);
+  endCard(g); g.restore(); };
+// mapa: EUA e Inglaterra, oceano no meio, bebês acenando
+export const ldMap = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#3f8fd6', '#9fd0f0'); clipCard(g);
+  g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 6; for (let r = 0; r < 6; r++) { g.beginPath(); for (let k = 0; k < 7; k++) { const xx = 30 + k * 90 + ((t * 20) % 90), yy = 200 + r * 110; g.moveTo(xx, yy); g.quadraticCurveTo(xx + 22, yy - 14, xx + 45, yy); } g.stroke(); } g.strokeStyle = K;
+  g.fillStyle = '#7fb85a'; g.lineWidth = 10; g.beginPath(); g.moveTo(16, 300); g.quadraticCurveTo(150, 280, 190, 400); g.quadraticCurveTo(220, 560, 150, 720); g.lineTo(16, 740); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(470, 330); g.quadraticCurveTo(540, 300, 560, 420); g.quadraticCurveTo(570, 560, 500, 640); g.quadraticCurveTo(430, 600, 450, 500); g.quadraticCurveTo(420, 420, 470, 330); g.fill(); g.stroke();
+  txt(g, 'EUA', 95, 260, 44, '#fff'); g.lineWidth = 6; g.strokeText('EUA', 95, 260); txt(g, 'EUA', 95, 260, 44, '#fff');
+  g.font = 'bold 34px DejaVu Sans, sans-serif'; g.strokeText('INGLATERRA', 440, 270); txt(g, 'INGLATERRA', 440, 270, 34, '#fff');
+  ldBaby(g, 110, 560, 0.62, 'lin', t); ldBaby(g, 505, 520, 0.55, 'dar', t);
+  g.setLineDash([22, 16]); g.lineDashOffset = -t * 40; g.strokeStyle = '#ffd23f'; g.lineWidth = 10; g.beginPath(); g.moveTo(190, 470); g.quadraticCurveTo(310, 380, 430, 450); g.stroke(); g.setLineDash([]); g.strokeStyle = K;
+  g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.roundRect(136, 728, 330, 74, 20); g.fill(); g.stroke(); txt(g, 'MESMO DIA!', 301, 766, 42, K);
+  endCard(g); g.restore(); };
+// imagem engraçada: bolo metade cartola, metade barbona, os dois cantando
+export const ldParty = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ff8ab0', '#ffe0ec'); clipCard(g);
+  g.fillStyle = '#c98a4a'; g.lineWidth = 10; g.fillRect(16, 700, 560, 120); g.strokeRect(16, 700, 560, 120);
+  ldMan(g, 82, 800, 0.72, 'lin', { arms: [0.3, -2.2 + 0.3 * Math.sin(t * 6)], mood: 'happy' });
+  ldMan(g, 512, 800, 0.72, 'dar', { arms: [2.2 - 0.3 * Math.sin(t * 6), -0.3], wag: Math.sin(t * 6) });
+  ldCake(g, 296, 700, 0.8, t);
+  for (let k = 0; k < 6; k++) { const yy = 150 + ((t * 40 + k * 60) % 300); g.fillStyle = ['#ffd23f', '#3fc1b0', '#7b3fe4', '#e0453a'][k % 4]; g.fillRect(60 + k * 95, yy, 14, 22); }
+  bubble(g, 296, 230, 440, 100, 'PARABÉNS A NÓS!', 40, -1);
+  endCard(g); g.restore(); };
+// marca: dois amigos de chapéu de festa, mesmo aniversário
+export const ldTwins = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffe28a', '#fff8e0'); clipCard(g);
+  g.fillStyle = '#e8d6c0'; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  const j = Math.abs(Math.sin(t * 5)) * 14;
+  for (const [x, c, sh, sg] of [[190, '#e0453a', '#3fa86a', 1], [400, '#2f6fb2', '#ffd23f', -1]]) {
+    guy(g, x, 790 - j, 0.95, { shirt: sh, arms: sg > 0 ? [0.3, -2.4] : [2.4, -0.3], mood: 'happy' });
+    g.save(); g.translate(x, 790 - j - 0.95 * 345); g.fillStyle = c; g.lineWidth = 7; g.beginPath(); g.moveTo(-32, 0); g.lineTo(0, -80); g.lineTo(32, 0); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#fff'; g.beginPath(); g.arc(0, -84, 10, 0, 7); g.fill(); g.stroke(); g.restore(); }
+  bubble(g, 296, 230, 440, 100, 'MESMO DIA!', 50, -1);
+  for (let k = 0; k < 3; k++) sparkle(g, 120 + k * 180, 360 + (k % 2) * 40, 22, t + k);
+  endCard(g); g.restore(); };

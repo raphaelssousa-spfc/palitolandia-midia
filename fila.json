@@ -359,6 +359,19 @@
       "obs": "vaga 3 era o #11 (fax x telefone, já feito); usada a próxima livre da faixa 11–20 (#12 isqueiro feito, #13 repete Oxford)",
       "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
       "status": "pendente"
+    },
+    {
+      "id": "lincoln-darwin",
+      "video": "videos/lincoln-darwin.mp4",
+      "capa": "videos/lincoln-darwin-capa.jpg",
+      "legenda": "Quem nasceu primeiro: Abraham Lincoln ou Charles Darwin? 🎩📜\nA cara de vovô engana muita gente...\nCrava o seu chute nos comentários antes do final 👇\nSegue @palitolandia.ia pra ver o próximo.\n#curiosidades #vocesabia #historia #fatoscuriosos",
+      "comentario": "Time cartola ou time barbona: quem nasceu primeiro? 👇",
+      "banco": "#7",
+      "vaga": 4,
+      "teste": "gancho: pergunta",
+      "obs": "vaga 4 era o #6 (T-rex x estegossauro, já feito); usada a próxima livre da faixa 1–10 (#7; #1, #2, #5, #8 feitos, #3 pulado, #4 repete Nintendo)",
+      "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
+      "status": "pendente"
     }
   ]
 }

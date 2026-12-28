@@ -1,0 +1,108 @@
+{
+ "duration": 27.821667,
+ "frames30": 835,
+ "source": "silence-align (cost 0.62)",
+ "segments": [
+  [
+   0.13075,
+   3.11771
+  ],
+  [
+   3.42496,
+   4.24854
+  ],
+  [
+   4.39367,
+   6.63975
+  ],
+  [
+   6.90808,
+   9.51304
+  ],
+  [
+   9.85342,
+   10.9107
+  ],
+  [
+   11.1756,
+   12.846
+  ],
+  [
+   13.1885,
+   15.6394
+  ],
+  [
+   15.9154,
+   18.2585
+  ],
+  [
+   18.5252,
+   21.377
+  ],
+  [
+   21.6957,
+   24.6073
+  ],
+  [
+   24.883,
+   27.4735
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Quem nasceu primeiro: \u00c1braham L\u00edncon ou Tch\u00e1rls D\u00e1rvin?",
+   "s": 0.131,
+   "e": 3.118
+  },
+  {
+   "text": "Parece f\u00e1cil:",
+   "s": 3.425,
+   "e": 4.249
+  },
+  {
+   "text": "o D\u00e1rvin \u00e9 aquele vov\u00f4 de barbona branca.",
+   "s": 4.394,
+   "e": 6.64
+  },
+  {
+   "text": "E o L\u00edncon, de cartola, parece mais novo, n\u00e9?",
+   "s": 6.908,
+   "e": 9.513
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 9.853,
+   "e": 10.911
+  },
+  {
+   "text": "Os dois nasceram no mesmo dia:",
+   "s": 11.176,
+   "e": 12.846
+  },
+  {
+   "text": "doze de fevereiro de mil oitocentos e nove!",
+   "s": 13.188,
+   "e": 15.639
+  },
+  {
+   "text": "Um nos Estados Unidos, o outro na Inglaterra.",
+   "s": 15.915,
+   "e": 18.259
+  },
+  {
+   "text": "Imagina o bolo: metade cartola, metade barbona!",
+   "s": 18.525,
+   "e": 21.377
+  },
+  {
+   "text": "Marca quem faz anivers\u00e1rio no mesmo dia que voc\u00ea.",
+   "s": 21.696,
+   "e": 24.607
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 24.883,
+   "e": 27.474
+  }
+ ]
+}
