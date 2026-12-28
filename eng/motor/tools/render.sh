@@ -10,10 +10,12 @@ CH=$(node -e "require('@sparticuz/chromium').default.executablePath().then(p=>co
 B=build_$(basename "$2" .ts)
 rm -rf "$B"; npx remotion bundle "$2" --out-dir="$B" >/dev/null
 OPTS="--browser-executable=$CH --chrome-mode=headless-shell"
+# estilo BRINQUEDO 3D (three.js): precisa de WebGL por software
+ROOT=$(grep -o "from './[^']*'" "$2" | sed "s/from '.\///;s/'//"); grep -q "\./toy/kit" "src/$ROOT.tsx" 2>/dev/null && OPTS="$OPTS --gl=swangle"
 case "$1" in
   still)
     mkdir -p "$5"; IFS=',' read -ra FR <<< "$4"
-    for f in "${FR[@]}"; do npx remotion still "$B" "$3" "$5/f$f.png" --frame=$f $OPTS >/dev/null 2>&1 & done; wait
+    printf '%s\n' "${FR[@]}" | xargs -P3 -I{} npx remotion still "$B" "$3" "$5/f{}.png" --frame={} $OPTS >/dev/null 2>&1
     python3 tools/sheet.py "$5" "$5/sheet.jpg" ;;
   video)
     npx remotion render "$B" "$3" out/tmp_render.mp4 $OPTS --concurrency=2 --crf=18 >out/render.log 2>&1

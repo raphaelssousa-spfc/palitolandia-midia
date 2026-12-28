@@ -6,6 +6,23 @@ Tudo do perfil de engenharia fica na pasta `eng/` (não mexer nos arquivos da Pa
 Instagram: @eng.raphaelserra (Windsor.ai, conector `instagram`, conta id `17841404396456793`).
 ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engenharia nela.
 
+## ESTILO NOVO: BRINQUEDO 3D (28/12/2026, dono) — vale mais que Pave.tsx, que o estilo creme e que todo o resto deste manual onde conflitar
+Vale pra TODOS os vídeos animados novos do @eng.raphaelserra (rua, máquina e casa). O TESTE DA SEMANA (vagas do Plano 30 dias) continua valendo POR CIMA disto.
+- VISUAL: 3D de brinquedo no Remotion com `@remotion/three` (Three.js). Boneco simples de blocos (capacete, colete), máquinas e peças de formas simples, cores fortes, luz e sombra suaves, rua ou casa de bairro como cenário.
+- CÂMERA SEMPRE ANDANDO: chega perto da peça que importa, gira, recua. Nunca parada.
+- ROTEIRO "UM PROBLEMA DE CADA VEZ": faz do jeito errado → mostra o problema acontecendo → conserta → aparece o próximo problema → conserta... até ficar certo. 3 a 5 consertos.
+- LEGENDA NA TELA: 1 palavra por vez, grande, branca com contorno preto, no alto e no centro; palavra-chave em amarelo.
+- ETIQUETA COM PINO apontando a peça (ex.: "SEM BASE"): vermelha = problema, verde = conserto. 1 a 3 palavras.
+- LEGENDA DO POST: 1 linha de gancho, depois lista de ✅ (um conserto por linha), termina com pergunta A, B ou C. 3 a 5 hashtags. Campo `comentario` = a mesma pergunta A, B ou C.
+- Teste por cima: vaga 7 = legenda na tela pequena e embaixo (`top={1330} size={84}`), 6 e 8 = a grande daqui; vagas 9 e 11 (até 30 s) = 3 consertos curtos; vaga 10 (45–60 s) = 5 consertos; vaga 12 = pedido de envio falado no fim (a legenda do post segue com A, B ou C); vaga 13 = pergunta falada no fim.
+- Continuam valendo: sem rosto e sem avatar, voz pm_santa, 1º segundo com a cena acontecendo + gancho falado, tela final com fade, sem palavras sensíveis, fatos conferidos em fonte.
+### Como fazer
+- Molde: `motor/src/RoloMolhado.tsx` (obra-04). Peças prontas em `motor/src/toy/kit.tsx`: `Boneco`, `Rolo`, `Balde`, `Cone`, `Carro`, `Casa`, `Arvore`, `Poste`, `Termometro`, `Rua`, `Manta` (asfalto que afunda, rasga e muda de cor), `Box`/`Cyl`/`Ball`/`Many` (formas), `Rig`/`curve` (câmera), `Etiqueta`, `Legenda1`, `TelaFinal`, `Som`. Peça nova que sirva pra outro tema: pôr no kit.
+- Tudo é função do quadro `f` (nada de useFrame, Math.random ou relógio). Tempos com `wt(cena, 'palavra')`.
+- Câmera: lista `CAM` de [quadro, posição, alvo] em relação à peça principal. Um ponto a cada 1–2 s. Quando a câmera passa de um lado pro outro da máquina, pôr um ponto no meio mais longe (z ≥ 7,5), senão ela raspa na peça.
+- Alvo da etiqueta tem que estar VISÍVEL na tela o tempo todo da etiqueta (não atrás de tambor, cone ou meio-fio).
+- Prévia: `tools/render.sh still` com uns 24 quadros, OLHAR a folha. Vídeo de 43 s leva uns 15–20 min pra renderizar: rodar em segundo plano e acompanhar `out/render.log`.
+
 ## PLANO 30 DIAS (21/12) — aprovado pelo dono; vale mais que todo o resto deste manual e que temas.md onde conflitar
 - Ideias: doc "Engenharia reversa do Instagram" (Claude Docs, id 4a8d75d1-9ec5-42cf-a396-520e0771a105), aba "Banco @eng.raphaelserra" (fatos já conferidos; ver "Regras" no topo e "Fontes da conferência"). Número novo = conferir (máx. 3 buscas).
 - Ordem (vaga k vai ao ar na data k): 1) #6 qua 23/12; 2) #21 sáb 26/12; 3) #10 seg 28/12; 4) #14 qua 30/12; 5) #26 sáb 02/01; 6) #1 seg 04/01; 7) #11 qua 06/01; 8) #22 sex 08/01; 9) #2 seg 11/01; 10) #16 qua 13/01; 11) #25 sex 15/01; 12) #18 seg 18/01; 13) #5 qua 20/01. Fazer a 1ª vaga cuja ideia não está em fila.json (campo "banco"). Depois: ideias livres do Banco, 3/semana, 1 de cada 3 de casa (#21–#30). Tema repetido em temas.md → próxima ideia livre da mesma faixa.
@@ -13,8 +30,8 @@ ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engen
 - Teste (campo "teste" no item da fila): vagas 1–5 gancho (1,3,5 fato impossível; 2,4 "Por que...?"); 6–8 legenda na tela (6 e 8 grande no centro; 7 atual); 9–11 duração (9 e 11 até 30 s; 10 com 45–60 s); 12–13 CTA (12 envio com destino; 13 A ou B).
 - SEM ROSTO E SEM AVATAR: sem círculo no canto e na tela final. Tela final: @eng.raphaelserra + "Segue pra ver o próximo", fade.
 - Gancho: nunca "#N", episódio, título parado, logo ou lista (nem número de série no cabeçalho). 1º segundo = cena acontecendo + gancho falado e escrito grande.
-- Estilos: rua/estrada e máquinas = Asfalto (molde sem avatar: `src/Buraco.tsx`); casa = creme (`src/Piso.tsx`, tirando o avatar).
-- Fila: campos "banco", "vaga", "data_prevista", "teste". Legenda sem "#N", termina com A/B ou envio da vaga, 3–5 hashtags.
+- Estilos: SUBSTITUÍDO em 28/12 pelo BRINQUEDO 3D (seção acima). Antes: Asfalto (`src/Buraco.tsx`) e creme (`src/Piso.tsx`).
+- Fila: campos "banco", "vaga", "data_prevista", "teste". Legenda sem "#N", em lista de ✅ e terminando com A, B ou C (ver ESTILO NOVO), 3–5 hashtags.
 
 ## AJUSTES 08/12 (dono) — valem mais que o resto deste manual onde conflitarem
 - MISTURA em ciclo de 4 vídeos: 2 PAVIMENTAÇÃO, 1 CASA/REFORMA (trinca, infiltração, mofo, reboco estufando, piso soltando, laje com goteira) e 1 MUNDO DA OBRA

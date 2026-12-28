@@ -3,7 +3,21 @@
   "conta_windsor": "17841404396456793",
   "horarios": [
     "13:10",
-    "19:10"
+    "19:10",
+    {
+      "id": "obra-04-rolo-molhado",
+      "status": "pendente",
+      "tipo": "obra",
+      "banco": "#10",
+      "vaga": 3,
+      "data_prevista": "2026-12-30",
+      "teste": "gancho-fato_impossivel",
+      "estilo": "brinquedo-3d",
+      "video": "videos/obra-04-rolo-molhado.mp4",
+      "capa": "videos/obra-04-rolo-molhado-capa.jpg",
+      "legenda": "Esse rolo passa o dia inteiro molhado, e não é pra lavar 🚜\n\n✅ Tambor sempre molhado, pra não grudar\n✅ Chuveirinho no lugar do balde\n✅ Bico limpo e raspador no tambor\n✅ Nada de parar em cima da massa quente\n\nComo tá a sua rua?\nA) arrancada\nB) afundada\nC) lisinha\n\n#engenhariacivil #asfalto #pavimentacao #obra #rolocompactador",
+      "comentario": "Como tá a sua rua: A) arrancada, B) afundada ou C) lisinha? 👇"
+    }
   ],
   "fuso": "America/Fortaleza",
   "itens": [
