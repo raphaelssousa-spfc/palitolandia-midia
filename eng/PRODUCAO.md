@@ -10,18 +10,24 @@ ATENÇÃO: a conta `17841460341094597` é a da Palitolândia; nunca postar engen
 Vale pra TODOS os vídeos animados novos do @eng.raphaelserra (rua, máquina e casa). O TESTE DA SEMANA (vagas do Plano 30 dias) continua valendo POR CIMA disto.
 - VISUAL: 3D de brinquedo no Remotion com `@remotion/three` (Three.js). Boneco simples de blocos (capacete, colete), máquinas e peças de formas simples, cores fortes, luz e sombra suaves, rua ou casa de bairro como cenário.
 - CÂMERA SEMPRE ANDANDO: chega perto da peça que importa, gira, recua. Nunca parada.
-- ROTEIRO "UM PROBLEMA DE CADA VEZ": faz do jeito errado → mostra o problema acontecendo → conserta → aparece o próximo problema → conserta... até ficar certo. 3 a 5 consertos.
+- ROTEIRO "UM PROBLEMA DE CADA VEZ": faz do jeito errado → mostra o problema acontecendo → conserta → aparece o próximo problema → conserta... até ficar certo. 3 a 5 consertos (normal: 3 bem explicados).
 - LEGENDA NA TELA: 1 palavra por vez, grande, branca com contorno preto, no alto e no centro; palavra-chave em amarelo.
 - ETIQUETA COM PINO apontando a peça (ex.: "SEM BASE"): vermelha = problema, verde = conserto. 1 a 3 palavras.
 - LEGENDA DO POST: 1 linha de gancho, depois lista de ✅ (um conserto por linha), termina com pergunta A, B ou C. 3 a 5 hashtags. Campo `comentario` = a mesma pergunta A, B ou C.
 - Teste por cima: vaga 7 = legenda na tela pequena e embaixo (`top={1330} size={84}`), 6 e 8 = a grande daqui; vagas 9 e 11 (até 30 s) = 3 consertos curtos; vaga 10 (45–60 s) = 5 consertos; vaga 12 = pedido de envio falado no fim (a legenda do post segue com A, B ou C); vaga 13 = pergunta falada no fim.
 - Continuam valendo: sem rosto e sem avatar, voz pm_santa, 1º segundo com a cena acontecendo + gancho falado, tela final com fade, sem palavras sensíveis, fatos conferidos em fonte.
+- RITMO (dono, 28/12: a 1ª versão ficou "muito rápida e mal explicada"; ele liberou vídeo mais longo): EXPLICAR vale mais que ser curto.
+  - Narração calma: `narracao.py ... --vel 1.0 --gap 0.45 --pausa 0.32 --fim 2.4`. Duração padrão 60–75 s (nas vagas que testam duração vale o tempo da vaga: aí corta problema, nunca explicação).
+  - Normalmente 3 problemas. Cada um em 3 passos: o que acontece → POR QUE acontece (com comparação do dia a dia, "igual chiclete no sol") → o conserto e por que resolve.
+  - O porquê tem que APARECER na tela: close com etiquetas nas partes (ex.: FERRO / ÁGUA / MASSA QUENTE), termômetro, defeito exagerado.
+  - Faixa `Passo` embaixo da legenda o tempo todo: "PROBLEMA 1 · GRUDA" → "✓ CONSERTO 1 · MOLHAR".
+  - Uma ideia por frase; etiqueta fica pelo menos 1,5 s; câmera andando DEVAGAR (um ponto a cada 2–3 s).
 ### Como fazer
-- Molde: `motor/src/RoloMolhado.tsx` (obra-04). Peças prontas em `motor/src/toy/kit.tsx`: `Boneco`, `Rolo`, `Balde`, `Cone`, `Carro`, `Casa`, `Arvore`, `Poste`, `Termometro`, `Rua`, `Manta` (asfalto que afunda, rasga e muda de cor), `Box`/`Cyl`/`Ball`/`Many` (formas), `Rig`/`curve` (câmera), `Etiqueta`, `Legenda1`, `TelaFinal`, `Som`. Peça nova que sirva pra outro tema: pôr no kit.
+- Molde: `motor/src/RoloMolhado.tsx` (obra-04). Peças prontas em `motor/src/toy/kit.tsx`: `Boneco`, `Rolo`, `Balde`, `Cone`, `Carro`, `Casa`, `Arvore`, `Poste`, `Termometro`, `Rua`, `Manta` (asfalto que afunda, rasga e muda de cor), `Box`/`Cyl`/`Ball`/`Many` (formas), `Rig`/`curve` (câmera), `Etiqueta`, `Passo`, `Fio`, `Legenda1`, `TelaFinal`, `Som`. Peça nova que sirva pra outro tema: pôr no kit.
 - Tudo é função do quadro `f` (nada de useFrame, Math.random ou relógio). Tempos com `wt(cena, 'palavra')`.
-- Câmera: lista `CAM` de [quadro, posição, alvo] em relação à peça principal. Um ponto a cada 1–2 s. Quando a câmera passa de um lado pro outro da máquina, pôr um ponto no meio mais longe (z ≥ 7,5), senão ela raspa na peça.
+- Câmera: lista `CAM` de [quadro, posição, alvo] em relação à peça principal. Quando a câmera passa de um lado pro outro da máquina, pôr um ponto no meio mais longe (z ≥ 7,5), senão ela raspa na peça.
 - Alvo da etiqueta tem que estar VISÍVEL na tela o tempo todo da etiqueta (não atrás de tambor, cone ou meio-fio).
-- Prévia: `tools/render.sh still` com uns 24 quadros, OLHAR a folha. Vídeo de 43 s leva uns 15–20 min pra renderizar: rodar em segundo plano e acompanhar `out/render.log`.
+- Prévia: `tools/render.sh still` com uns 24 quadros, OLHAR a folha. Vídeo de 70 s leva uns 25–30 min pra renderizar: rodar em segundo plano e acompanhar `out/render.log`.
 
 ## PLANO 30 DIAS (21/12) — aprovado pelo dono; vale mais que todo o resto deste manual e que temas.md onde conflitar
 - Ideias: doc "Engenharia reversa do Instagram" (Claude Docs, id 4a8d75d1-9ec5-42cf-a396-520e0771a105), aba "Banco @eng.raphaelserra" (fatos já conferidos; ver "Regras" no topo e "Fontes da conferência"). Número novo = conferir (máx. 3 buscas).

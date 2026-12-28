@@ -141,7 +141,7 @@ export const Boneco: React.FC<{p?: V3; ry?: number; s?: number; capacete?: strin
 // ---------- máquinas e cenário ----------
 export const DRUM = {r: 0.8, w: 2.4, dx: 1.55};
 /** Rolo tandem. giro = rad dos tambores; barra/raspador 0..1 (aparecem); molhado 0..1; children = coisas presas no rolo */
-export const Rolo: React.FC<{x: number; y?: number; giro: number; barra?: number; raspador?: number; molhado?: number; entupido?: number; tilt?: number; piloto?: React.ReactNode; tambor?: (i: number) => React.ReactNode; children?: React.ReactNode}> = ({x, y = 0, giro, barra = 0, raspador = 0, molhado = 0, entupido = 0, tilt = 0, piloto, tambor, children}) => (
+export const Rolo: React.FC<{x: number; y?: number; giro: number; barra?: number; raspador?: number; molhado?: number; filme?: number; entupido?: number; tilt?: number; piloto?: React.ReactNode; tambor?: (i: number) => React.ReactNode; children?: React.ReactNode}> = ({x, y = 0, giro, barra = 0, raspador = 0, molhado = 0, filme = 0, entupido = 0, tilt = 0, piloto, tambor, children}) => (
   <group position={[x, y, 0]} rotation={[0, 0, tilt]}>
     {[1, -1].map((s, i) => (
       <group key={s} position={[s * DRUM.dx, DRUM.r, 0]}>
@@ -150,7 +150,7 @@ export const Rolo: React.FC<{x: number; y?: number; giro: number; barra?: number
           {[1, -1].map((z) => <group key={z}><Cyl rad={0.5} h={0.05} ax="z" p={[0, 0, z * (DRUM.w / 2 + 0.01)]} c={C.yellow} />{[0, 1, 2, 3].map((k) => <Cyl key={k} rad={0.09} h={0.06} ax="z" p={[Math.cos(k * 1.571) * 0.32, Math.sin(k * 1.571) * 0.32, z * (DRUM.w / 2 + 0.03)]} c={C.dark} />)}</group>)}
           {tambor?.(i)}
         </group>
-        {molhado > 0.02 && <Cyl rad={DRUM.r + 0.025} h={DRUM.w - 0.04} ax="z" seg={48} shadow={false} c={C.water} o={0.4 * molhado} rough={0.1} />}
+        {molhado > 0.02 && <Cyl rad={DRUM.r + 0.025} h={DRUM.w - 0.04} ax="z" s={[1 + filme, 1, 1 + filme]} seg={48} shadow={false} c={C.water} o={(0.4 + (filme > 0 ? Math.min(0.45, filme * 5) : 0)) * molhado} rough={0.1} />}
         {[1, -1].map((z) => <Box key={z} d={[0.26, 0.95, 0.12]} p={[0, 0.38, z * (DRUM.w / 2 + 0.14)]} c={C.yellow} />)}
         <Box d={[1.0, 0.16, DRUM.w + 0.4]} p={[-s * 0.25, 0.98, 0]} c={C.yellow} b={0.07} />
         {barra > 0.01 && (
@@ -255,7 +255,24 @@ export const Manta: React.FC<{cx: number; fn: (x: number, z: number) => [number,
   return <mesh geometry={g} receiveShadow castShadow frustumCulled={false}><meshStandardMaterial vertexColors roughness={0.72} side={THREE.DoubleSide} /></mesh>;
 };
 
+/** fio esticado entre dois pontos (massa grudenta, corda, cabo) */
+export const Fio: React.FC<{a: V3; b: V3; rad?: number; c: string}> = ({a, b, rad = 0.05, c}) => {
+  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), L = d.length();
+  const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()), m = A.add(B).multiplyScalar(0.5);
+  return <group position={m} quaternion={q}><mesh scale={[1, L, 1]} castShadow geometry={geo('fio' + rad, () => { const g = new THREE.CylinderGeometry(rad, rad, 1, 12, 8), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const k = 0.4 + 2.4 * Math.pow(Math.abs(p.getY(i)), 1.6) * 1.6; p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k); } g.computeVertexNormals(); return g; })}><Mat c={c} /></mesh></group>;
+};
+
 // ---------- texto na tela ----------
+/** faixa fixa "PROBLEMA 1 / GRUDA" (vermelha) ou "CONSERTO 1 / MOLHAR" (verde), embaixo da legenda: ajuda a acompanhar */
+export const Passo: React.FC<{f: number; from: number; to: number; n: number; ok?: boolean; txt: string}> = ({f, from, to, n, ok, txt}) => {
+  if (f < from || f >= to) return null;
+  const s = pop(f, from, 12) * (1 - ramp(f, to - 5, to)), cor = ok ? '#18A34A' : '#E5261F'; if (s < 0.05) return null;
+  return (
+    <div style={{position: 'absolute', top: 425, left: 0, right: 0, display: 'flex', justifyContent: 'center', transform: `scale(${s})`, fontFamily: 'InterD', fontWeight: 900, fontSize: 46, letterSpacing: -0.5}}>
+      <div style={{display: 'flex', borderRadius: 20, overflow: 'hidden', border: '6px solid #111', boxShadow: '0 9px 0 rgba(0,0,0,0.3)'}}><div style={{background: cor, color: '#fff', padding: '10px 24px 13px'}}>{ok ? '✓ CONSERTO' : 'PROBLEMA'} {n}</div><div style={{background: '#fff', color: '#111', padding: '10px 24px 13px'}}>{txt}</div></div>
+    </div>
+  );
+};
 export type Word = {w: string; s: number; e: number; scene: number};
 const nw = (w: string) => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
 /** legenda: 1 palavra por vez, grande, no alto e no centro; palavras-chave em amarelo */
@@ -271,11 +288,11 @@ export const Legenda1: React.FC<{f: number; words: Word[]; keys: string[]; amare
   );
 };
 /** etiqueta com pino apontando a peça (alvo no mundo). dx/dy = onde fica a placa em relação ao alvo, em px */
-export const Etiqueta: React.FC<{f: number; from: number; to: number; cam: Cam; alvo: V3; txt: string; ok?: boolean; dx?: number; dy?: number}> = ({f, from, to, cam, alvo, txt, ok, dx = 0, dy = -260}) => {
+export const Etiqueta: React.FC<{f: number; from: number; to: number; cam: Cam; alvo: V3; txt: string; ok?: boolean; corFundo?: string; dx?: number; dy?: number}> = ({f, from, to, cam, alvo, txt, ok, corFundo, dx = 0, dy = -260}) => {
   if (f < from || f > to) return null;
-  const [x, y] = project(cam, alvo), s = pop(f, from, 11) * (1 - ramp(f, to - 6, to)), cor = ok ? '#18A34A' : '#E5261F';
+  const [x, y] = project(cam, alvo), s = pop(f, from, 11) * (1 - ramp(f, to - 6, to)), cor = corFundo ?? (ok ? '#18A34A' : '#E5261F');
   if (s < 0.05) return null;
-  const half = txt.length * 19 + 48, lx = Math.max(half + 30, Math.min(W - half - 30, x + dx)), ly = Math.max(500, Math.min(1420, y + dy));
+  const half = txt.length * 19 + 48, lx = Math.max(half + 30, Math.min(W - half - 30, x + dx)), ly = Math.max(600, Math.min(1420, y + dy));
   const px = x + (lx - x) * s, py = y + (ly - y) * s;
   return (
     <AbsoluteFill>

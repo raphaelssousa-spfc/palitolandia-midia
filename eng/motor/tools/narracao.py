@@ -1,6 +1,7 @@
 """Gera a narração de um vídeo do @eng.raphaelserra a partir de um roteiro.
 
-uso:  python3 tools/narracao.py roteiros/<id>.txt <id> [--voz pm_santa] [--vel 1.12] [--fim 3.2]
+uso:  python3 tools/narracao.py roteiros/<id>.txt <id> [--voz pm_santa] [--vel 1.12] [--fim 3.2] [--gap 0.18] [--pausa 0.14]
+       ritmo calmo (estilo BRINQUEDO 3D): --vel 1.0 --gap 0.5 --pausa 0.34
 
 Roteiro: UMA CENA POR LINHA (linhas vazias são ignoradas).
   Para a voz ler diferente da legenda (siglas, nomes): "texto da voz || texto da legenda"
@@ -29,6 +30,7 @@ def dur(f):
 def main():
     rot, vid = sys.argv[1], sys.argv[2]
     voz, vel, fim = arg("--voz", "pm_santa"), arg("--vel", "1.12"), float(arg("--fim", "3.2"))
+    gap, pausa = float(arg("--gap", GAP)), arg("--pausa", "0.14")
     work = os.path.join(MOTOR, "out", "narr_" + vid); os.makedirs(work, exist_ok=True)
     cenas = [l.strip() for l in open(rot, encoding="utf-8") if l.strip()]
     pares = [(c.split("||")[0].strip(), (c.split("||")[1] if "||" in c else c.split("||")[0]).strip()) for c in cenas]
@@ -46,7 +48,7 @@ def main():
     for sc, (_, leg) in enumerate(pares):
         f = f"{work}/n{sc}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/raw{sc}.wav", "-af",
-                        "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.14:stop_threshold=-45dB,"
+                        "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=" + pausa + ":stop_threshold=-45dB,"
                         "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", f], check=True)
         L = dur(f)
         sents = [s for s in re.split(r"(?<=[.!?])\s+", leg) if s]
@@ -61,7 +63,7 @@ def main():
         if len(segs) != len(sents):
             s0, s1 = segs[0][0], segs[-1][1]; ch = [len(s) for s in sents]; tot = sum(ch); segs = []; a = s0
             for c in ch: segs.append((a, a + (s1 - s0) * c / tot)); a = segs[-1][1]
-        D = round(round((L + OFF + (GAP if sc < N - 1 else fim)) * 30) / 30, 4); durs.append(D)
+        D = round(round((L + OFF + (gap if sc < N - 1 else fim)) * 30) / 30, 4); durs.append(D)
         for snt, (a, b) in zip(sents, segs):
             ws = snt.split(); wt = [len(w) + 2 + (3 if re.search(r"[,:]$", w) else 0) for w in ws]; tot = sum(wt); t = a
             for w, k in zip(ws, wt):
