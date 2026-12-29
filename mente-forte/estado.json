@@ -103,17 +103,17 @@
    "postado_em": "2026-12-27T20:20-03:00",
    "legenda": "Tem gente que sai do banho limpa e brava. Com quem você anda discutindo no chuveiro? #humor #reflexao #cotidiano #paz #fe",
    "estilo": "O"
+  },
+  {
+   "num": 19,
+   "titulo": "Ser pobre sai caro",
+   "pasta": "videos/19-ser-pobre-sai-caro",
+   "postado_em": null,
+   "legenda": "Tem casa em que o dinheiro era pouco e mesmo assim tinha bolo de aniversário. Quem fazia essa mágica na sua? #dinheiro #familia #gratidao #reflexao #fe",
+   "estilo": "P"
   }
  ],
  "fila_temas": [
-  {
-   "territorio": "Dinheiro",
-   "titulo": "Ser pobre sai caro",
-   "ideia": "Quem tem pouco paga mais por tudo. Não é falta de organização, é falta de folga.",
-   "emocao": "indignação",
-   "destinatario": "quem fez o pouco render em casa",
-   "roteiro": "roteiros/ser-pobre-sai-caro.json"
-  },
   {
    "territorio": "Tempo",
    "titulo": "Quem ficou",
