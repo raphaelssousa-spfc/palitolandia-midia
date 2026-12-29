@@ -23,7 +23,7 @@ Vale pra TODOS os vídeos animados novos do @eng.raphaelserra (rua, máquina e c
   - Faixa `Passo` embaixo da legenda o tempo todo: "PROBLEMA 1 · GRUDA" → "✓ CONSERTO 1 · MOLHAR".
   - Uma ideia por frase; etiqueta fica pelo menos 1,5 s; câmera andando DEVAGAR (um ponto a cada 2–3 s).
 ### Como fazer
-- Molde: `motor/src/RoloMolhado.tsx` (obra-04). Peças prontas em `motor/src/toy/kit.tsx`: `Boneco`, `Rolo`, `Balde`, `Cone`, `Carro`, `Casa`, `Arvore`, `Poste`, `Termometro`, `Rua`, `Manta` (asfalto que afunda, rasga e muda de cor), `Box`/`Cyl`/`Ball`/`Many` (formas), `Rig`/`curve` (câmera), `Etiqueta`, `Passo`, `Fio`, `Legenda1`, `TelaFinal`, `Som`. Peça nova que sirva pra outro tema: pôr no kit.
+- Molde: `motor/src/RoloMolhado.tsx` (obra-04). Peças prontas em `motor/src/toy/kit.tsx`: `Boneco`, `Rolo`, `Balde`, `Cone`, `Carro`, `Casa`, `Arvore`, `Poste`, `Termometro`, `Rua`, `Manta` (asfalto que afunda, rasga e muda de cor), `Box`/`Cyl`/`Ball`/`Many` (formas), `Rig`/`curve` (câmera), `Etiqueta`, `Passo`, `Fio`, `Legenda1`, `TelaFinal`, `Som`. De casa em obra (ver `src/QuemManda.tsx`, obra-05): `Flex` (laje que faz barriga), `Tijolos` (parede que sobe e entorta), `Seta`, `CaixaDagua`, `Planta`, `Relogio`. Peça nova que sirva pra outro tema: pôr no kit.
 - Tudo é função do quadro `f` (nada de useFrame, Math.random ou relógio). Tempos com `wt(cena, 'palavra')`.
 - Câmera: lista `CAM` de [quadro, posição, alvo] em relação à peça principal. Quando a câmera passa de um lado pro outro da máquina, pôr um ponto no meio mais longe (z ≥ 7,5), senão ela raspa na peça.
 - Alvo da etiqueta tem que estar VISÍVEL na tela o tempo todo da etiqueta (não atrás de tambor, cone ou meio-fio).

@@ -282,7 +282,7 @@ export const Legenda1: React.FC<{f: number; words: Word[]; keys: string[]; amare
   const w = words[i];
   if (!w || t > w.e + 0.45) return null;
   const txt = w.w.replace(/[.,:!]+$/g, '').toUpperCase(), key = amarela?.(w) ?? keys.map(nw).includes(nw(w.w));
-  const z = interpolate(f - w.s * FPS, [-1, 3], [0.84, 1], cl), sz = Math.min(size, 980 / (txt.length * 0.66));
+  const z = interpolate(f - w.s * FPS, [-1, 3], [0.84, 1], cl), sz = Math.min(size, 900 / (txt.length * 0.66));
   return (
     <div style={{position: 'absolute', top: top - 110, height: 220, left: 0, right: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'InterD', fontWeight: 900, fontSize: sz * (key ? 1.06 : 1), letterSpacing: -2, color: key ? '#FFD400' : '#fff', WebkitTextStroke: `${Math.round(sz * 0.17)}px #000`, paintOrder: 'stroke fill', transform: `scale(${z})`, filter: 'drop-shadow(0 8px 0 rgba(0,0,0,0.35))'}}>{txt}</div>
   );
@@ -320,3 +320,50 @@ export const TelaFinal: React.FC<{f: number; from: number; total: number}> = ({f
     </>
   );
 };
+
+// ---------- peças de casa em obra (vieram de QuemManda.tsx, obra-05) ----------
+/** viga/laje/prateleira que faz barriga: sag(x) = quanto desce em cada x (metros) */
+export const Flex: React.FC<{p?: V3; d: V3; sag: (x: number) => number} & M> = ({p, d, sag, ...m}) => {
+  const base = useMemo(() => new THREE.BoxGeometry(d[0], d[1], d[2], 48, 1, 1), [d[0], d[1], d[2]]);
+  const g = useMemo(() => base.clone(), [base]);
+  const a = base.attributes.position as THREE.BufferAttribute, b = g.attributes.position as THREE.BufferAttribute;
+  for (let i = 0; i < a.count; i++) b.setY(i, a.getY(i) - sag(a.getX(i)));
+  b.needsUpdate = true; g.computeVertexNormals();
+  return <mesh position={p} geometry={g} castShadow receiveShadow frustumCulled={false}><Mat {...m} /></mesh>;
+};
+export const TIJ = {w: 0.43, h: 0.213, d: 0.2};
+/** parede de tijolos (de pé no plano x-y). n = tijolos já assentados (pode ser quebrado); mexe(fila, x) → [dx, dy, dz, giro z] entorta */
+export const Tijolos: React.FC<{p: V3; cols: number; rows: number; n: number; mexe?: (r: number, x: number) => [number, number, number, number]; cor?: string}> = ({p, cols, rows, n, mexe, cor = '#D96B35'}) => {
+  const ref = useRef<THREE.InstancedMesh>(null), W0 = cols * TIJ.w;
+  const list = useMemo(() => { const o: [number, number, number, number][] = []; for (let r = 0; r < rows; r++) { const odd = r % 2; if (odd) o.push([r, TIJ.w / 4, 0.5, o.length]); for (let c = 0; c < cols - odd; c++) o.push([r, (c + 0.5 + odd * 0.5) * TIJ.w, 1, o.length]); if (odd) o.push([r, W0 - TIJ.w / 4, 0.5, o.length]); } return o; }, [cols, rows, W0]);
+  useLayoutEffect(() => {
+    const o = new THREE.Object3D(), me = ref.current!, col = new THREE.Color();
+    list.forEach(([r, x, k], i) => {
+      const u = Math.max(0, Math.min(1, (n - i) / 3)), [a, b, c, t] = mexe ? mexe(r, x - W0 / 2) : [0, 0, 0, 0];
+      o.position.set(x + a, (r + 0.5) * TIJ.h + b + (1 - u) * 0.5, c); o.rotation.set(0, 0, t); o.scale.set(k === 1 ? 1 : 0.475, 1, 1).multiplyScalar(u <= 0 ? 0.0001 : Math.min(1, u * 3)); o.updateMatrix(); me.setMatrixAt(i, o.matrix);
+      me.setColorAt(i, col.set(cor).multiplyScalar(0.86 + rnd(i * 3.7) * 0.28));
+    });
+    me.instanceMatrix.needsUpdate = true; if (me.instanceColor) me.instanceColor.needsUpdate = true;
+  });
+  return <group position={p}><instancedMesh ref={ref} args={[undefined, undefined, list.length]} castShadow receiveShadow frustumCulled={false} geometry={geo('tij', () => new RoundedBoxGeometry(TIJ.w - 0.025, TIJ.h - 0.025, TIJ.d, 2, 0.02))}><meshStandardMaterial roughness={0.75} /></instancedMesh></group>;
+};
+export const nTijolos = (cols: number, rows: number) => cols * rows + Math.floor(rows / 2);
+/** seta 3D; dir -1 = pra baixo, 1 = pra cima. p = ponta */
+export const Seta: React.FC<{p: V3; c: string; s?: number; dir?: 1 | -1; h?: number}> = ({p, c, s = 1, dir = -1, h = 0.7}) => (
+  <group position={p} rotation={[dir === -1 ? 0 : Math.PI, 0, 0]} scale={Math.max(0.001, s)}><Cyl rad={0.02} rt={0.3} h={0.42} p={[0, 0.21, 0]} c={c} glow={c} /><Cyl rad={0.12} h={h} p={[0, 0.42 + h / 2, 0]} c={c} glow={c} /></group>
+);
+export const CaixaDagua: React.FC<{p: V3; s?: number}> = ({p, s = 1}) => (
+  <group position={p} scale={s}><Cyl rad={0.62} rt={0.78} h={0.95} p={[0, 0.48, 0]} c="#2C7BE5" /><Cyl rad={0.83} h={0.1} p={[0, 0.98, 0]} c="#1B5FC0" /><Cyl rad={0.3} rt={0.2} h={0.12} p={[0, 1.08, 0]} c="#1B5FC0" />{[0.3, 0.62].map((y) => <Cyl key={y} rad={0.72 + y * 0.06} h={0.05} p={[0, y, 0]} c="#1B5FC0" />)}</group>
+);
+/** planta azul do engenheiro (desenho virado pra +z) */
+export const Planta: React.FC<{p?: V3; r?: V3; s?: number}> = ({p, r, s = 1}) => (
+  <group position={p} rotation={r} scale={s}><Box d={[1.2, 0.85, 0.04]} b={0.015} c="#1C57B8" />{([[0, 0.3, 0.95, 0.05], [-0.45, 0, 0.05, 0.6], [0.45, 0, 0.05, 0.6], [0, 0, 0.05, 0.6], [0, -0.32, 1.0, 0.035]] as const).map(([x, y, w, h], i) => <Box key={i} d={[w, h, 0.02]} b={0.005} p={[x, y, 0.026]} c="#fff" glow="#fff" />)}</group>
+);
+export const Relogio: React.FC<{p: V3; s?: number; hora: number; tremor?: number}> = ({p, s = 1, hora, tremor = 0}) => (
+  <group position={p} rotation={[0, 0, tremor]} scale={Math.max(0.001, s)}>
+    <Cyl rad={0.72} h={0.22} ax="z" c={C.red} /><Cyl rad={0.6} h={0.24} ax="z" c="#fff" />
+    {new Array(12).fill(0).map((_, i) => <Box key={i} d={[0.05, 0.12, 0.03]} b={0.01} p={[Math.sin(i * 0.5236) * 0.49, Math.cos(i * 0.5236) * 0.49, 0.13]} r={[0, 0, -i * 0.5236]} c={C.dark} />)}
+    {([[hora / 12, 0.3, 0.09], [hora % 1, 0.44, 0.06]] as const).map(([t, l, w], i) => <group key={i} rotation={[0, 0, -t * Math.PI * 2]}><Box d={[w, l, 0.04]} b={0.015} p={[0, l / 2, 0.15 + i * 0.03]} c={C.dark} /></group>)}
+    {[1, -1].map((k) => <group key={k}><Ball rad={0.24} p={[k * 0.48, 0.72, 0]} c={C.yellow} /><Box d={[0.1, 0.3, 0.1]} p={[k * 0.42, -0.72, 0]} r={[0, 0, k * 0.4]} c={C.dark} /></group>)}
+  </group>
+);
