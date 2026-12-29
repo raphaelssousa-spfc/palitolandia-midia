@@ -345,7 +345,9 @@
       "vaga": 2,
       "teste": "gancho: pergunta",
       "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-29 19:12 (America/Fortaleza)",
+      "media_id": "18119611196626581"
     },
     {
       "id": "hino-letra",
