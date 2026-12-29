@@ -10,6 +10,7 @@ Minimalista. Fundo = quadro limpo do próprio vídeo (sem montagem, setas, círc
 (nenhum)
 
 ## Pela metade (terminar primeiro)
+- 2026-12-29 · GREIDISTA · avulso "Mundo da obra" · roteiro, prompts, legenda e visual aprovado pelo dono em eng/flow-reels/greidista/ROTEIRO.md · camisa de trabalho azul-royal manga longa · 0 de 7 clipes prontos · estilo realista + explicação animada (vale pra todos os próximos realistas, 1 por semana)
 
 ## Feitos
 - 2026-12-23 · flow-12 · SÉRIE Do mato ao asfalto Ep. 5 — Drenagem (bueiro, sarjeta, valeta) · camisa social verde-menta manga curta · Windsor media_id 18115416329291503 · postado (Windsor, com capa) · legenda: "Uma noite de chuva desfaz meses de obra. O que segura a estrada fica escondido embaixo dela 👀 Ep. 5 · Do mato ao asfalto 🛣️ Na sua rua, quando chove: A) a água some no bueiro B) vira um rio. Manda pra quem vive reclamando da rua alagada 😅 Comenta aqui 👇 #engenhariacivil #drenagem #rodovia #obra #pavimentacao"
