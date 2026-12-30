@@ -116,6 +116,132 @@
  "fila_temas": [
   {
    "territorio": "Tempo",
+   "titulo": "Até aqui",
+   "ideia": "Samuel põe uma pedra de gratidão com o mesmo nome do lugar da derrota (1 Samuel 7:12).",
+   "emocao": "gratidão, emoção",
+   "destinatario": "quem atravessou o ano do seu lado",
+   "num": 21,
+   "pasta": "videos/21-ate-aqui",
+   "pronto": "videos/21-ate-aqui",
+   "data": "2026-12-31",
+   "estilo": "O",
+   "legenda": "Esse ano não foi fácil, mas até aqui o Senhor ajudou (1 Samuel 7:12). Qual foi o dia que você achou que não ia passar? #fe #deus #gratidao #anonovo #superacao"
+  },
+  {
+   "territorio": "Superação",
+   "titulo": "Pão antes do sermão",
+   "ideia": "Elias pede pra morrer debaixo de uma árvore. Deus não dá bronca: manda comida e deixa ele dormir de novo.",
+   "emocao": "ternura, alívio",
+   "destinatario": "quem está no limite e se cobra demais",
+   "passagem": "1 Reis 19:4-8"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "A oração sem voz",
+   "ideia": "Ana ora chorando, só mexendo os lábios, e o sacerdote acha que ela está bêbada. Deus entende o que ninguém entendeu.",
+   "emocao": "dor que vira esperança",
+   "destinatario": "uma mulher que ora calada",
+   "passagem": "1 Samuel 1:10-20"
+  },
+  {
+   "territorio": "Cotidiano",
+   "titulo": "O pai correu",
+   "ideia": "O filho volta ensaiando desculpa. O pai vê de longe e corre antes de ouvir uma palavra.",
+   "emocao": "perdão, choro bom",
+   "destinatario": "um pai, uma mãe ou um filho afastado",
+   "passagem": "Lucas 15:17-24"
+  },
+  {
+   "territorio": "Superação",
+   "titulo": "Quem semeia chorando",
+   "ideia": "O salmo não manda parar de chorar. Manda semear chorando mesmo.",
+   "emocao": "força no meio da dor",
+   "destinatario": "quem trabalha triste e não para",
+   "passagem": "Salmo 126:5-6"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "O Deus que me vê",
+   "ideia": "Agar, sozinha no deserto, é a primeira pessoa na Bíblia a dar um nome a Deus: o Deus que me vê.",
+   "emocao": "espanto, consolo",
+   "destinatario": "quem se sente invisível",
+   "passagem": "Gênesis 16:7-13 (confira em fonte a parte 'primeira pessoa' antes de usar)"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "A professora de 11 anos",
+   "ideia": "História real: Pedro Donato, 91 anos, trocou a escola pelo trabalho; a bisneta Brenda, 11, dá aula pra ele todo dia depois do almoço, desde 2022.",
+   "emocao": "ternura",
+   "destinatario": "um avô ou uma avó",
+   "fonte": "https://atarde.com.br/brasil/idoso-de-91-anos-aprende-a-ler-e-escrever-com-bisneta-de-11-anos-1373998"
+  },
+  {
+   "territorio": "Filosofia",
+   "titulo": "De onde vem o socorro",
+   "ideia": "Quem canta o salmo está na estrada, olhando pro monte, com medo do caminho.",
+   "emocao": "coragem calma",
+   "destinatario": "quem vai enfrentar uma viagem, cirurgia ou mudança",
+   "passagem": "Salmo 121"
+  },
+  {
+   "territorio": "Provocação",
+   "titulo": "Mandaram ele calar",
+   "ideia": "Bartimeu grita e a multidão manda calar a boca. Ele grita mais alto, e Jesus para.",
+   "emocao": "força, indignação",
+   "destinatario": "quem já ouviu que pede demais",
+   "passagem": "Marcos 10:46-52"
+  },
+  {
+   "territorio": "Superação",
+   "titulo": "Duas sacolas plásticas",
+   "ideia": "História real: Adriana Queiroz, faxineira de hospital de dia e aluna de Direito à noite, foi estudar na capital com duas sacolas porque não tinha mala. Virou juíza em 2011, depois de muitas reprovações.",
+   "emocao": "superação",
+   "destinatario": "quem estuda cansado",
+   "fonte": "https://blog.grancursosonline.com.br/guerreira-de-faxineira-a-juiza-a-historia-de-uma-mulher-pobre-e-negra-no-brasil/"
+  },
+  {
+   "territorio": "Cotidiano",
+   "titulo": "A mesa do rei",
+   "ideia": "Mefibosete se chama de cão morto. Davi manda pôr o lugar dele na mesa do rei, todo dia.",
+   "emocao": "valor, acolhimento",
+   "destinatario": "quem se acha menos que os outros",
+   "passagem": "2 Samuel 9"
+  },
+  {
+   "territorio": "Disciplina",
+   "titulo": "O azeite que não acabou",
+   "ideia": "A viúva devia e só tinha uma botija. O azeite parou quando acabaram as vasilhas, não antes.",
+   "emocao": "fé na falta",
+   "destinatario": "quem está com conta atrasada",
+   "passagem": "2 Reis 4:1-7"
+  },
+  {
+   "territorio": "Histórias",
+   "titulo": "O mal virou caminho",
+   "ideia": "José reencontra os irmãos que o venderam e chora. Podia se vingar e escolhe alimentar a família.",
+   "emocao": "perdão, choro",
+   "destinatario": "um irmão com quem você não fala",
+   "passagem": "Gênesis 45:1-15 e 50:20"
+  },
+  {
+   "territorio": "Tempo",
+   "titulo": "O choro tem hora",
+   "ideia": "O salmo diz que o choro pode durar uma noite. Ele põe prazo na dor, não na alegria.",
+   "emocao": "esperança",
+   "destinatario": "quem está numa noite ruim",
+   "passagem": "Salmo 30:5"
+  },
+  {
+   "territorio": "Filosofia",
+   "titulo": "Ele sabia o final e chorou",
+   "ideia": "Jesus ia ressuscitar Lázaro e mesmo assim chorou (João 11:35). Esperança não proíbe tristeza.",
+   "emocao": "reflexão",
+   "destinatario": "quem ouviu 'não chora' quando precisava chorar"
+  }
+ ],
+ "fila_guardada": [
+  {
+   "territorio": "Tempo",
    "titulo": "Quem ficou",
    "ideia": "O ano muda sozinho. Quem ficou do seu lado ficou porque quis.",
    "emocao": "humor que vira gratidão",
@@ -242,13 +368,6 @@
    "ideia": "Ele abre o portão pra você há anos. Dá pra ver alguém todo dia e nunca enxergar.",
    "emocao": "pergunta desconfortável",
    "destinatario": "quem trabalha onde ninguém repara"
-  },
-  {
-   "territorio": "Filosofia",
-   "titulo": "Ele sabia o final e chorou",
-   "ideia": "Jesus ia ressuscitar Lázaro e mesmo assim chorou (João 11:35). Esperança não proíbe tristeza.",
-   "emocao": "reflexão",
-   "destinatario": "quem ouviu 'não chora' quando precisava chorar"
   },
   {
    "territorio": "Disciplina",

@@ -4,6 +4,11 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
+- **SÓ ROTEIRO EMOTIVO COM FÉ (pedido do dono em 30/12/2026; vence as regras de roteiro abaixo onde houver conflito):** todo vídeo novo é emotivo e tem fé, superação, salmo ou passagem bíblica no centro. Nada de humor, ironia ou observação do dia a dia sem fé.
+  - Bíblia: Almeida, texto e referência CONFERIDOS em fonte antes de gravar. Conte a cena (quem, onde, o que doeu, a virada) e só depois traga pra vida de quem assiste. Não invente fala nem detalhe que o texto não diz.
+  - História real: só fato que está na "fonte" do item. Cenas do Pexels, sem fingir que é a pessoa. Nada de foto ou vídeo de agência, TV ou Olimpíada (nem com crédito).
+  - Continua valendo: não repetir versículo, lição, metáfora nem gancho dos últimos vídeos; o molde "Deus viu → versículo → manda pra alguém" segue proibido; final com um pedido só e "E segue o Mente Forte."; 60 a 90 s. Modelo: `videos/21-ate-aqui/video.json`.
+  - Os temas antigos (humor, dinheiro, cotidiano) estão em estado.json → `fila_guardada`. NÃO use sem o dono pedir.
 - **VOZ PADRÃO = VOZ 5 (escolha do dono em 30/12/2026; vence TODAS as regras de voz abaixo):** Google AI Studio + ajuste de som.
   1. https://aistudio.google.com/generate-speech no Chrome do dono (sem chave de API, é grátis). Modelo Gemini 3.8 Flash TTS, voz **Fenrir**, temperatura 1.
   2. Campo Style: "Fale em português do Brasil, sotaque brasileiro, com muita energia e urgência, quase gritando, como quem sacode alguém para acordar pra vida. Firme, vivo, ritmo rápido, com ênfase nas palavras fortes e uma pausa curta entre as frases."

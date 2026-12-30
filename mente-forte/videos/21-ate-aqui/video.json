@@ -1,0 +1,219 @@
+{
+ "num": 21,
+ "titulo": "Até aqui",
+ "estilo": "O",
+ "frases": [
+  "Antes do ano acabar, coloca uma pedra no chão!",
+  "Parece loucura, mas isso está na Bíblia.",
+  "O povo de Israel perdeu uma guerra num lugar chamado Ebenézer.",
+  "Perdeu gente, perdeu a arca de Deus, perdeu a alegria.",
+  "E chorou por vinte anos!",
+  "Até que um dia, Deus virou a batalha!",
+  "Aí o profeta Samuel pegou uma pedra e colocou de pé.",
+  "E deu pra ela o mesmo nome do lugar da derrota: Ebenézer!",
+  "Esse nome quer dizer: pedra de ajuda.",
+  "E Samuel disse: \"Até aqui nos ajudou o Senhor\", Primeiro Samuel 7:12.",
+  "Repara: ele não disse que foi fácil.",
+  "Ele disse: até aqui!",
+  "Esse ano teve dia que você achou que não ia dar conta.",
+  "Teve choro no banho, teve conta atrasada, teve notícia que doeu.",
+  "E olha você aqui!",
+  "Não foi sorte, foi a mão de Deus te segurando.",
+  "Então hoje, antes da meia-noite, fala em voz alta: até aqui o Senhor me ajudou!",
+  "Manda isso pra quem atravessou esse ano do seu lado.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "pedra"
+  },
+  {
+   "palavra": "Bíblia"
+  },
+  {
+   "palavra": "guerra"
+  },
+  {
+   "palavra": "alegria"
+  },
+  {
+   "palavra": "chorou"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "Samuel"
+  },
+  {
+   "palavra": "derrota"
+  },
+  {
+   "palavra": "ajuda"
+  },
+  {
+   "palavra": "Senhor"
+  },
+  {
+   "palavra": "fácil"
+  },
+  {
+   "palavra": "aqui"
+  },
+  {
+   "palavra": "conta"
+  },
+  {
+   "palavra": "doeu"
+  },
+  {
+   "palavra": "você"
+  },
+  {
+   "palavra": "mão"
+  },
+  {
+   "palavra": "ajudou"
+  },
+  {
+   "palavra": "atravessou"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "dourado": [
+  "pedra",
+  "bíblia",
+  "guerra",
+  "alegria",
+  "chorou",
+  "deus",
+  "samuel",
+  "derrota",
+  "ajuda",
+  "senhor",
+  "fácil",
+  "aqui",
+  "conta",
+  "doeu",
+  "você",
+  "mão",
+  "ajudou",
+  "atravessou",
+  "forte"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_pedra.mp4",
+   "frases": [
+    0
+   ]
+  },
+  {
+   "arquivo": "2_biblia.mp4",
+   "frases": [
+    1
+   ]
+  },
+  {
+   "arquivo": "3_deserto.mp4",
+   "frases": [
+    2
+   ]
+  },
+  {
+   "arquivo": "4_choro.mp4",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "5_mulher.mp4",
+   "frases": [
+    4
+   ]
+  },
+  {
+   "arquivo": "6_sol.mp4",
+   "frases": [
+    5
+   ]
+  },
+  {
+   "arquivo": "7_pedra2.mp4",
+   "frases": [
+    6
+   ]
+  },
+  {
+   "arquivo": "8_duna.mp4",
+   "frases": [
+    7
+   ]
+  },
+  {
+   "arquivo": "9_abraco.mp4",
+   "frases": [
+    8
+   ]
+  },
+  {
+   "arquivo": "10_vitral.mp4",
+   "frases": [
+    9
+   ]
+  },
+  {
+   "arquivo": "11_pensa.mp4",
+   "frases": [
+    10,
+    11
+   ]
+  },
+  {
+   "arquivo": "12_cabeca.mp4",
+   "frases": [
+    12
+   ]
+  },
+  {
+   "arquivo": "13_lenco.mp4",
+   "frases": [
+    13
+   ]
+  },
+  {
+   "arquivo": "14_manha.mp4",
+   "frases": [
+    14
+   ]
+  },
+  {
+   "arquivo": "15_maos.mp4",
+   "frases": [
+    15
+   ]
+  },
+  {
+   "arquivo": "16_fogos.mp4",
+   "frases": [
+    16
+   ]
+  },
+  {
+   "arquivo": "17_filho.mp4",
+   "frases": [
+    17
+   ]
+  }
+ ],
+ "pausas": {
+  "4": 0.4,
+  "9": 0.4,
+  "14": 0.4,
+  "16": 0.3
+ },
+ "cta": 1,
+ "audio": "narracao.mp3"
+}
