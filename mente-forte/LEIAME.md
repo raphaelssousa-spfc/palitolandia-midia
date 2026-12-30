@@ -8,7 +8,7 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
 - (regra antiga) Voz **pm_santa**, vel 1.0 (padrão do fazer.py). DECISÃO FINAL do dono em 24/12/2026, depois de ouvir umas 30 vozes: fica a pm_santa. Não troque nem ofereça outra sem ele pedir. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
   Legenda queimada no vídeo (sempre a versão com legenda).
 - **Roteiro:** veja a seção REGRAS DE ROTEIRO (24/12/2026), que manda em tudo que for texto.
-- Tamanho: 30 a 60 s (uns 80 a 120 palavras). Cena nova a cada 3–5 s, 8 a 11 cenas.
+- Tamanho (pedido do dono em 29/12/2026: "um pouco mais longo"): 60 a 90 s (uns 150 a 220 palavras). Cena nova a cada 3–5 s, 14 a 20 cenas. Mais longo não é enrolar: cada frase tem que pesar. Confira que o mp4 final tem entre 60 e 90 s (vale isto no lugar de "30 a 60 s" de qualquer outro trecho, inclusive do prompt da tarefa).
 - **Final de verdade**, nunca terminar do nada. Penúltima parte = UM pedido só, ligado ao tema e com destinatário claro
   ("Manda esse vídeo pra ela."). Última frase = "E segue o Mente Forte." (tela final com a logo).
   Use "cta": 1 pra só a última frase ficar na tela da logo; as outras precisam de cena.
@@ -31,7 +31,7 @@ O dono achou as mensagens "nada a ver" e quer algo MAIS IMPACTANTE. Vale do pró
 - Gancho nos 2 primeiros segundos que PARA o dedo: verdade dura, contradição ou imagem forte. Nada de abertura morna.
 - Frases curtas, afirmações fortes, uma ideia só, sem enrolação nem humor de piada. Termina com uma frase que fica na cabeça.
 - Fé e Deus voltam ao centro quando a ideia pede (tom firme, não fofo). Superação e verdade da vida real em vez de situação cômica do dia a dia.
-- Roteiros prontos que já estão na fila (campo "roteiro") NÃO valem mais palavra por palavra: reescreva com este tom, mantendo o tema. Siga o resto (final "E segue o Mente Forte.", 30 a 60 s, sem inventar fato).
+- Roteiros prontos que já estão na fila (campo "roteiro") NÃO valem mais palavra por palavra: reescreva com este tom, mantendo o tema. Siga o resto (final "E segue o Mente Forte.", 60 a 90 s, sem inventar fato).
 - Legenda do post: forte e curta, 1 pergunta que provoque resposta, 5 hashtags.
 - Suposição tomada: o dono não escolheu o estilo exato (respondeu só "mais impactante"). Se ele disser outro estilo depois, o que ele disser manda.
 
