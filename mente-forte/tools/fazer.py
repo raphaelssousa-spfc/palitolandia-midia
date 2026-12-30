@@ -43,6 +43,9 @@ def narracao(d, cfg):
         return P
     open(f"{d}/script.txt", "w").write("\n".join(cfg["frases"]) + "\n")
     run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pm_santa"), "--vel", str(cfg.get("vel", 1.0))])
+    if cfg.get("voz_fx"):   # efeito opcional na voz (ex.: mais agitada/apertada): filtro ffmpeg em "voz_fx"
+        run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/voice.wav", "-af", cfg["voz_fx"], "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", f"{d}/voice_fx.wav"])
+        os.replace(f"{d}/voice_fx.wav", f"{d}/voice.wav")
     # o alinhador corta em vírgula/dois-pontos: ele recebe o texto sem pontuação no meio (a voz e a legenda usam o texto certo)
     limpa = lambda f: re.sub(r'[,;:.!?"“”]+', "", f).strip() + "."
     open(f"{d}/work/script_tempo.txt", "w").write("\n".join(limpa(f) for f in cfg["frases"]) + "\n")

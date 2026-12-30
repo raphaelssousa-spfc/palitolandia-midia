@@ -1,0 +1,190 @@
+{
+ "num": 20,
+ "titulo": "Você segura todo mundo (exemplo de voz agitada)",
+ "estilo": "O",
+ "voz": "pm_alex",
+ "vel": 1.18,
+ "voz_fx": "highpass=f=90,acompressor=threshold=-26dB:ratio=6:attack=4:release=70:makeup=6,equalizer=f=3200:t=q:w=1:width_type=q:g=4,asoftclip=type=tanh:threshold=0.55,alimiter=limit=0.95",
+ "frases": [
+  "Você aprendeu a ser o forte da casa.",
+  "Mas ninguém te ensinou onde o forte descansa!",
+  "Você carrega a família inteira, mas quem carrega você?",
+  "Se a resposta for ninguém, acorda e escuta isso!",
+  "Tem um Deus que não se cansa.",
+  "Ele não dorme, não perde a paciência e não cobra o que fez por você.",
+  "A Bíblia diz: \"Lança o teu cuidado sobre o Senhor, e ele te susterá\", Salmo 55:22.",
+  "Repara no verbo: lança!",
+  "Não é carregar com cuidado, é jogar o peso fora de uma vez!",
+  "Você tem orgulho de aguentar sozinho.",
+  "Mas aguentar sozinho não é o plano de Deus pra você!",
+  "Ele te deu força pra servir, não pra se acabar.",
+  "Hoje, antes de dormir, fala tudo que está pesado, em voz alta.",
+  "Sem frase bonita, só a verdade.",
+  "E deixa Ele segurar a sua parte.",
+  "Amanhã você acorda mais leve, e a casa continua de pé!",
+  "Manda isso pra quem sustenta todo mundo e esquece de si.",
+  "E segue o Mente Forte."
+ ],
+ "efeitos": [
+  {
+   "palavra": "forte"
+  },
+  {
+   "palavra": "descansa"
+  },
+  {
+   "palavra": "carrega"
+  },
+  {
+   "palavra": "acorda"
+  },
+  {
+   "palavra": "Deus"
+  },
+  {
+   "palavra": "paciência"
+  },
+  {
+   "palavra": "Senhor"
+  },
+  {
+   "palavra": "lança"
+  },
+  {
+   "palavra": "jogar"
+  },
+  {
+   "palavra": "orgulho"
+  },
+  {
+   "palavra": "plano"
+  },
+  {
+   "palavra": "força"
+  },
+  {
+   "palavra": "pesado"
+  },
+  {
+   "palavra": "verdade"
+  },
+  {
+   "palavra": "segurar"
+  },
+  {
+   "palavra": "leve"
+  },
+  {
+   "palavra": "sustenta"
+  },
+  {
+   "palavra": "Forte"
+  }
+ ],
+ "dourado": [
+  "forte",
+  "descansa",
+  "carrega",
+  "acorda",
+  "deus",
+  "paciência",
+  "senhor",
+  "lança",
+  "jogar",
+  "orgulho",
+  "plano",
+  "força",
+  "pesado",
+  "verdade",
+  "segurar",
+  "leve",
+  "sustenta",
+  "forte"
+ ],
+ "clipes": [
+  {
+   "arquivo": "1_carro.mp4",
+   "frases": [
+    0,
+    1
+   ]
+  },
+  {
+   "arquivo": "2_cozinha.mp4",
+   "frases": [
+    2
+   ]
+  },
+  {
+   "arquivo": "3_cansado.mp4",
+   "frases": [
+    3
+   ]
+  },
+  {
+   "arquivo": "4_reza.mp4",
+   "frases": [
+    4,
+    5
+   ]
+  },
+  {
+   "arquivo": "5_biblia.mp4",
+   "frases": [
+    6,
+    7
+   ]
+  },
+  {
+   "arquivo": "6_livro.mp4",
+   "frases": [
+    8
+   ]
+  },
+  {
+   "arquivo": "7_cansado2.mp4",
+   "frases": [
+    9,
+    10
+   ]
+  },
+  {
+   "arquivo": "8_sol.mp4",
+   "frases": [
+    11
+   ]
+  },
+  {
+   "arquivo": "9_cama.mp4",
+   "frases": [
+    12,
+    13
+   ]
+  },
+  {
+   "arquivo": "10_reza2.mp4",
+   "frases": [
+    14
+   ]
+  },
+  {
+   "arquivo": "11_acordar.mp4",
+   "frases": [
+    15
+   ]
+  },
+  {
+   "arquivo": "12_pai.mp4",
+   "frases": [
+    16
+   ]
+  }
+ ],
+ "pausas": {
+  "3": 0.3,
+  "7": 0.3,
+  "11": 0.4,
+  "14": 0.4
+ },
+ "cta": 1
+}
