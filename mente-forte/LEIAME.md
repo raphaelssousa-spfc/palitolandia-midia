@@ -4,7 +4,8 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
-- Voz **pm_santa**, vel 1.0 (padrão do fazer.py). DECISÃO FINAL do dono em 24/12/2026, depois de ouvir umas 30 vozes: fica a pm_santa. Não troque nem ofereça outra sem ele pedir. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
+- **VOZ NOVA (pedido do dono em 29/12/2026, vale dos próximos vídeos em diante, vence a regra da pm_santa abaixo):** voz MAIS HUMANIZADA, natural, de gente de verdade, no estilo das vozes dos reels de produtos de venda (ritmo vivo, entonação, respiração), em português do Brasil, sem sotaque de Portugal. A pm_santa só vale se não achar nenhuma voz melhor. Como: gere a narração com a melhor voz pt-BR natural que as ferramentas permitirem (ex.: espaço de TTS do Hugging Face pelo mcp__Hugging_Face__dynamic_space) e entregue ao fazer.py como narração pronta: video.json com "audio": "narracao.mp3" e "tempos": [[início, fim], ...] por frase (o fazer.py já suporta). Ouça/confira os tempos antes de renderizar. Se nenhuma voz nova funcionar, use a pm_santa e AVISE o dono na mensagem final.
+- (regra antiga) Voz **pm_santa**, vel 1.0 (padrão do fazer.py). DECISÃO FINAL do dono em 24/12/2026, depois de ouvir umas 30 vozes: fica a pm_santa. Não troque nem ofereça outra sem ele pedir. NÃO use velho2 nem outra voz do Supertonic: o dono ouviu sotaque de Portugal (24/12/2026).
   Legenda queimada no vídeo (sempre a versão com legenda).
 - **Roteiro:** veja a seção REGRAS DE ROTEIRO (24/12/2026), que manda em tudo que for texto.
 - Tamanho: 30 a 60 s (uns 80 a 120 palavras). Cena nova a cada 3–5 s, 8 a 11 cenas.
