@@ -4,6 +4,7 @@ TikTok **@mentefortefe** (nome de exibição "Mente Forte | Fé e Superação"),
 Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json` (feitos + fila de temas), `videos/NN-slug/`.
 
 ## Regras do dono (valem sempre)
+- **BUFFER (30/12/2026):** o create_post agora só aceita vídeo por id. Antes, chame upload_asset (organizationId + url raw do mp4), espere status "ready" e use assets [{"video":{"id":"<id>"}}].
 - **SÓ ROTEIRO EMOTIVO COM FÉ (pedido do dono em 30/12/2026; vence as regras de roteiro abaixo onde houver conflito):** todo vídeo novo é emotivo e tem fé, superação, salmo ou passagem bíblica no centro. Nada de humor, ironia ou observação do dia a dia sem fé.
   - Bíblia: Almeida, texto e referência CONFERIDOS em fonte antes de gravar. Conte a cena (quem, onde, o que doeu, a virada) e só depois traga pra vida de quem assiste. Não invente fala nem detalhe que o texto não diz.
   - História real: só fato que está na "fonte" do item. Cenas do Pexels, sem fingir que é a pessoa. Nada de foto ou vídeo de agência, TV ou Olimpíada (nem com crédito).
