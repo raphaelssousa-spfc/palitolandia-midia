@@ -26,6 +26,15 @@ Esta pasta tem tudo: `tools/fazer.py` (monta o vídeo), `logo.png`, `estado.json
   1–2 frases curtas + 1 pergunta que a pessoa queira responder + 5 hashtags do tema. Sem @ de ninguém.
   Não invente história pessoal do dono na legenda ("lá em casa...", "eu fiz...").
 
+## MENSAGEM MAIS IMPACTANTE (pedido do dono em 29/12/2026, vence as regras de roteiro abaixo onde houver conflito)
+O dono achou as mensagens "nada a ver" e quer algo MAIS IMPACTANTE. Vale do próximo vídeo em diante, para roteiro E legenda do post.
+- Gancho nos 2 primeiros segundos que PARA o dedo: verdade dura, contradição ou imagem forte. Nada de abertura morna.
+- Frases curtas, afirmações fortes, uma ideia só, sem enrolação nem humor de piada. Termina com uma frase que fica na cabeça.
+- Fé e Deus voltam ao centro quando a ideia pede (tom firme, não fofo). Superação e verdade da vida real em vez de situação cômica do dia a dia.
+- Roteiros prontos que já estão na fila (campo "roteiro") NÃO valem mais palavra por palavra: reescreva com este tom, mantendo o tema. Siga o resto (final "E segue o Mente Forte.", 30 a 60 s, sem inventar fato).
+- Legenda do post: forte e curta, 1 pergunta que provoque resposta, 5 hashtags.
+- Suposição tomada: o dono não escolheu o estilo exato (respondeu só "mais impactante"). Se ele disser outro estilo depois, o que ele disser manda.
+
 ## REGRAS DE ROTEIRO (pedido do dono 24/12/2026 — substituem o molde antigo)
 O dono cansou de vídeo igual: dor escondida → "Deus viu" → versículo → "manda pra alguém". Esse molde está PROIBIDO como padrão.
 1. **Uma ideia central nova por vídeo.** Comece por uma observação, contradição, história ou situação real, não por frase de efeito.
