@@ -35,14 +35,18 @@ def dur(p):
 
 # ---------------------------------------------------------------- narração + tempos
 def narracao(d, cfg):
-    if cfg.get("audio"):   # narração pronta (outro site/voz): "audio": "narracao.mp3" + "tempos": [[início, fim], ...] por frase
+    pronta_sem_tempos = bool(cfg.get("audio")) and not cfg.get("tempos")   # só "audio": o timing.py acha os tempos sozinho
+    if pronta_sem_tempos:
+        run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/{cfg['audio']}", "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", f"{d}/voice.wav"])
+    if cfg.get("audio") and not pronta_sem_tempos:   # narração pronta (outro site/voz): "audio": "narracao.mp3" + "tempos": [[início, fim], ...] por frase
         run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/{cfg['audio']}", "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", f"{d}/voice.wav"])
         D = dur(f"{d}/voice.wav"); assert len(cfg["tempos"]) == len(cfg["frases"]), "tempos e frases com tamanhos diferentes"
         P = {"duration": D, "frames30": int(round(D * 30)), "phrases": [{"text": f, "s": a, "e": b} for f, (a, b) in zip(cfg["frases"], cfg["tempos"])]}
         pausas(d, cfg, P); json.dump(P, open(f"{d}/work/phrases.json", "w"), indent=1, ensure_ascii=False)
         return P
     open(f"{d}/script.txt", "w").write("\n".join(cfg["frases"]) + "\n")
-    run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pm_santa"), "--vel", str(cfg.get("vel", 1.0))])
+    if not pronta_sem_tempos:
+        run([sys.executable, f"{HERE}/voz.py", f"{d}/script.txt", f"{d}/voice.wav", "--voz", cfg.get("voz", "pm_santa"), "--vel", str(cfg.get("vel", 1.0))])
     if cfg.get("voz_fx"):   # efeito opcional na voz (ex.: mais agitada/apertada): filtro ffmpeg em "voz_fx"
         run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/voice.wav", "-af", cfg["voz_fx"], "-ac", "1", "-ar", "24000", "-c:a", "pcm_s16le", f"{d}/voice_fx.wav"])
         os.replace(f"{d}/voice_fx.wav", f"{d}/voice.wav")
