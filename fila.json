@@ -363,7 +363,9 @@
       "teste": "gancho: afirmação impossível",
       "obs": "vaga 3 era o #11 (fax x telefone, já feito); usada a próxima livre da faixa 11–20 (#12 isqueiro feito, #13 repete Oxford)",
       "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
-      "status": "pendente"
+      "status": "postado",
+      "postado_em": "2026-12-31 19:16 (America/Fortaleza)",
+      "media_id": "18119692823247186"
     },
     {
       "id": "lincoln-darwin",
