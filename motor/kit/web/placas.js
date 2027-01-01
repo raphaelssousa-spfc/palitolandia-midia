@@ -1452,3 +1452,159 @@ export const ldTwins = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = 
   bubble(g, 296, 230, 440, 100, 'MESMO DIA!', 50, -1);
   for (let k = 0; k < 3; k++) sparkle(g, 120 + k * 180, 360 + (k % 2) * 40, 22, t + k);
   endCard(g); g.restore(); };
+
+// ===== Vênus: um dia dura mais que um ano (01/01/2027) =====
+// vnPlanet: Vênus de desenho (bola amarelo-alaranjada com faixas de nuvem), rot = giro das faixas, face = 'happy'|'sleepy'|'sweat'|null
+export const vnPlanet = (g, x, y, r, rot = 0, face = 'happy') => { g.save(); g.translate(x, y); g.strokeStyle = K; g.lineWidth = 10; g.lineJoin = 'round';
+  g.fillStyle = '#f2b24a'; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill();
+  g.save(); g.beginPath(); g.arc(0, 0, r, 0, 7); g.clip(); g.fillStyle = '#f7d27a';
+  for (let k = -2; k <= 2; k++) { const yy = k * r * 0.38, off = ((rot * r) % (r * 2)) - r; g.beginPath(); g.ellipse(off + (k % 2) * r * 0.5, yy, r * 0.9, r * 0.09, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(off + 2 * r + (k % 2) * r * 0.5, yy, r * 0.9, r * 0.09, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(off - 2 * r + (k % 2) * r * 0.5, yy, r * 0.9, r * 0.09, 0, 0, 7); g.fill(); }
+  g.restore(); g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke();
+  if (face) { const s = r / 100; g.fillStyle = K;
+    if (face === 'sleepy') { g.lineWidth = 7 * s + 2; for (const ex of [-32, 32]) { g.beginPath(); g.arc(ex * s, -12 * s, 14 * s, 0.1, Math.PI - 0.1); g.stroke(); } }
+    else for (const ex of [-32, 32]) { g.beginPath(); g.arc(ex * s, -14 * s, 10 * s, 0, 7); g.fill(); }
+    g.fillStyle = '#ff8a6a'; for (const ex of [-56, 56]) { g.beginPath(); g.ellipse(ex * s, 14 * s, 14 * s, 8 * s, 0, 0, 7); g.fill(); }
+    g.lineWidth = 6 * s + 2; g.strokeStyle = K;
+    if (face === 'sleepy') { g.fillStyle = '#c0304a'; g.beginPath(); g.ellipse(0, 26 * s, 12 * s, 16 * s, 0, 0, 7); g.fill(); g.stroke(); }
+    else if (face === 'sweat') { g.beginPath(); g.moveTo(-22 * s, 28 * s); g.lineTo(22 * s, 28 * s); g.stroke(); g.fillStyle = '#8fd0f5'; g.beginPath(); g.moveTo(70 * s, -60 * s); g.quadraticCurveTo(86 * s, -30 * s, 70 * s, -22 * s); g.quadraticCurveTo(54 * s, -30 * s, 70 * s, -60 * s); g.fill(); g.lineWidth = 4; g.stroke(); }
+    else { g.fillStyle = '#c0304a'; g.beginPath(); g.arc(0, 18 * s, 20 * s, 0, Math.PI); g.closePath(); g.fill(); g.stroke(); } }
+  g.restore(); };
+const vnSun = (g, x, y, r, t = 0) => { g.save(); g.translate(x, y); g.strokeStyle = K; g.lineWidth = 8;
+  g.fillStyle = '#ffae00'; for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6 + t * 0.5; g.beginPath(); g.moveTo(Math.cos(a - 0.12) * r * 1.05, Math.sin(a - 0.12) * r * 1.05); g.lineTo(Math.cos(a) * r * 1.45, Math.sin(a) * r * 1.45); g.lineTo(Math.cos(a + 0.12) * r * 1.05, Math.sin(a + 0.12) * r * 1.05); g.closePath(); g.fill(); g.stroke(); }
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill(); g.stroke(); const s = r / 100; g.fillStyle = K;
+  for (const ex of [-30, 30]) { g.beginPath(); g.arc(ex * s, -12 * s, 9 * s, 0, 7); g.fill(); } g.lineWidth = 5; g.beginPath(); g.arc(0, 14 * s, 26 * s, 0.15, Math.PI - 0.15); g.stroke(); g.restore(); };
+const vnStars = (g, t = 0) => { g.fillStyle = '#fff'; for (let k = 0; k < 24; k++) { const x = 40 + (k * 211) % 520, y = 150 + (k * 137) % 640, r = 2 + (k % 3) * 2 * (0.6 + 0.4 * Math.sin(t * 2 + k)); g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } };
+const vnClock = (g, x, y, r, h = 0, m = 0) => { g.save(); g.translate(x, y); g.strokeStyle = K; g.lineWidth = 8; g.fillStyle = '#fff'; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill(); g.stroke();
+  for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; g.beginPath(); g.moveTo(Math.cos(a) * r * 0.78, Math.sin(a) * r * 0.78); g.lineTo(Math.cos(a) * r * 0.9, Math.sin(a) * r * 0.9); g.stroke(); }
+  g.lineWidth = 9; g.lineCap = 'round'; const ah = h * Math.PI / 6 - Math.PI / 2, am = m * Math.PI / 30 - Math.PI / 2;
+  g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(ah) * r * 0.5, Math.sin(ah) * r * 0.5); g.stroke(); g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(am) * r * 0.75, Math.sin(am) * r * 0.75); g.stroke(); g.restore(); };
+// gancho: boneco em cima de Vênus, relógio quase parado e calendário voando
+export const vnHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#1c1640', '#4a3a7a'); clipCard(g);
+  vnStars(g, t); vnSun(g, 470, 240, 60, t);
+  vnPlanet(g, 296, 930, 330, t * 0.05, null);
+  guy(g, 250, 620, 0.78, { shirt: '#3fa86a', arms: [0.4, -2.3], mood: 'shock' });
+  vnClock(g, 390, 360, 70, 11.9, (t * 2) % 60);
+  g.save(); g.translate(150, 300 + Math.sin(t * 3) * 12); g.rotate(-0.15 + Math.sin(t * 2) * 0.1); g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.roundRect(-70, -70, 140, 140, 14); g.fill(); g.stroke();
+  g.fillStyle = '#e0453a'; g.beginPath(); g.roundRect(-70, -70, 140, 40, [14, 14, 0, 0]); g.fill(); g.stroke(); txt(g, 'ANO', 0, -50, 26, '#fff'); txt(g, '?', 0, 20, 70, K); g.restore();
+  endCard(g); g.restore(); };
+// pista 1: boneco coçando a cabeça, "DIA > ANO ?!"
+export const vnHuh = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#c9b8f0', '#f3eeff'); clipCard(g);
+  g.fillStyle = '#a890d8'; g.lineWidth = 10; g.fillRect(16, 760, 560, 60); g.strokeRect(16, 760, 560, 60);
+  guy(g, 200, 790, 1.0, { shirt: '#e0453a', arms: [0.3, -2.9 + 0.25 * Math.sin(t * 8)], mood: 'shock' });
+  bubble(g, 400, 300, 300, 150, 'DIA > ANO\n?!', 52, -1);
+  for (let k = 0; k < 3; k++) { const j = Math.abs(Math.sin(t * 4 + k)) * 20; txt(g, '?', 380 + k * 60, 560 - j, 70, '#7b3fe4'); }
+  endCard(g); g.restore(); };
+// pista 2: Vênus girando devagar, com sono, e um caracol ganhando dela
+export const vnSlow = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#1c1640', '#3a2a5a'); clipCard(g);
+  vnStars(g, t); vnPlanet(g, 296, 500, 190, t * 0.03, 'sleepy');
+  g.strokeStyle = '#ffd23f'; g.lineWidth = 10; g.beginPath(); g.ellipse(296, 500, 250, 70, 0, 0.2, Math.PI - 0.2); g.stroke();
+  const ax = 296 + Math.cos(0.2) * 250, ay = 500 + Math.sin(0.2) * 70; g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(ax + 10, ay - 26); g.lineTo(ax + 30, ay + 10); g.lineTo(ax - 14, ay + 8); g.closePath(); g.fill(); g.strokeStyle = K; g.lineWidth = 5; g.stroke();
+  // caracol
+  const sx = 120 + (t * 18) % 380, sy = 770; g.save(); g.translate(sx, sy); g.lineWidth = 7; g.fillStyle = '#c9e89a'; g.beginPath(); g.ellipse(0, 0, 60, 16, 0, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(44, -8); g.lineTo(56, -46); g.moveTo(54, -8); g.lineTo(72, -40); g.stroke(); g.fillStyle = '#d98a4a'; g.beginPath(); g.arc(-6, -34, 34, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.arc(-6, -34, 18, 0, 5); g.stroke(); g.restore();
+  txt(g, 'Z', 470, 300 - (t * 20) % 60, 50, '#fff'); txt(g, 'z', 510, 250 - (t * 20) % 60, 36, '#fff');
+  endCard(g); g.restore(); };
+// pista 3: Vênus correndo em volta do Sol
+export const vnFast = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#1c1640', '#3a2a5a'); clipCard(g);
+  vnStars(g, t); g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 5; g.setLineDash([16, 14]); g.beginPath(); g.ellipse(296, 480, 230, 230, 0, 0, 7); g.stroke(); g.setLineDash([]);
+  vnSun(g, 296, 480, 80, t);
+  const a = t * 1.6, vx = 296 + Math.cos(a) * 230, vy = 480 + Math.sin(a) * 230;
+  g.strokeStyle = '#ffd23f'; g.lineWidth = 8; for (let k = 1; k <= 3; k++) { g.beginPath(); g.arc(296, 480, 230 + (k - 2) * 24, a - 0.25 - k * 0.12, a - 0.18); g.stroke(); }
+  vnPlanet(g, vx, vy, 62, t * 0.05, 'sweat');
+  g.fillStyle = '#fff'; g.strokeStyle = K; g.lineWidth = 8; g.beginPath(); g.roundRect(150, 730, 296, 66, 20); g.fill(); g.stroke(); txt(g, 'ZUUUM!', 298, 764, 44, K);
+  endCard(g); g.restore(); };
+// virada: duas barras. stage 0 = só a volta nela (243), 1 = + a volta no Sol (225)
+export const vnBars = (p, t = 0, stage = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#fff0b0', '#fffaf0'); clipCard(g);
+  const gr = (u) => Math.min(1, Math.max(0, u));
+  const row = (y, lab, days, u, col, icon) => { txt(g, lab, 40, y - 52, 32, K, 'left');
+    g.fillStyle = '#eee'; g.lineWidth = 8; g.beginPath(); g.roundRect(40, y - 26, 512, 64, 16); g.fill(); g.stroke();
+    const w = 512 * (days / 243) * u; if (w > 20) { g.fillStyle = col; g.beginPath(); g.roundRect(40, y - 26, w, 64, 16); g.fill(); g.stroke(); }
+    txt(g, String(Math.round(days * u)) + ' DIAS', 296, y + 6, 40, K); icon(); };
+  row(300, '1 VOLTA NELA MESMA', 243, gr(t * 0.9), '#ffd23f', () => vnPlanet(g, 500, 180, 50, t * 0.04, 'sleepy'));
+  if (stage > 0) row(520, '1 VOLTA NO SOL', 225, gr((t - (stage > 1 ? 0 : 0)) * 0.9), '#ffd23f', () => {});
+  if (stage > 0 && t > 1.2) { g.save(); g.translate(296, 700); g.rotate(-0.05); g.fillStyle = '#e0453a'; g.lineWidth = 8; g.beginPath(); g.roundRect(-220, -50, 440, 100, 22); g.fill(); g.stroke(); txt(g, 'DIA > ANO!', 0, 2, 60, '#fff'); g.restore(); }
+  endCard(g); g.restore(); };
+// imagem engraçada: aniversário ao meio-dia em Vênus
+export const vnBday = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffb070', '#ffe8c8'); clipCard(g);
+  vnSun(g, 296, 230, 62, t); txt(g, 'MEIO-DIA', 296, 340, 34, K);
+  g.fillStyle = '#e0904a'; g.lineWidth = 10; g.beginPath(); g.moveTo(16, 720); g.quadraticCurveTo(300, 660, 576, 720); g.lineTo(576, 830); g.lineTo(16, 830); g.closePath(); g.fill(); g.stroke();
+  guy(g, 150, 740, 0.82, { shirt: '#7b3fe4', arms: [0.4, -1.4], mood: 'happy' });
+  g.save(); g.translate(150, 740 - 0.82 * 345); g.fillStyle = '#3fc1b0'; g.lineWidth = 7; g.beginPath(); g.moveTo(-30, 0); g.lineTo(0, -74); g.lineTo(30, 0); g.closePath(); g.fill(); g.stroke(); g.restore();
+  // bolo
+  g.save(); g.translate(390, 690); g.lineWidth = 9; g.fillStyle = '#ff8ab0'; g.beginPath(); g.roundRect(-110, -110, 220, 110, 14); g.fill(); g.stroke();
+  g.fillStyle = '#fff'; g.beginPath(); g.moveTo(-110, -90); for (let k = 0; k <= 5; k++) g.quadraticCurveTo(-110 + k * 44 - 22, -60, -110 + k * 44, -90); g.lineTo(110, -110); g.lineTo(-110, -110); g.closePath(); g.fill(); g.lineWidth = 5; g.stroke(); g.lineWidth = 9;
+  for (const cx of [-50, 0, 50]) { g.fillStyle = '#ffd23f'; g.fillRect(cx - 8, -180, 16, 70); g.strokeRect(cx - 8, -180, 16, 70); const fl = 1 + 0.15 * Math.sin(t * 12 + cx); g.fillStyle = '#ffb02e'; g.beginPath(); g.ellipse(cx, -198, 10 * fl, 18 * fl, 0, 0, 7); g.fill(); g.lineWidth = 5; g.stroke(); g.lineWidth = 9; }
+  g.restore();
+  for (let k = 0; k < 6; k++) { const yy = 150 + ((t * 40 + k * 60) % 300); g.fillStyle = ['#ffd23f', '#3fc1b0', '#7b3fe4', '#e0453a'][k % 4]; g.fillRect(50 + k * 95, yy, 14, 22); }
+  bubble(g, 330, 450, 380, 90, 'PARABÉNS!', 48, -1);
+  endCard(g); g.restore(); };
+// manda: amigo reclamando do dia longo, olhando o relógio
+export const vnTired = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  g.fillStyle = '#c98a4a'; g.lineWidth = 10; g.fillRect(16, 700, 560, 120); g.strokeRect(16, 700, 560, 120);
+  guy(g, 200, 790, 0.95, { shirt: '#2f6fb2', arms: [0.2 + 0.15 * Math.sin(t * 5), -0.2 - 0.15 * Math.sin(t * 5)], mood: 'sad' });
+  vnClock(g, 440, 330, 90, (t * 0.5) % 12, (t * 6) % 60);
+  bubble(g, 260, 250, 320, 130, 'ESSE DIA\nNÃO ACABA!', 38, 1);
+  endCard(g); g.restore(); };
+
+// ===== O imperador e o telefone (Dom Pedro II, 1876) (01/01/2027) =====
+// itKing: Dom Pedro II de palito (barbona branca + coroa + faixa verde-amarela). o = {arms, mood, wag, jump (coroa pulando)}
+export const itKing = (g, x, y, s = 1, o = {}) => { ldMan(g, x, y, s, 'dar', { arms: o.arms, mood: o.mood, wag: o.wag });
+  g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineJoin = 'round';
+  g.lineWidth = 0; g.fillStyle = '#1f9d55'; g.beginPath(); g.moveTo(-38, -228); g.lineTo(-24, -228); g.lineTo(38, -118); g.lineTo(24, -108); g.closePath(); g.fill();
+  g.fillStyle = '#ffd23f'; g.beginPath(); g.moveTo(-24, -228); g.lineTo(-12, -228); g.lineTo(40, -134); g.lineTo(38, -118); g.closePath(); g.fill();
+  const j = o.jump || 0; g.save(); g.translate(0, -352 - j * 90); g.rotate(j * 0.5); g.lineWidth = 7; g.fillStyle = '#ffd23f';
+  g.beginPath(); g.moveTo(-46, 10); g.lineTo(-52, -40); g.lineTo(-24, -14); g.lineTo(0, -52); g.lineTo(24, -14); g.lineTo(52, -40); g.lineTo(46, 10); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#e0453a'; for (const cx of [-26, 0, 26]) { g.beginPath(); g.arc(cx, -2, 6, 0, 7); g.fill(); } g.restore();
+  g.restore(); };
+// aparelho de 1876: caixa de madeira com funil (bocal) e fio
+const itBox = (g, x, y, s = 1, t = 0) => { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 9; g.lineJoin = 'round';
+  g.fillStyle = '#8a5a34'; g.beginPath(); g.roundRect(-70, -60, 140, 90, 10); g.fill(); g.stroke();
+  g.fillStyle = '#d1a63c'; g.beginPath(); g.moveTo(-20, -60); g.lineTo(20, -60); g.lineTo(54, -150); g.lineTo(-54, -150); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#5a371f'; g.beginPath(); g.ellipse(0, -150, 54, 14, 0, 0, 7); g.fill(); g.stroke(); g.restore(); };
+const itHorn = (g, x, y, s = 1, rot = 0) => { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.strokeStyle = K; g.lineWidth = 8; g.lineJoin = 'round';
+  g.fillStyle = '#d1a63c'; g.beginPath(); g.moveTo(-10, -14); g.lineTo(-10, 14); g.lineTo(60, 40); g.lineTo(60, -40); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#5a371f'; g.beginPath(); g.ellipse(60, 0, 12, 40, 0, 0, 7); g.fill(); g.stroke(); g.restore(); };
+const itWaves = (g, x, y, t, dir = 1) => { g.save(); g.strokeStyle = '#7b3fe4'; g.lineWidth = 8; g.lineCap = 'round';
+  for (let k = 0; k < 3; k++) { const r = 30 + ((t * 60 + k * 30) % 90); g.globalAlpha = 1 - ((t * 60 + k * 30) % 90) / 90; g.beginPath(); g.arc(x, y, r, dir > 0 ? -0.6 : Math.PI - 0.6, dir > 0 ? 0.6 : Math.PI + 0.6); g.stroke(); } g.restore(); };
+// gancho: imperador de coroa olhando o telefone recém-inventado
+export const itHook = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#1f8a4a', '#8fd08a'); clipCard(g);
+  g.fillStyle = '#ffd23f'; g.globalAlpha = 0.35; g.beginPath(); g.moveTo(296, 180); g.lineTo(560, 470); g.lineTo(296, 760); g.lineTo(32, 470); g.closePath(); g.fill(); g.globalAlpha = 1;
+  g.fillStyle = '#c98a4a'; g.lineWidth = 10; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  itKing(g, 180, 790, 0.95, { arms: [0.3, -1.6 + 0.2 * Math.sin(t * 4)], mood: 'shock', wag: Math.sin(t * 3) });
+  g.fillStyle = '#7a5434'; g.fillRect(360, 640, 160, 18); g.strokeRect(360, 640, 160, 18); g.fillRect(380, 658, 16, 112); g.fillRect(484, 658, 16, 112); g.lineWidth = 8; g.strokeRect(380, 658, 16, 112); g.strokeRect(484, 658, 16, 112);
+  itBox(g, 440, 640, 0.9, t); for (let k = 0; k < 3; k++) sparkle(g, 380 + k * 60, 420 + (k % 2) * 40, 20, t + k);
+  const j = Math.abs(Math.sin(t * 5)) * 20; g.lineWidth = 6; g.font = 'bold 110px DejaVu Sans, sans-serif'; g.textAlign = 'center'; g.strokeText('?', 440, 330 - j); txt(g, '?', 440, 330 - j, 110, '#ffd23f');
+  endCard(g); g.restore(); };
+// pista: na exposição, o inventor entrega o fone e o imperador encosta no ouvido
+export const itExpo = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#8fd0f5', '#e8f6ff'); clipCard(g);
+  for (let k = 0; k < 7; k++) { g.fillStyle = k % 2 ? '#e0453a' : '#fff'; g.beginPath(); g.moveTo(16 + k * 80, 120); g.lineTo(96 + k * 80, 120); g.lineTo(56 + k * 80, 200); g.closePath(); g.fill(); g.lineWidth = 5; g.stroke(); }
+  g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.roundRect(120, 220, 352, 70, 16); g.fill(); g.stroke(); txt(g, 'EXPOSIÇÃO 1876', 296, 256, 36, K);
+  g.fillStyle = '#c98a4a'; g.lineWidth = 10; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  guy(g, 440, 790, 0.85, { shirt: '#2a2a36', arms: [0.4, -0.3], mood: 'happy' });
+  g.save(); g.translate(440, 790 - 0.85 * 272); g.fillStyle = '#6a3a1a'; g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.moveTo(-40, -10); g.quadraticCurveTo(0, 60, 40, -10); g.quadraticCurveTo(0, 20, -40, -10); g.fill(); g.stroke(); g.restore();
+  itBox(g, 440, 560, 0.55, t);
+  const lean = Math.min(1, t * 0.8);
+  itKing(g, 170, 790, 0.85, { arms: [0.3, -2.2 - 0.3 * lean], mood: 'happy', wag: Math.sin(t * 3) * 0.5 });
+  const hx = 170 + 0.85 * (34 + Math.sin(2.2 + 0.3 * lean) * 110), hy = 790 - 0.85 * (215 - Math.cos(2.2 + 0.3 * lean) * 110);
+  itHorn(g, hx, hy, 0.7, Math.PI * 0.9);
+  g.strokeStyle = K; g.lineWidth = 5; g.beginPath(); g.moveTo(hx, hy); g.quadraticCurveTo(300, 760, 420, 540); g.stroke();
+  endCard(g); g.restore(); };
+// virada: "Meu Deus, isto fala!" — coroa pulando, ondas saindo do fone
+export const itTalk = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd23f', '#fff3b0'); clipCard(g);
+  g.fillStyle = '#fff'; g.globalAlpha = 0.5; for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6 + t * 0.4; g.beginPath(); g.moveTo(296, 470); g.lineTo(296 + Math.cos(a) * 600, 470 + Math.sin(a) * 600); g.lineTo(296 + Math.cos(a + 0.22) * 600, 470 + Math.sin(a + 0.22) * 600); g.closePath(); g.fill(); } g.globalAlpha = 1;
+  const j = Math.max(0, Math.sin(t * 6));
+  itKing(g, 260, 800, 1.05, { arms: [1.8 + 0.3 * j, -2.5], mood: 'shock', wag: Math.sin(t * 9), jump: j * 0.8 });
+  const hx = 260 + 1.05 * (34 + Math.sin(2.5) * 110), hy = 800 - 1.05 * (215 - Math.cos(2.5) * 110);
+  itHorn(g, hx + 10, hy, 0.8, Math.PI * 0.95); itWaves(g, hx + 80, hy, t, 1);
+  for (let k = 0; k < 4; k++) sparkle(g, 80 + k * 150, 760 - (k % 2) * 60, 22, t + k);
+  endCard(g); g.restore(); };
+// comenta: boneco de hoje com o fone antigo, pensando no que falar
+export const itYou = (p, t = 0) => { const g = p.g; g.save(); g.strokeStyle = K; g.lineWidth = 12; cardBg(g, '#ffd0e4', '#fff4f9'); clipCard(g);
+  g.fillStyle = '#e8b0c8'; g.lineWidth = 10; g.fillRect(16, 770, 560, 50); g.strokeRect(16, 770, 560, 50);
+  guy(g, 230, 790, 1.0, { shirt: '#3fa86a', arms: [0.3, -2.3], mood: 'happy', hat: 'cap', capCol: '#2f6fb2' });
+  const hx = 230 + (34 + Math.sin(2.3) * 110), hy = 790 - (215 - Math.cos(2.3) * 110);
+  itHorn(g, hx, hy, 0.75, Math.PI * 0.9); itWaves(g, hx + 70, hy, t, 1);
+  bubble(g, 330, 250, 380, 120, 'ALÔ?! ...', 52, -1);
+  g.save(); g.translate(470, 520); g.fillStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.roundRect(-60, -46, 120, 92, 20); g.fill(); g.stroke(); g.fillStyle = K; for (const dx of [-28, 0, 28]) { g.beginPath(); g.arc(dx, 0, 9 * (0.8 + 0.4 * Math.abs(Math.sin(t * 5 + dx))), 0, 7); g.fill(); } g.restore();
+  endCard(g); g.restore(); };

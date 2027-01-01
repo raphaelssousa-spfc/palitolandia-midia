@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,DejaVu Sans,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,11,5,2,60,60,520,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.13,0:00:00.25,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}O {\c&H0040D060&}BRASIL
+Dialogue: 0,0:00:00.25,0:00:00.62,Cap,,0,0,0,,{\c&H00FFFFFF&}O {\c&H0000E6FF&}BRASIL
+Dialogue: 0,0:00:00.62,0:00:00.93,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}AINDA {\c&H00FFFFFF&}TINHA
+Dialogue: 0,0:00:00.93,0:00:01.23,Cap,,0,0,0,,{\c&H00FFFFFF&}AINDA {\c&H0000E6FF&}TINHA
+Dialogue: 0,0:00:01.23,0:00:01.79,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}IMPERADOR
+Dialogue: 0,0:00:01.79,0:00:02.15,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}QUANDO
+Dialogue: 0,0:00:02.15,0:00:02.77,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}INVENTARAM {\c&H00FFFFFF&}O
+Dialogue: 0,0:00:02.77,0:00:02.89,Cap,,0,0,0,,{\c&H00FFFFFF&}INVENTARAM {\c&H0000E6FF&}O
+Dialogue: 0,0:00:02.89,0:00:03.50,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}TELEFONE.
+Dialogue: 0,0:00:03.68,0:00:03.92,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}DOM {\c&H0040D060&}PEDRO {\c&H0040D060&}II
+Dialogue: 0,0:00:03.92,0:00:04.33,Cap,,0,0,0,,{\c&H00FFFFFF&}DOM {\c&H0000E6FF&}PEDRO {\c&H0040D060&}II
+Dialogue: 0,0:00:04.33,0:00:04.49,Cap,,0,0,0,,{\c&H00FFFFFF&}DOM {\c&H0040D060&}PEDRO {\c&H0000E6FF&}II
+Dialogue: 0,0:00:04.49,0:00:04.90,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PEGOU {\c&H00FFFFFF&}O {\c&H0040D060&}FONE
+Dialogue: 0,0:00:04.90,0:00:05.06,Cap,,0,0,0,,{\c&H00FFFFFF&}PEGOU {\c&H0000E6FF&}O {\c&H0040D060&}FONE
+Dialogue: 0,0:00:05.06,0:00:05.38,Cap,,0,0,0,,{\c&H00FFFFFF&}PEGOU {\c&H00FFFFFF&}O {\c&H0000E6FF&}FONE
+Dialogue: 0,0:00:05.38,0:00:05.54,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}E {\c&H00FFFFFF&}DISSE:
+Dialogue: 0,0:00:05.54,0:00:06.07,Cap,,0,0,0,,{\c&H00FFFFFF&}E {\c&H0000E6FF&}DISSE:
+Dialogue: 0,0:00:06.27,0:00:06.55,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}"MEU {\c&H0040D060&}DEUS,
+Dialogue: 0,0:00:06.55,0:00:06.83,Cap,,0,0,0,,{\c&H00FFFFFF&}"MEU {\c&H0000E6FF&}DEUS,
+Dialogue: 0,0:00:06.83,0:00:07.11,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}ISTO {\c&H0040D060&}FALA!"
+Dialogue: 0,0:00:07.11,0:00:07.65,Cap,,0,0,0,,{\c&H00FFFFFF&}ISTO {\c&H0000E6FF&}FALA!"
+Dialogue: 0,0:00:07.80,0:00:08.34,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}COMENTA {\c&H00FFFFFF&}O {\c&H00FFFFFF&}QUE
+Dialogue: 0,0:00:08.34,0:00:08.49,Cap,,0,0,0,,{\c&H0040D060&}COMENTA {\c&H0000E6FF&}O {\c&H00FFFFFF&}QUE
+Dialogue: 0,0:00:08.49,0:00:08.72,Cap,,0,0,0,,{\c&H0040D060&}COMENTA {\c&H00FFFFFF&}O {\c&H0000E6FF&}QUE
+Dialogue: 0,0:00:08.72,0:00:09.02,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}VOCÊ {\c&H00FFFFFF&}FALARIA.
+Dialogue: 0,0:00:09.02,0:00:09.68,Cap,,0,0,0,,{\c&H00FFFFFF&}VOCÊ {\c&H0000E6FF&}FALARIA.
+Dialogue: 0,0:00:09.82,0:00:09.96,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}E {\c&H00FFFFFF&}SEGUE
+Dialogue: 0,0:00:09.96,0:00:10.30,Cap,,0,0,0,,{\c&H00FFFFFF&}E {\c&H0000E6FF&}SEGUE
+Dialogue: 0,0:00:10.30,0:00:11.39,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}@PALITOLANDIA.IA
+Dialogue: 0,0:00:11.39,0:00:11.59,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PRA {\c&H00FFFFFF&}VER {\c&H00FFFFFF&}O
+Dialogue: 0,0:00:11.59,0:00:11.80,Cap,,0,0,0,,{\c&H00FFFFFF&}PRA {\c&H0000E6FF&}VER {\c&H00FFFFFF&}O
+Dialogue: 0,0:00:11.80,0:00:11.93,Cap,,0,0,0,,{\c&H00FFFFFF&}PRA {\c&H00FFFFFF&}VER {\c&H0000E6FF&}O
+Dialogue: 0,0:00:11.93,0:00:12.53,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H0000E6FF&}PRÓXIMO.

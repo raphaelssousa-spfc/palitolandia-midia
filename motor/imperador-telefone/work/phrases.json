@@ -1,0 +1,58 @@
+{
+ "duration": 12.754875,
+ "frames30": 383,
+ "source": "silence-align (cost 0.32)",
+ "segments": [
+  [
+   0.13,
+   1.90867
+  ],
+  [
+   2.03217,
+   3.37688
+  ],
+  [
+   3.67833,
+   5.94954
+  ],
+  [
+   6.27033,
+   7.52796
+  ],
+  [
+   7.80087,
+   9.56258
+  ],
+  [
+   9.81617,
+   12.4067
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "O Brasil ainda tinha imperador quando inventaram o telefone.",
+   "s": 0.13,
+   "e": 3.377
+  },
+  {
+   "text": "Dom Pedro segundo pegou o fone e disse:",
+   "s": 3.678,
+   "e": 5.95
+  },
+  {
+   "text": "Meu Deus, isto fala!",
+   "s": 6.27,
+   "e": 7.528
+  },
+  {
+   "text": "Comenta o que voc\u00ea falaria.",
+   "s": 7.801,
+   "e": 9.563
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 9.816,
+   "e": 12.407
+  }
+ ]
+}

@@ -382,6 +382,19 @@
       "obs": "vaga 4 era o #6 (T-rex x estegossauro, já feito); usada a próxima livre da faixa 1–10 (#7; #1, #2, #5, #8 feitos, #3 pulado, #4 repete Nintendo)",
       "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
       "status": "pendente"
+    },
+    {
+      "id": "imperador-telefone",
+      "video": "videos/imperador-telefone.mp4",
+      "capa": "videos/imperador-telefone-capa.jpg",
+      "legenda": "O Brasil ainda tinha imperador quando inventaram o telefone. 👑📞\nE ele testou o aparelho... a reação dele é a melhor parte.\nComenta o que você falaria no primeiro telefone 👇\nSegue @palitolandia.ia pra ver o próximo.\n#curiosidades #vocesabia #dompedroii #historiadobrasil #telefone",
+      "comentario": "Qual seria sua primeira frase no telefone? 👇",
+      "banco": "#10",
+      "vaga": 6,
+      "teste": "duração: até 15 s",
+      "obs": "vaga 6 era o #2 (Oxford x astecas, já feito); usada a próxima livre da faixa 1–10 (#10; #1, #5, #6, #7, #8, #9 feitos, #3 pulado, #4 repete Nintendo). A vaga 12 (#10) vai precisar de outra ideia livre.",
+      "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
+      "status": "pendente"
     }
   ]
 }
