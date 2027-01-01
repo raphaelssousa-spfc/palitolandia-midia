@@ -1,0 +1,99 @@
+{
+ "duration": 26.861333,
+ "frames30": 806,
+ "source": "silence-align (cost 0.20)",
+ "segments": [
+  [
+   0.130125,
+   2.10242
+  ],
+  [
+   2.39121,
+   4.44137
+  ],
+  [
+   4.696,
+   7.30383
+  ],
+  [
+   7.57179,
+   10.0567
+  ],
+  [
+   10.3113,
+   11.3686
+  ],
+  [
+   11.6336,
+   15.3425
+  ],
+  [
+   15.595,
+   17.8721
+  ],
+  [
+   18.3223,
+   21.0575
+  ],
+  [
+   21.358,
+   23.652
+  ],
+  [
+   23.9226,
+   26.5131
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Em V\u00eanus, um dia dura mais que um ano.",
+   "s": 0.13,
+   "e": 2.102
+  },
+  {
+   "text": "Como o dia pode ser maior que o ano?",
+   "s": 2.391,
+   "e": 4.441
+  },
+  {
+   "text": "V\u00eanus gira em volta de si bem devagarinho...",
+   "s": 4.696,
+   "e": 7.304
+  },
+  {
+   "text": "mas corre em volta do Sol bem mais r\u00e1pido.",
+   "s": 7.572,
+   "e": 10.057
+  },
+  {
+   "text": "A resposta \u00e9...",
+   "s": 10.311,
+   "e": 11.369
+  },
+  {
+   "text": "Uma volta nela mesma leva duzentos e quarenta e tr\u00eas dias.",
+   "s": 11.634,
+   "e": 15.342
+  },
+  {
+   "text": "A volta no Sol, s\u00f3 duzentos e vinte e cinco!",
+   "s": 15.595,
+   "e": 17.872
+  },
+  {
+   "text": "L\u00e1, o seu anivers\u00e1rio chega antes do dia acabar!",
+   "s": 18.322,
+   "e": 21.058
+  },
+  {
+   "text": "Manda pra quem reclama que o dia \u00e9 longo.",
+   "s": 21.358,
+   "e": 23.652
+  },
+  {
+   "text": "E segue a Palitol\u00e2ndia ponto i a pra ver o pr\u00f3ximo.",
+   "s": 23.923,
+   "e": 26.513
+  }
+ ]
+}

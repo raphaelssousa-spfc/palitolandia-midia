@@ -395,6 +395,18 @@
       "obs": "vaga 6 era o #2 (Oxford x astecas, já feito); usada a próxima livre da faixa 1–10 (#10; #1, #5, #6, #7, #8, #9 feitos, #3 pulado, #4 repete Nintendo). A vaga 12 (#10) vai precisar de outra ideia livre.",
       "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
       "status": "pendente"
+    },
+    {
+      "id": "venus-dia",
+      "video": "videos/venus-dia.mp4",
+      "capa": "videos/venus-dia-capa.jpg",
+      "legenda": "Em Vênus, um dia dura mais que um ano. 🪐☀️\nParece conta errada, mas fecha direitinho no final...\nManda pra quem reclama que o dia é longo 😅\nSegue @palitolandia.ia pra ver o próximo.\n#curiosidades #vocesabia #venus #espaco #astronomia",
+      "comentario": "Você acreditou de primeira? SIM ou NÃO 👇",
+      "banco": "#23",
+      "vaga": 5,
+      "teste": "gancho: afirmação impossível",
+      "formato": "plano 30 dias (21/12), formato Cleópatra, sem selo",
+      "status": "pendente"
     }
   ]
 }
