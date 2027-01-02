@@ -11,6 +11,7 @@ Instagram: @palitolandia.ia (conectado via Windsor.ai, conector `instagram`, con
 - SEM "#N", sem "Parece mentira #N"/"Verdade ou mito? #N" e sem selo de série (vídeo, capa, legenda).
 - Fechamento: pedido de interação (o da vaga; senão variar, nunca repetir o anterior; guardar em temas.md) + "E segue a Palitolândia ponto i a pra ver o próximo." (legenda: "Segue @palitolandia.ia pra ver o próximo.").
 - Voz pm_santa --vel 1.08; sem palavras sensíveis; só a versão COM legenda.
+- TESTE 40+ s (pedido do dono, 02/01/2027): até existirem 3 vídeos com teste "duração: 40+ s" (fila.json), o PRIMEIRO vídeo de cada execução é de 40–50 s, com ideia do Banco FORA da ordem das vagas (que ainda não esteja nas vagas nem feita; ex.: #22, #24, #25, #26...), campo "vaga": "extra". O segundo vídeo do dia segue a ordem das vagas. Mesmo formato Cleópatra (resposta só no fim), só com mais passos: 2–3 pistas, a conta, 2 imagens engraçadas. Algo novo se mexendo a cada frase.
 
 ## DUAS SÉRIES, ALTERNADAS (18/11 — pedido do dono)
 - Série A "PARECE MENTIRA #N": formato de sempre (duas datas/fatos que parecem fora de ordem); tema e número em `proximo.md`.
